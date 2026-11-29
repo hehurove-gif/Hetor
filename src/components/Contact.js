@@ -4,7 +4,7 @@ import Cta from '@/components/Cta';
 export default function Contact({ dict, whatsapp }) {
   const c = dict.contact;
   return (
-    <div className="hero-glow border-t border-line">
+    <div className="band-slant">
       <Section id="contact" eyebrow={c.eyebrow} title={c.title}>
         <p className="max-w-xl text-lg text-muted">{c.text}</p>
         <div className="mt-6">

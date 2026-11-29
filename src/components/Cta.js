@@ -2,13 +2,13 @@
    - Con número configurado: enlace real.
    - Sin número: en desarrollo se muestra deshabilitado y compacto (la explicación va en el tooltip);
      en producción no se muestra nada. */
-export default function Cta({ href, label, hint, variant = 'primary' }) {
+export default function Cta({ href, label, hint, variant = 'primary', glow = false }) {
   const base =
-    'inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-full px-5 py-2.5 text-sm font-medium transition-colors';
+    'inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-full px-5 py-2.5 text-sm font-semibold';
   const styles =
     variant === 'primary'
-      ? 'bg-cyan text-on-accent hover:brightness-110'
-      : 'border border-line text-fg hover:border-cyan hover:text-cyan';
+      ? `btn-brand ${glow ? 'btn-glow' : ''}`
+      : 'btn-outline';
 
   if (href) {
     return (

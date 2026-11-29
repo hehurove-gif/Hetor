@@ -11,7 +11,7 @@ export default function Tools({ dict }) {
         const tool = t[id];
         const href = site.toolsEnabled ? path : url;
         return (
-          <article key={id} className="flex min-w-0 flex-col rounded-2xl border border-line bg-surface p-6 transition-colors hover:border-violet/60">
+          <article key={id} className="sticker sticker-hover flex min-w-0 flex-col rounded-2xl bg-surface p-6">
             <p className="font-mono text-xs text-cyan">
               {tool.tag} · {t.openSource}
             </p>

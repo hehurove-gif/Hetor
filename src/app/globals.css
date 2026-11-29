@@ -1,52 +1,72 @@
 @import "tailwindcss";
 
-/* Tema: sigue el dispositivo (oscuro por defecto, claro si el sistema lo pide) y el botón sol/luna
-   del encabezado lo puede forzar con <html data-theme="light|dark"> (ver ThemeToggle y layout).
-   Oscuro: fondo oscuro con acentos neón cian y violeta usados con moderación.
-   Claro: paleta de PETCA (celeste, azul y naranja). Los nombres --cyan y --violet se conservan:
-   en modo claro "cyan" es el azul #2a74ad y "violet" el naranja #a85a0a (PETCA #c46f12 oscurecido para que el texto cumpla contraste AA). */
+/* Tema "sticker" (inspirado en reglas de ilustración chibi, sin usar arte ajeno):
+   - Tinta azul marino en lugar de negro puro para texto, contornos y sombras.
+   - Fórmula de color: acento dominante (azul) + dorado compartido + neutro oscuro.
+   - Rojo de marca reservado para la acción principal (WhatsApp). Solo un "glow" por pantalla.
+   - Superficies planas; los degradados solo en lo que "se mueve" (franjas, bandas).
+   Sigue al dispositivo y el botón sol/luna lo fuerza con <html data-theme="light|dark">.
+   Nombres heredados: --cyan es el acento dominante (azul) y --violet el dorado para texto. */
 :root {
-  --bg: #0a0c10;
-  --bg-soft: #0f1218;
-  --surface: #12161e;
-  --line: #232a37;
-  --fg: #e8eaf0;
-  --muted: #98a1b3;
-  --cyan: #22d3ee;
-  --violet: #a78bfa;
-  --on-accent: #06121a;
-  --glow: 22%;
+  --bg: #15162b;
+  --bg-soft: #1b1d37;
+  --surface: #20223f;
+  --line: #3a3d66;
+  --fg: #f4f1e8;
+  --muted: #b3b6d4;
+  --cyan: #93a9f2;
+  --violet: #e8bd55;
+  --gold: #e3b54a;
+  --brand: #d42f35;
+  --on-brand: #ffffff;
+  --ink: #2a2a48;
+  --outline: #5b609c;
+  --shadow: #07081a;
+  --on-accent: #15162b;
+  --glow: 18%;
   color-scheme: dark;
 }
 
 @media (prefers-color-scheme: light) {
   :root:not([data-theme="dark"]) {
-    --bg: #f1fcfe;
-    --bg-soft: #d6ecf8;
+    --bg: #fafaf7;
+    --bg-soft: #f1ede2;
     --surface: #ffffff;
-    --line: #8ecbee;
-    --fg: #1f3b57;
-    --muted: #2c5c8a;
-    --cyan: #2a74ad;
-    --violet: #a85a0a;
+    --line: #c9c6d8;
+    --fg: #2a2a48;
+    --muted: #4e5275;
+    --cyan: #3f5fb5;
+    --violet: #8a6416;
+    --gold: #e3b54a;
+    --brand: #d42f35;
+    --on-brand: #ffffff;
+    --ink: #2a2a48;
+    --outline: #2a2a48;
+    --shadow: #2a2a48;
     --on-accent: #ffffff;
-    --glow: 12%;
+    --glow: 14%;
     color-scheme: light;
   }
 }
 
 /* Elección manual de modo claro (mismos valores que arriba: mantenerlos iguales). */
 :root[data-theme="light"] {
-  --bg: #f1fcfe;
-  --bg-soft: #d6ecf8;
+  --bg: #fafaf7;
+  --bg-soft: #f1ede2;
   --surface: #ffffff;
-  --line: #8ecbee;
-  --fg: #1f3b57;
-  --muted: #2c5c8a;
-  --cyan: #2a74ad;
-  --violet: #a85a0a;
+  --line: #c9c6d8;
+  --fg: #2a2a48;
+  --muted: #4e5275;
+  --cyan: #3f5fb5;
+  --violet: #8a6416;
+  --gold: #e3b54a;
+  --brand: #d42f35;
+  --on-brand: #ffffff;
+  --ink: #2a2a48;
+  --outline: #2a2a48;
+  --shadow: #2a2a48;
   --on-accent: #ffffff;
-  --glow: 12%;
+  --glow: 14%;
   color-scheme: light;
 }
 
@@ -59,6 +79,11 @@
   --color-muted: var(--muted);
   --color-cyan: var(--cyan);
   --color-violet: var(--violet);
+  --color-gold: var(--gold);
+  --color-brand: var(--brand);
+  --color-on-brand: var(--on-brand);
+  --color-ink: var(--ink);
+  --color-outline: var(--outline);
   --color-on-accent: var(--on-accent);
   --font-sans: "Inter Variable", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
   --font-mono: "JetBrains Mono Variable", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
@@ -74,17 +99,109 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
-/* Resplandor estático de la portada (sin animación). */
-.hero-glow {
-  background:
-    radial-gradient(60% 55% at 15% 0%, color-mix(in srgb, var(--cyan) var(--glow), transparent), transparent 70%),
-    radial-gradient(50% 50% at 92% 8%, color-mix(in srgb, var(--violet) var(--glow), transparent), transparent 70%);
+/* Sticker: contorno grueso en tinta + sombra dura desplazada (sin blur). */
+.sticker {
+  border: 2.5px solid var(--outline);
+  box-shadow: 4px 4px 0 var(--shadow);
+}
+.sticker-hover { transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease; }
+.sticker-hover:hover {
+  transform: translate(-2px, -2px) rotate(-0.6deg);
+  box-shadow: 6px 6px 0 var(--shadow);
+}
+@media (prefers-reduced-motion: reduce) {
+  .sticker-hover:hover { transform: none; }
 }
 
-:focus-visible { outline: 2px solid var(--cyan); outline-offset: 3px; border-radius: 6px; }
+/* Botones de acción principal (rojo de marca). */
+.btn-brand {
+  background: var(--brand);
+  color: var(--on-brand);
+  border: 2.5px solid var(--outline);
+  box-shadow: 3px 3px 0 var(--shadow);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+.btn-brand:hover { transform: translate(-1px, -1px); box-shadow: 4px 4px 0 var(--shadow); }
+.btn-brand:active { transform: translate(2px, 2px); box-shadow: 1px 1px 0 var(--shadow); }
+/* El único resplandor de la pantalla: como el aura del arma, guía la mirada al CTA del hero. */
+.btn-glow { box-shadow: 3px 3px 0 var(--shadow), 0 0 28px color-mix(in srgb, var(--brand) 55%, transparent); }
+.btn-glow:hover { box-shadow: 4px 4px 0 var(--shadow), 0 0 36px color-mix(in srgb, var(--brand) 65%, transparent); }
+
+/* Secundario: contorno en tinta, relleno de superficie. */
+.btn-outline {
+  background: var(--surface);
+  color: var(--fg);
+  border: 2.5px solid var(--outline);
+  box-shadow: 3px 3px 0 var(--shadow);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+.btn-outline:hover { transform: translate(-1px, -1px); box-shadow: 4px 4px 0 var(--shadow); }
+
+/* Etiqueta dorada ligeramente girada (energía diagonal). */
+.tag-badge {
+  display: inline-block;
+  background: var(--gold);
+  color: var(--ink);
+  border: 2px solid var(--outline);
+  border-radius: 999px;
+  padding: 0.15rem 0.75rem;
+  transform: rotate(-2deg);
+  box-shadow: 2px 2px 0 var(--shadow);
+}
+
+/* Portada: emblema diagonal grande detrás (como el emblema del banner) en rojo y dorado. */
+.hero-glow { position: relative; overflow: hidden; isolation: isolate; }
+.hero-glow::before,
+.hero-glow::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  pointer-events: none;
+}
+.hero-glow::before {
+  right: -8%;
+  top: -30%;
+  width: 46%;
+  height: 170%;
+  background: color-mix(in srgb, var(--brand) var(--glow), transparent);
+  transform: rotate(18deg);
+}
+.hero-glow::after {
+  right: 22%;
+  top: -30%;
+  width: 3.5%;
+  height: 170%;
+  background: color-mix(in srgb, var(--gold) calc(var(--glow) * 2.5), transparent);
+  transform: rotate(18deg);
+}
+
+/* Motivo de brillo: tres círculos decrecientes, como los reflejos del pelo. */
+.sparkles { position: relative; }
+.sparkles::after {
+  content: "";
+  position: absolute;
+  right: -22%;
+  top: -22%;
+  width: 40%;
+  height: 40%;
+  pointer-events: none;
+  background:
+    radial-gradient(circle at 70% 25%, var(--gold) 0 11%, transparent 12%),
+    radial-gradient(circle at 42% 45%, var(--gold) 0 7%, transparent 8%),
+    radial-gradient(circle at 22% 68%, var(--gold) 0 4.5%, transparent 5.5%);
+}
+
+/* Banda con corte diagonal arriba y abajo (contacto). */
+.band-slant {
+  background: var(--bg-soft);
+  clip-path: polygon(0 3.5rem, 100% 0, 100% calc(100% - 3.5rem), 0 100%);
+  padding-block: 3.5rem;
+}
+
+:focus-visible { outline: 2.5px solid var(--cyan); outline-offset: 3px; border-radius: 6px; }
 
 details > summary { list-style: none; }
 details > summary::-webkit-details-marker { display: none; }
 details[open] > summary .faq-icon { transform: rotate(45deg); }
 
-::selection { background: color-mix(in srgb, var(--violet) 40%, transparent); }
+::selection { background: color-mix(in srgb, var(--gold) 55%, transparent); }

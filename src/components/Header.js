@@ -27,14 +27,14 @@ export default function Header({ lang, locales, dict, brand, whatsapp }) {
   const toolsHref = `/${lang}/tools`;
   const enTools = resto.startsWith('/tools');
   const claseTools = `whitespace-nowrap rounded-full border px-3 py-1 text-sm transition-colors ${
-    enTools ? 'border-cyan text-cyan' : 'border-line text-muted hover:border-cyan/60 hover:text-fg'
+    enTools ? 'border-outline bg-gold text-ink' : 'border-line text-muted hover:border-outline hover:text-fg'
   }`;
 
   return (
-    <header className="sticky top-0 z-40 border-b border-line bg-bg/80 backdrop-blur">
+    <header className="sticky top-0 z-40 border-b-[2.5px] border-outline bg-bg/90 backdrop-blur">
       <div className="mx-auto flex h-16 w-full max-w-6xl items-center justify-between gap-4 px-5 sm:px-8">
         <Link href={`/${lang}`} aria-label={dict.a11y.home} className="shrink-0 whitespace-nowrap font-mono text-lg font-semibold">
-          <span className="text-cyan">&lt;</span>
+          <span className="text-brand">&lt;</span>
           {brand}
           <span className="text-violet"> /&gt;</span>
         </Link>
@@ -61,7 +61,7 @@ export default function Header({ lang, locales, dict, brand, whatsapp }) {
                 onClick={guardarPosicion}
                 aria-current={l === lang ? 'true' : undefined}
                 className={`rounded-full px-2.5 py-1 transition-colors ${
-                  l === lang ? 'bg-violet text-on-accent' : 'text-muted hover:text-fg'
+                  l === lang ? 'bg-gold text-ink' : 'text-muted hover:text-fg'
                 }`}
               >
                 {l.toUpperCase()}

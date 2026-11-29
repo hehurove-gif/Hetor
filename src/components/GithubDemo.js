@@ -9,8 +9,8 @@ export default async function GithubDemo({ dict, lang }) {
 
   return (
     <div className="mt-16" aria-labelledby="github-title">
-      <p className="font-mono text-sm text-cyan">{g.eyebrow}</p>
-      <h3 id="github-title" className="mt-2 text-2xl font-semibold tracking-tight">{g.title}</h3>
+      <p className="tag-badge font-mono text-sm">{g.eyebrow}</p>
+      <h3 id="github-title" className="mt-4 text-2xl font-semibold tracking-tight">{g.title}</h3>
       <p className="mt-2 max-w-2xl text-muted">{g.text}</p>
 
       {!ok && <p role="status" className="mt-6 rounded-xl border border-line bg-surface p-4 text-muted">{g.error}</p>}

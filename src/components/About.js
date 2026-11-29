@@ -11,7 +11,7 @@ export default function About({ dict }) {
           alt={a.avatarAlt}
           width={144}
           height={144}
-          className="h-36 w-36 shrink-0 rounded-3xl border border-line bg-surface object-cover"
+          className="sticker h-36 w-36 shrink-0 rotate-2 rounded-3xl bg-surface object-cover"
         />
         <div className="min-w-0 max-w-2xl space-y-4 text-lg text-muted">
           {a.paragraphs.map((p) => (

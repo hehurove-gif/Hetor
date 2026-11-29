@@ -17,7 +17,7 @@ function Flecha({ dir, disabled, onClick, label }) {
       onClick={onClick}
       disabled={disabled}
       aria-label={label}
-      className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-line bg-surface font-mono text-lg text-cyan transition-colors hover:border-cyan/60 disabled:cursor-not-allowed disabled:opacity-30 disabled:hover:border-line"
+      className="btn-outline inline-flex h-10 w-10 items-center justify-center rounded-full font-mono text-lg text-cyan disabled:cursor-not-allowed disabled:opacity-30"
     >
       <span aria-hidden="true">{dir === 'prev' ? '←' : '→'}</span>
     </button>
@@ -40,7 +40,7 @@ export default function RepoList({ repos, dict, lang }) {
               href={r.url}
               target="_blank"
               rel="noopener noreferrer"
-              className="flex h-full flex-col rounded-xl border border-line bg-surface p-5 transition-colors hover:border-cyan/60"
+              className="sticker sticker-hover flex h-full flex-col rounded-xl bg-surface p-5"
             >
               <span className="font-mono text-sm font-medium text-cyan">{r.name}</span>
               <span className="mt-2 flex-1 text-sm text-muted">{r.description || g.noDescription}</span>

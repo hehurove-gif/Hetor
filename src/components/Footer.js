@@ -12,7 +12,7 @@ function Icono({ src, label, href }) {
       rel="noopener noreferrer"
       aria-label={label}
       title={label}
-      className="inline-flex h-10 w-10 items-center justify-center rounded-xl border border-line bg-surface transition-colors hover:border-cyan/60"
+      className="btn-outline inline-flex h-10 w-10 items-center justify-center rounded-xl"
     >
       <Image src={src} alt="" width={24} height={24} className="h-6 w-6" />
     </a>
@@ -31,7 +31,7 @@ export default function Footer({ dict, lang }) {
   ].filter(Boolean);
 
   return (
-    <footer className="border-t border-line">
+    <footer className="border-t-[2.5px] border-outline">
       <div className="mx-auto grid w-full max-w-6xl gap-10 px-5 py-12 text-sm sm:px-8 md:grid-cols-[1.4fr_1fr_1fr]">
         <div className="min-w-0">
           <p className="font-mono text-lg font-semibold text-fg">{site.name}</p>

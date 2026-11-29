@@ -55,7 +55,7 @@ export default function PlanBuilder({ dict, lang, whatsappNumber }) {
                 className={`relative flex min-w-0 gap-3 rounded-2xl border p-4 transition-colors ${
                   atenuado
                     ? 'cursor-pointer border-transparent bg-black/10 text-muted hover:border-cyan/60 dark:bg-black/50'
-                    : `cursor-pointer hover:border-cyan/60 ${marcado ? 'border-cyan bg-cyan/10' : 'border-line bg-surface'}`
+                    : `cursor-pointer border-2 transition-transform hover:-translate-y-0.5 ${marcado ? 'border-outline bg-gold/25 shadow-[3px_3px_0_var(--shadow)]' : 'border-line bg-surface hover:border-outline'}`
                 }`}
               >
                 <input
@@ -82,7 +82,7 @@ export default function PlanBuilder({ dict, lang, whatsappNumber }) {
         </div>
       </fieldset>
 
-      <div className="min-w-0 rounded-2xl border border-line bg-surface p-5">
+      <div className="sticker min-w-0 rounded-2xl bg-surface p-5">
         <p className="font-mono text-xs text-cyan">{p.previewLabel}</p>
         <p aria-live="polite" className={`mt-3 break-words text-sm leading-relaxed ${seleccion.length ? '' : 'text-muted'}`}>
           {seleccion.length ? mensaje : p.pickOne}
@@ -94,7 +94,7 @@ export default function PlanBuilder({ dict, lang, whatsappNumber }) {
                 href={href}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center justify-center rounded-full bg-cyan px-5 py-2.5 text-sm font-medium text-on-accent transition-colors hover:brightness-110"
+                className="btn-brand inline-flex items-center justify-center rounded-full px-5 py-2.5 text-sm font-semibold"
               >
                 {p.send}
               </a>
@@ -112,7 +112,7 @@ export default function PlanBuilder({ dict, lang, whatsappNumber }) {
             type="button"
             onClick={copiar}
             disabled={seleccion.length === 0}
-            className="inline-flex items-center justify-center rounded-full border border-line px-5 py-2.5 text-sm font-medium transition-colors enabled:hover:border-cyan enabled:hover:text-cyan disabled:cursor-not-allowed disabled:text-muted disabled:opacity-60"
+            className="btn-outline inline-flex items-center justify-center rounded-full px-5 py-2.5 text-sm font-semibold disabled:cursor-not-allowed disabled:text-muted disabled:opacity-60"
           >
             {p.copy}
           </button>
