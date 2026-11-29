@@ -11,11 +11,11 @@ export default function Tools({ dict }) {
         const tool = t[id];
         const href = site.toolsEnabled ? path : url;
         return (
-          <article key={id} className="sticker sticker-hover flex min-w-0 flex-col rounded-2xl bg-surface p-6">
+          <article key={id} className="sticker sticker-hover flex min-w-0 flex-col bg-surface p-6">
             <p className="font-mono text-xs text-cyan">
               {tool.tag} · {t.openSource}
             </p>
-            <h2 className="mt-1 break-words text-2xl font-semibold">{tool.title}</h2>
+            <h2 className="mt-1 break-words text-3xl">{tool.title}</h2>
             <p className="mt-4 text-muted">{tool.text}</p>
             <ul className="mt-5 flex flex-wrap gap-2">
               {tool.stack.map((s) => (

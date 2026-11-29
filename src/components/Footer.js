@@ -1,6 +1,7 @@
 import Image from 'next/image';
 import { site } from '@/site.config';
 import { whatsappLink } from '@/lib/whatsapp';
+import FileIcon, { ICONOS } from '@/components/FileIcon';
 
 const SECCIONES = ['services', 'projects', 'about', 'packages', 'faq'];
 
@@ -12,7 +13,7 @@ function Icono({ src, label, href }) {
       rel="noopener noreferrer"
       aria-label={label}
       title={label}
-      className="btn-outline inline-flex h-10 w-10 items-center justify-center rounded-xl"
+      className="btn-outline inline-flex h-11 w-11 items-center justify-center"
     >
       <Image src={src} alt="" width={24} height={24} className="h-6 w-6" />
     </a>
@@ -31,26 +32,28 @@ export default function Footer({ dict, lang }) {
   ].filter(Boolean);
 
   return (
-    <footer className="border-t-[2.5px] border-outline">
+    <footer className="border-t-2 border-line">
       <div className="mx-auto grid w-full max-w-6xl gap-10 px-5 py-12 text-sm sm:px-8 md:grid-cols-[1.4fr_1fr_1fr]">
         <div className="min-w-0">
-          <p className="font-mono text-lg font-semibold text-fg">{site.name}</p>
+          <p className="font-display text-4xl"><span className="text-violet">{'{'}</span>{site.name}<span className="text-violet">{'}'}</span></p>
           <p className="mt-3 max-w-xs text-muted">{f.tagline}</p>
           <p className="mt-3 max-w-xs text-muted">{f.blurb}</p>
         </div>
 
         <nav aria-label={f.nav}>
-          <p className="font-mono text-xs text-cyan">{f.nav}</p>
-          <ul className="mt-3 space-y-2 text-muted">
+          <p className="font-mono text-xs text-muted">{f.nav}</p>
+          <ul className="mt-4 space-y-3">
             {SECCIONES.map((id) => (
               <li key={id}>
-                <a href={`/${lang}#${id}`} className="hover:text-fg">
+                <a href={`/${lang}#${id}`} className="flex items-center gap-3 text-base font-bold hover:text-violet">
+                  <FileIcon {...ICONOS[id]} size={22} />
                   {dict.nav[id]}
                 </a>
               </li>
             ))}
             <li>
-              <a href={`/${lang}/tools`} className="hover:text-fg">
+              <a href={`/${lang}/tools`} className="flex items-center gap-3 text-base font-bold hover:text-violet">
+                <FileIcon {...ICONOS.tools} size={22} />
                 {dict.nav.tools}
               </a>
             </li>
@@ -58,7 +61,7 @@ export default function Footer({ dict, lang }) {
         </nav>
 
         <div className="min-w-0">
-          <p className="font-mono text-xs text-cyan">{f.contact}</p>
+          <p className="font-mono text-xs text-muted">{f.contact}</p>
           {redes.length > 0 && (
             <ul className="mt-3 flex flex-wrap gap-3">
               {redes.map((r) => (

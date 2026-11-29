@@ -4,7 +4,7 @@ export default function Faq({ dict }) {
   const f = dict.faq;
   return (
     <Section id="faq" eyebrow={f.eyebrow} title={f.title} className="border-t border-line">
-      <div className="sticker max-w-3xl divide-y-2 divide-line rounded-2xl bg-surface">
+      <div className="sticker tone-blue max-w-3xl divide-y-2 divide-line bg-surface">
         {f.items.map((it) => (
           <details key={it.q} className="group px-5 py-4">
             <summary className="flex cursor-pointer items-center justify-between gap-4 font-medium">

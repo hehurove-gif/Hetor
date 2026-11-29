@@ -1,72 +1,62 @@
 @import "tailwindcss";
 
-/* Tema "sticker" (inspirado en reglas de ilustración chibi, sin usar arte ajeno):
-   - Tinta azul marino en lugar de negro puro para texto, contornos y sombras.
-   - Fórmula de color: acento dominante (azul) + dorado compartido + neutro oscuro.
-   - Rojo de marca reservado para la acción principal (WhatsApp). Solo un "glow" por pantalla.
-   - Superficies planas; los degradados solo en lo que "se mueve" (franjas, bandas).
+/* Estilo "retro editor": fondo casi negro (o papel en claro), cuadrícula que se desplaza despacio,
+   bloques de color planos tipo explorador de archivos y ventanas con sombra dura.
    Sigue al dispositivo y el botón sol/luna lo fuerza con <html data-theme="light|dark">.
-   Nombres heredados: --cyan es el acento dominante (azul) y --violet el dorado para texto. */
+   Nombres heredados: --cyan es el azul de enlaces y --violet el naranja para texto.
+   Los tonos de categoría (--t-*) son iguales en ambos modos y siempre llevan texto --on-tone. */
 :root {
-  --bg: #15162b;
-  --bg-soft: #1b1d37;
-  --surface: #20223f;
-  --line: #3a3d66;
-  --fg: #f4f1e8;
-  --muted: #b3b6d4;
-  --cyan: #93a9f2;
-  --violet: #e8bd55;
-  --gold: #e3b54a;
-  --brand: #d42f35;
-  --on-brand: #ffffff;
-  --ink: #2a2a48;
-  --outline: #5b609c;
-  --shadow: #07081a;
-  --on-accent: #15162b;
-  --glow: 18%;
+  --bg: #19191b;
+  --bg-soft: #202023;
+  --surface: #232327;
+  --line: #36363c;
+  --fg: #f5f3ee;
+  --muted: #aeaeb7;
+  --cyan: #5cbcff;
+  --violet: #ff8a4c;
+  --edge: #f5f3ee;
+  --grid: rgb(255 255 255 / 0.055);
+  --on-accent: #19191b;
+  --t-green: #1fb45c;
+  --t-orange: #ff6a1a;
+  --t-yellow: #ffbf2e;
+  --t-blue: #47b4ff;
+  --t-pink: #ff5c8a;
+  --on-tone: #19191b;
+  --brand: var(--t-orange);
   color-scheme: dark;
 }
 
 @media (prefers-color-scheme: light) {
   :root:not([data-theme="dark"]) {
-    --bg: #fafaf7;
-    --bg-soft: #f1ede2;
+    --bg: #f4f2ec;
+    --bg-soft: #ebe8df;
     --surface: #ffffff;
-    --line: #c9c6d8;
-    --fg: #2a2a48;
-    --muted: #4e5275;
-    --cyan: #3f5fb5;
-    --violet: #8a6416;
-    --gold: #e3b54a;
-    --brand: #d42f35;
-    --on-brand: #ffffff;
-    --ink: #2a2a48;
-    --outline: #2a2a48;
-    --shadow: #2a2a48;
+    --line: #d6d2c6;
+    --fg: #19191b;
+    --muted: #55555e;
+    --cyan: #0b65a8;
+    --violet: #b8410a;
+    --edge: #19191b;
+    --grid: rgb(25 25 27 / 0.07);
     --on-accent: #ffffff;
-    --glow: 14%;
     color-scheme: light;
   }
 }
 
 /* Elección manual de modo claro (mismos valores que arriba: mantenerlos iguales). */
 :root[data-theme="light"] {
-  --bg: #fafaf7;
-  --bg-soft: #f1ede2;
+  --bg: #f4f2ec;
+  --bg-soft: #ebe8df;
   --surface: #ffffff;
-  --line: #c9c6d8;
-  --fg: #2a2a48;
-  --muted: #4e5275;
-  --cyan: #3f5fb5;
-  --violet: #8a6416;
-  --gold: #e3b54a;
-  --brand: #d42f35;
-  --on-brand: #ffffff;
-  --ink: #2a2a48;
-  --outline: #2a2a48;
-  --shadow: #2a2a48;
+  --line: #d6d2c6;
+  --fg: #19191b;
+  --muted: #55555e;
+  --cyan: #0b65a8;
+  --violet: #b8410a;
+  --edge: #19191b;
+  --grid: rgb(25 25 27 / 0.07);
   --on-accent: #ffffff;
-  --glow: 14%;
   color-scheme: light;
 }
 
@@ -79,17 +69,16 @@
   --color-muted: var(--muted);
   --color-cyan: var(--cyan);
   --color-violet: var(--violet);
-  --color-gold: var(--gold);
-  --color-brand: var(--brand);
-  --color-on-brand: var(--on-brand);
-  --color-ink: var(--ink);
-  --color-outline: var(--outline);
+  --color-edge: var(--edge);
   --color-on-accent: var(--on-accent);
+  --color-on-tone: var(--on-tone);
+  --color-brand: var(--brand);
   --font-sans: "Inter Variable", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-display: "Bricolage Grotesque Variable", "Inter Variable", ui-sans-serif, system-ui, sans-serif;
   --font-mono: "JetBrains Mono Variable", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 }
 
-html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
+html { scroll-behavior: smooth; scroll-padding-top: 5rem; overflow-x: clip; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 
 body {
@@ -97,111 +86,115 @@ body {
   color: var(--fg);
   font-family: var(--font-sans);
   -webkit-font-smoothing: antialiased;
+  overflow-x: clip;
 }
 
-/* Sticker: contorno grueso en tinta + sombra dura desplazada (sin blur). */
-.sticker {
-  border: 2.5px solid var(--outline);
-  box-shadow: 4px 4px 0 var(--shadow);
+/* Títulos: grotesca pesada con letras juntas. */
+h1, h2, h3, .font-display {
+  font-family: var(--font-display);
+  font-weight: 800;
+  letter-spacing: -0.03em;
 }
-.sticker-hover { transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease; }
+
+/* Cuadrícula de fondo que avanza en diagonal muy despacio (se detiene con movimiento reducido). */
+.grid-bg {
+  background-color: var(--bg);
+  background-image:
+    linear-gradient(var(--grid) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+  background-size: 56px 56px;
+  animation: grid-drift 40s linear infinite;
+}
+@keyframes grid-drift {
+  to { background-position: 56px 56px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .grid-bg { animation: none; }
+}
+
+/* Tonos de categoría: una clase pone --c y el texto legible encima. */
+.tone-green { --c: var(--t-green); }
+.tone-orange { --c: var(--t-orange); }
+.tone-yellow { --c: var(--t-yellow); }
+.tone-blue { --c: var(--t-blue); }
+.tone-pink { --c: var(--t-pink); }
+.tone-fill { background: var(--c); color: var(--on-tone); }
+
+/* Ventana: contorno en --edge y sombra dura del tono de la tarjeta (o del texto). */
+.sticker {
+  border: 2px solid var(--edge);
+  box-shadow: 6px 6px 0 color-mix(in srgb, var(--c, var(--fg)) 70%, #000);
+}
+.sticker-hover { transition: transform 0.15s ease, box-shadow 0.15s ease; }
 .sticker-hover:hover {
-  transform: translate(-2px, -2px) rotate(-0.6deg);
-  box-shadow: 6px 6px 0 var(--shadow);
+  transform: translate(-3px, -3px);
+  box-shadow: 9px 9px 0 color-mix(in srgb, var(--c, var(--fg)) 70%, #000);
 }
 @media (prefers-reduced-motion: reduce) {
   .sticker-hover:hover { transform: none; }
 }
 
-/* Botones de acción principal (rojo de marca). */
+/* Barra de título de la ventana: pestaña con nombre de archivo y un botón de cerrar decorativo. */
+.win-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  border-bottom: 2px solid var(--edge);
+  padding: 0.45rem 0.6rem 0.45rem 0.9rem;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+}
+.win-x {
+  display: inline-flex;
+  height: 1.35rem;
+  width: 1.35rem;
+  align-items: center;
+  justify-content: center;
+  border: 1.5px solid currentColor;
+  font-size: 0.8rem;
+  line-height: 1;
+}
+
+/* Botón principal: bloque naranja con sombra dura en el color del texto. */
 .btn-brand {
   background: var(--brand);
-  color: var(--on-brand);
-  border: 2.5px solid var(--outline);
-  box-shadow: 3px 3px 0 var(--shadow);
-  transition: transform 0.15s ease, box-shadow 0.15s ease;
+  color: var(--on-tone);
+  border: 2px solid var(--edge);
+  box-shadow: 4px 4px 0 var(--edge);
+  transition: transform 0.12s ease, box-shadow 0.12s ease;
 }
-.btn-brand:hover { transform: translate(-1px, -1px); box-shadow: 4px 4px 0 var(--shadow); }
-.btn-brand:active { transform: translate(2px, 2px); box-shadow: 1px 1px 0 var(--shadow); }
-/* El único resplandor de la pantalla: como el aura del arma, guía la mirada al CTA del hero. */
-.btn-glow { box-shadow: 3px 3px 0 var(--shadow), 0 0 28px color-mix(in srgb, var(--brand) 55%, transparent); }
-.btn-glow:hover { box-shadow: 4px 4px 0 var(--shadow), 0 0 36px color-mix(in srgb, var(--brand) 65%, transparent); }
+.btn-brand:hover { transform: translate(-2px, -2px); box-shadow: 6px 6px 0 var(--edge); }
+.btn-brand:active { transform: translate(3px, 3px); box-shadow: 1px 1px 0 var(--edge); }
+.btn-glow { }
 
-/* Secundario: contorno en tinta, relleno de superficie. */
+/* Secundario: contorno con la misma sombra dura. */
 .btn-outline {
-  background: var(--surface);
+  background: var(--bg);
   color: var(--fg);
-  border: 2.5px solid var(--outline);
-  box-shadow: 3px 3px 0 var(--shadow);
-  transition: transform 0.15s ease, box-shadow 0.15s ease;
+  border: 2px solid var(--edge);
+  box-shadow: 4px 4px 0 var(--edge);
+  transition: transform 0.12s ease, box-shadow 0.12s ease;
 }
-.btn-outline:hover { transform: translate(-1px, -1px); box-shadow: 4px 4px 0 var(--shadow); }
+.btn-outline:hover { transform: translate(-2px, -2px); box-shadow: 6px 6px 0 var(--edge); }
+.btn-outline:active { transform: translate(3px, 3px); box-shadow: 1px 1px 0 var(--edge); }
+@media (prefers-reduced-motion: reduce) {
+  .btn-brand:hover, .btn-brand:active, .btn-outline:hover, .btn-outline:active { transform: none; }
+}
 
-/* Etiqueta dorada ligeramente girada (energía diagonal). */
-.tag-badge {
+/* Etiqueta de sección con nombre de archivo (servicios.js, proyectos/...). */
+.file-tag {
   display: inline-block;
-  background: var(--gold);
-  color: var(--ink);
-  border: 2px solid var(--outline);
   border-radius: 999px;
-  padding: 0.15rem 0.75rem;
-  transform: rotate(-2deg);
-  box-shadow: 2px 2px 0 var(--shadow);
+  padding: 0.1rem 0.7rem;
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
 }
 
-/* Portada: emblema diagonal grande detrás (como el emblema del banner) en rojo y dorado. */
-.hero-glow { position: relative; overflow: hidden; isolation: isolate; }
-.hero-glow::before,
-.hero-glow::after {
-  content: "";
-  position: absolute;
-  z-index: -1;
-  pointer-events: none;
-}
-.hero-glow::before {
-  right: -8%;
-  top: -30%;
-  width: 46%;
-  height: 170%;
-  background: color-mix(in srgb, var(--brand) var(--glow), transparent);
-  transform: rotate(18deg);
-}
-.hero-glow::after {
-  right: 22%;
-  top: -30%;
-  width: 3.5%;
-  height: 170%;
-  background: color-mix(in srgb, var(--gold) calc(var(--glow) * 2.5), transparent);
-  transform: rotate(18deg);
-}
-
-/* Motivo de brillo: tres círculos decrecientes, como los reflejos del pelo. */
-.sparkles { position: relative; }
-.sparkles::after {
-  content: "";
-  position: absolute;
-  right: -22%;
-  top: -22%;
-  width: 40%;
-  height: 40%;
-  pointer-events: none;
-  background:
-    radial-gradient(circle at 70% 25%, var(--gold) 0 11%, transparent 12%),
-    radial-gradient(circle at 42% 45%, var(--gold) 0 7%, transparent 8%),
-    radial-gradient(circle at 22% 68%, var(--gold) 0 4.5%, transparent 5.5%);
-}
-
-/* Banda con corte diagonal arriba y abajo (contacto). */
-.band-slant {
-  background: var(--bg-soft);
-  clip-path: polygon(0 3.5rem, 100% 0, 100% calc(100% - 3.5rem), 0 100%);
-  padding-block: 3.5rem;
-}
-
-:focus-visible { outline: 2.5px solid var(--cyan); outline-offset: 3px; border-radius: 6px; }
+:focus-visible { outline: 2.5px solid var(--t-yellow); outline-offset: 3px; border-radius: 4px; }
 
 details > summary { list-style: none; }
 details > summary::-webkit-details-marker { display: none; }
 details[open] > summary .faq-icon { transform: rotate(45deg); }
 
-::selection { background: color-mix(in srgb, var(--gold) 55%, transparent); }
+::selection { background: color-mix(in srgb, var(--t-yellow) 60%, transparent); color: var(--on-tone); }

@@ -1,5 +1,6 @@
 import '@fontsource-variable/inter';
 import '@fontsource-variable/jetbrains-mono';
+import '@fontsource-variable/bricolage-grotesque';
 import '../globals.css';
 import { notFound } from 'next/navigation';
 import { site } from '@/site.config';
