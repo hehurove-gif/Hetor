@@ -35,17 +35,18 @@ export const site = {
   doptaLogo: '/clients/dopta-logo.svg',
 
   // Herramientas públicas y de código abierto (cada una es su propio repo y Worker).
-  // `url` es donde viven hoy; `path` es la ruta final en hetor.dev/tools/<herramienta>.
-  // Mientras `toolsEnabled` sea false se enlaza a `url`. Cuando estén activas las rutas
-  // (ver wrangler.domain.jsonc), ponlo en true y los enlaces pasan a `path`.
-  toolsEnabled: false,
+  // `path` es su ruta en hetor.dev/tools/<herramienta> (la declara el wrangler.jsonc de cada repo);
+  // `url` es su dirección workers.dev, que se usa si `toolsEnabled` es false.
+  toolsEnabled: true,
   tools: [
     { id: 'bracket', path: '/tools/bracket/', url: 'https://bracket-generator.hehurove.workers.dev/', repo: 'Bracket-Generator' },
     { id: 'qr', path: '/tools/qr/', url: 'https://qr.hehurove.workers.dev/', repo: 'QR' },
     { id: 'svg', path: '/tools/svg/', url: 'https://svg-converter.hehurove.workers.dev/', repo: 'SVG-Converter' },
-    // live: false muestra "Próximamente" y oculta el enlace de apertura. Cambia a true cuando el Worker ya sirva la app.
-    { id: 'palette', path: '/tools/palette/', url: 'https://image-to-palette.hehurove.workers.dev/', repo: 'Image-to-palette', live: false },
     { id: 'markdown', path: '/tools/markdown/', url: 'https://markdown-md-converter.hehurove.workers.dev/', repo: 'MarkDown-MD-Converter' },
     { id: 'brickout', path: '/tools/brick-out/', url: 'https://brick-out.hehurove.workers.dev/', repo: 'Brick-Out' },
+    { id: 'integral', path: '/tools/integral/', url: 'https://integral.hehurove.workers.dev/', repo: 'Integral' },
+    { id: 'plantilla', path: '/tools/plantilla-administracion/', url: 'https://plantilla-administracion.hehurove.workers.dev/', repo: 'plantilla-administracion' },
+    // live: false muestra "Próximamente" y oculta el enlace de apertura. Cambia a true cuando el Worker ya sirva la app.
+    { id: 'palette', path: '/tools/palette/', url: 'https://image-to-palette.hehurove.workers.dev/', repo: 'Image-to-palette', live: false },
   ],
 };

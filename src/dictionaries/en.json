@@ -288,7 +288,7 @@
     "back": "← Back to home",
     "openSource": "Open source",
     "metaTitle": "Tools | Hetor’s public tools",
-    "metaDescription": "Free, open-source tools: bracket generator, QR code generator, image to SVG, image to color palette and documents to Markdown.",
+    "metaDescription": "Free, open-source tools: bracket generator, QR code generator, image to SVG, image to color palette, documents to Markdown, an integral calculator and more.",
     "soon": "Coming soon",
     "palette": {
       "tag": "Utility · Free",
@@ -315,6 +315,27 @@
       "title": "Brick Out",
       "text": "A brick-and-ball game I use as a background for my TikTok videos. Open it and play whenever you like.",
       "stack": []
+    },
+    "integral": {
+      "tag": "Utility · Free",
+      "title": "Integral calculator",
+      "text": "Solve indefinite, definite and area integrals step by step, with my own symbolic engine (no AI).",
+      "stack": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ]
+    },
+    "plantilla": {
+      "tag": "Template · Test",
+      "title": "Admin template",
+      "text": "A test template for trying out Pages CMS: content is edited from a panel and each change is saved as a commit, with no database.",
+      "stack": [
+        "React",
+        "TypeScript",
+        "Vite",
+        "Pages CMS"
+      ]
     }
   }
 }

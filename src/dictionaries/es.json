@@ -288,7 +288,7 @@
     "back": "← Volver al inicio",
     "openSource": "Código abierto",
     "metaTitle": "Tools | Herramientas públicas de Hetor",
-    "metaDescription": "Herramientas gratuitas y de código abierto: generador de brackets, generador de QR, imagen a SVG, imagen a paleta de colores y documentos a Markdown.",
+    "metaDescription": "Herramientas gratuitas y de código abierto: generador de brackets, generador de QR, imagen a SVG, imagen a paleta de colores, documentos a Markdown, calculadora de integrales y más.",
     "soon": "Próximamente",
     "palette": {
       "tag": "Utilidad · Gratis",
@@ -315,6 +315,27 @@
       "title": "Brick Out",
       "text": "Juego de bloques y pelota que uso como fondo para mis videos de TikTok. Ábrelo y juégalo cuando quieras.",
       "stack": []
+    },
+    "integral": {
+      "tag": "Utilidad · Gratis",
+      "title": "Calculadora de integrales",
+      "text": "Resuelve integrales indefinidas, definidas y de áreas paso a paso, con un motor simbólico propio (sin IA).",
+      "stack": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ]
+    },
+    "plantilla": {
+      "tag": "Plantilla · De prueba",
+      "title": "Plantilla de administración",
+      "text": "Es una plantilla de prueba para usar Pages CMS: el contenido se edita desde un panel y cada cambio se guarda como commit, sin base de datos.",
+      "stack": [
+        "React",
+        "TypeScript",
+        "Vite",
+        "Pages CMS"
+      ]
     }
   }
 }
