@@ -1,4 +1,4 @@
-# Hetor · hetor.dev (prototipo)
+# Hetor · [hetor.dev](https://hetor.dev)
 
 Next.js 16 + Tailwind CSS 4, en JavaScript. Bilingüe (/es y /en), tema que sigue al dispositivo, y una sección que lee tus repos de GitHub con su API.
 
@@ -54,7 +54,7 @@ Genera la carpeta `out/`: HTML, CSS y JS listos para subir a cualquier hosting (
 
 - **Idioma:** `public/index.html` decide a dónde mandar a quien entra a `/` (idioma guardado → idioma del navegador → español; si no hay coincidencia, inglés). El selector de idioma guarda la elección en el navegador.
 - **GitHub demo:** la lista se genera al compilar, así que se actualiza en cada despliegue.
-- **Variables:** define `NEXT_PUBLIC_SITE_URL` (p. ej. `https://hetor.dev`) en el panel del hosting; sin ella, las imágenes de vista previa apuntan a localhost.
+- **Dominio:** `wrangler.jsonc` declara `hetor.dev` como Custom Domain. En el build de producción la URL por defecto es `https://hetor.dev`; `NEXT_PUBLIC_SITE_URL` solo hace falta para usar otra (si ya existe en el panel con otro valor, tiene prioridad).
 - **Cloudflare Pages:** conecta el repositorio de GitHub; Build command `npm run build`, Build output directory `out`. Cada `git push` publica solo. `public/_headers` declara el tipo de la imagen de vista previa.
 - **Cloudflare Workers (como está publicado):** `wrangler.jsonc` define el nombre, la carpeta `out` y los registros (observability). Con él, Deploy command = `npx wrangler deploy` y Preview command = `npx wrangler versions upload`.
 - **GITHUB_READ_TOKEN (opcional):** en Cloudflare, Settings → Build → Variables and secrets, tipo **Secret**. Token de GitHub de solo lectura (fine-grained, repos públicos, sin permisos extra).

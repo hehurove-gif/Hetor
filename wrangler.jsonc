@@ -9,6 +9,12 @@
     "not_found_handling": "404-page"
   },
 
+  // Dominio propio. El Worker de Hetor atiende todo hetor.dev; las herramientas se enganchan
+  // después en /tools/<herramienta> con rutas en sus propios Workers (tienen prioridad).
+  "routes": [{ "pattern": "hetor.dev", "custom_domain": true }],
+  // Al declarar rutas, Wrangler apaga la URL *.workers.dev; se deja activa para no romper enlaces anteriores.
+  "workers_dev": true,
+
   // Registros (logs) en el panel de Cloudflare: Workers & Pages → hetor → Observability.
   "observability": {
     "logs": {

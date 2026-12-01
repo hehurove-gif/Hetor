@@ -1,7 +1,9 @@
 /* Configuración central del sitio. Lo que cambia con frecuencia vive aquí. */
 export const site = {
   name: 'Hetor',
-  url: process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000',
+  url:
+    process.env.NEXT_PUBLIC_SITE_URL ||
+    (process.env.NODE_ENV === 'development' ? 'http://localhost:3000' : 'https://hetor.dev'),
 
   // Idiomas. Para agregar uno: añade el código aquí y crea src/dictionaries/<codigo>.json
   locales: ['es', 'en'],
@@ -34,7 +36,7 @@ export const site = {
 
   // Herramientas públicas y de código abierto (cada una es su propio repo y Worker).
   // `url` es donde viven hoy; `path` es la ruta final en hetor.dev/tools/<herramienta>.
-  // Mientras `toolsEnabled` sea false se enlaza a `url`. Al comprar el dominio y activar las rutas
+  // Mientras `toolsEnabled` sea false se enlaza a `url`. Cuando estén activas las rutas
   // (ver wrangler.domain.jsonc), ponlo en true y los enlaces pasan a `path`.
   toolsEnabled: false,
   tools: [
