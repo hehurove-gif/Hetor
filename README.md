@@ -1,6 +1,10 @@
 # Hetor · [hetor.dev](https://hetor.dev)
 
-Next.js 16 + Tailwind CSS 4, en JavaScript. Bilingüe (/es y /en), tema que sigue al dispositivo, y una sección que lee tus repos de GitHub con su API.
+Sitio personal bilingüe (español e inglés) hecho con Next.js 16 y Tailwind CSS 4. Incluye portafolio, clientes y proyectos, una demo de repositorios de GitHub y el catálogo de herramientas públicas en `/{lang}/tools`.
+
+## Herramientas públicas
+
+La página `/es/tools` (y `/en/tools`) presenta herramientas gratuitas y de código abierto: generador de QR, conversor de imagen a SVG, generador de brackets, imagen a paleta de colores, documentos a Markdown, Brick Out, calculadora de integrales y plantilla de administración. Las fichas se mantienen en `src/dictionaries/es.json` y `src/dictionaries/en.json`; las herramientas enlazadas viven en repositorios separados.
 
 ## Qué necesitas instalar
 
@@ -14,13 +18,13 @@ No hay que instalar Next.js ni Tailwind por separado: `npm install` los trae.
 ```bash
 npm install
 cp .env.example .env.local     # en Windows PowerShell: copy .env.example .env.local
-# edita .env.local y pon tu WhatsApp (código de país + número, solo dígitos)
+# opcional: define NEXT_PUBLIC_WHATSAPP para cambiar el contacto predeterminado
 npm run dev
 ```
 
 Abre http://localhost:3000. Te redirige a /es o /en según el idioma de tu navegador.
 
-- Mientras no pongas tu número de WhatsApp, los botones salen con borde punteado y la pista "Falta configurar…" (solo en desarrollo). En producción esos botones no se muestran.
+- `NEXT_PUBLIC_WHATSAPP` es opcional; si no se define, se usa el contacto predeterminado de `src/site.config.js`.
 - Después de cambiar `.env.local`, reinicia `npm run dev`.
 
 ## Dónde se edita cada cosa
@@ -42,7 +46,7 @@ La tarjeta de KOA eSports se controla con `showKOA` en `src/site.config.js`. Pon
 
 ## Demo de GitHub
 
-`src/lib/github.js` consulta la API pública de GitHub y guarda el resultado una hora. Sin token hay un límite de peticiones; si lo alcanzas, la sección muestra un aviso en lugar de romperse. Opcional: pon `GITHUB_READ_TOKEN` en `.env.local` (solo en servidor, nunca en el navegador).
+La lista de repositorios se obtiene durante el build estático y se actualiza al volver a compilar y desplegar. Sin token, GitHub puede limitar las consultas; si hace falta, define `GITHUB_READ_TOKEN` en `.env.local` (solo servidor, nunca en el navegador).
 
 ## Producción (sitio estático)
 
