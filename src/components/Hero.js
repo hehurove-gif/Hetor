@@ -16,7 +16,7 @@ export default function Hero({ dict, whatsapp }) {
         </div>
       </div>
       <Image
-        src="/profile/chingadera.png"
+        src="/profile/hetor-dibujo.png"
         alt={h.photoAlt}
         width={256}
         height={256}
