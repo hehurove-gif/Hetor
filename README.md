@@ -42,7 +42,7 @@ Para agregar un idioma: añade el código en `locales` de `site.config.js`, crea
 
 ## Caso KOA
 
-La tarjeta de KOA eSports se controla con `showKOA` en `src/site.config.js`. Ponla en `false` si todavía no tienes la confirmación de KOA para mostrarlo.
+Las tarjetas de KOA (HUB, eSports, XHOCK, Wellness, Pawer Run y Players Tracking) se controlan con `showKOA` en `src/site.config.js`. Ponlo en `false` si todavía no tienes la confirmación de KOA para mostrarlo.
 
 ## Demo de GitHub
 

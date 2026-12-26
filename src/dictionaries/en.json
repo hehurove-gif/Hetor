@@ -89,15 +89,16 @@
       "logoAlt": "KOA eSports logo"
     },
     "dopta": {
-      "tag": "Website · In progress",
+      "tag": "Website · Database · Finished",
       "title": "DOPTA",
-      "text": "Web version of a dog adoption marketplace in Mexico City. Work in progress: it uses a database.",
+      "text": "Dog adoption platform for shelters in Mexico City, with a catalog, adoption requests and dashboards for shelters and the administrator. Team project.",
       "stack": [
         "HTML",
         "CSS",
         "JavaScript",
-        "Android Studio",
-        "Database"
+        "Node.js",
+        "Express",
+        "MySQL"
       ]
     },
     "xhock": {
@@ -113,6 +114,55 @@
         "Refactoring"
       ],
       "logoAlt": "KOA XHOCK logo"
+    },
+    "hub": {
+      "tag": "Website · Landing",
+      "title": "KOA HUB",
+      "text": "KOA's main page, bringing KOA eSports, XHOCK and Wellness together under one domain.",
+      "stack": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Cloudflare Workers"
+      ],
+      "logoAlt": "KOA logo"
+    },
+    "wellness": {
+      "tag": "Website · Wellness · In progress",
+      "title": "KOA Wellness",
+      "text": "Website for wellness experiences. The admin panel, accounts and Stripe tickets are being prepared.",
+      "stack": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Cloudflare Workers"
+      ],
+      "logoAlt": "KOA Wellness logo"
+    },
+    "pawer": {
+      "tag": "Registration · In progress",
+      "title": "Pawer Run 2027",
+      "text": "Registration site for KOA's charity 5K race in Chapultepec; part of each ticket supports Milagros Caninos.",
+      "stack": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "Supabase"
+      ],
+      "logoAlt": "Pawer Run logo"
+    },
+    "tracker": {
+      "tag": "Internal tool",
+      "title": "KOA Players Tracking",
+      "text": "Private dashboard for KOA eSports staff: pulls tournaments from start.gg, rates each player’s performance and tracks attendance points.",
+      "stack": [
+        "Cloudflare Workers",
+        "D1",
+        "Hono",
+        "Tailwind CSS",
+        "start.gg"
+      ],
+      "logoAlt": "KOA eSports logo"
     }
   },
   "github": {

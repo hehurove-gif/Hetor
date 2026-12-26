@@ -89,15 +89,16 @@
       "logoAlt": "Logo de KOA eSports"
     },
     "dopta": {
-      "tag": "Sitio web · En desarrollo",
+      "tag": "Sitio web · Base de datos · Terminado",
       "title": "DOPTA",
-      "text": "Versión web de un marketplace de adopción de perros en la Ciudad de México. Trabajo en progreso: usa base de datos.",
+      "text": "Plataforma de adopción de perros en refugios de la Ciudad de México, con catálogo, solicitudes de adopción y paneles para refugios y administrador. Proyecto en equipo.",
       "stack": [
         "HTML",
         "CSS",
         "JavaScript",
-        "Android Studio",
-        "Base de datos"
+        "Node.js",
+        "Express",
+        "MySQL"
       ]
     },
     "xhock": {
@@ -113,6 +114,55 @@
         "Refactorización"
       ],
       "logoAlt": "Logo de KOA XHOCK"
+    },
+    "hub": {
+      "tag": "Sitio web · Landing",
+      "title": "KOA HUB",
+      "text": "Página principal de KOA, que reúne KOA eSports, XHOCK y Wellness en un solo dominio.",
+      "stack": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Cloudflare Workers"
+      ],
+      "logoAlt": "Logo de KOA"
+    },
+    "wellness": {
+      "tag": "Sitio web · Bienestar · En desarrollo",
+      "title": "KOA Wellness",
+      "text": "Sitio de experiencias de bienestar. El panel de administración, las cuentas y los boletos con Stripe están en preparación.",
+      "stack": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Cloudflare Workers"
+      ],
+      "logoAlt": "Logo de KOA Wellness"
+    },
+    "pawer": {
+      "tag": "Inscripciones · En desarrollo",
+      "title": "Pawer Run 2027",
+      "text": "Sitio de inscripción para la carrera 5K con causa de KOA en Chapultepec; parte del boleto apoya a Milagros Caninos.",
+      "stack": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "Supabase"
+      ],
+      "logoAlt": "Logo de Pawer Run"
+    },
+    "tracker": {
+      "tag": "Herramienta interna",
+      "title": "KOA Players Tracking",
+      "text": "Panel privado para el staff de KOA eSports: baja torneos de start.gg, calcula el rendimiento de cada jugador y lleva puntos de asistencia.",
+      "stack": [
+        "Cloudflare Workers",
+        "D1",
+        "Hono",
+        "Tailwind CSS",
+        "start.gg"
+      ],
+      "logoAlt": "Logo de KOA eSports"
     }
   },
   "github": {
