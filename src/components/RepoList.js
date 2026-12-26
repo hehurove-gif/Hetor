@@ -69,11 +69,11 @@ export default function RepoList({ repos, dict, lang }) {
 
       {total > 1 && (
         <nav aria-label={g.pagination} className="mt-6 flex items-center justify-center gap-4">
-          <Flecha dir="prev" label={g.prev} disabled={pagina === 0} onClick={() => setPagina((p) => Math.max(0, p - 1))} />
+          <Flecha dir="prev" label={g.prev} disabled={actual === 0} onClick={() => setPagina(Math.max(0, actual - 1))} />
           <span role="status" aria-live="polite" className="text-sm text-muted">
-            {pagina + 1} / {total}
+            {actual + 1} / {total}
           </span>
-          <Flecha dir="next" label={g.next} disabled={pagina >= total - 1} onClick={() => setPagina((p) => Math.min(total - 1, p + 1))} />
+          <Flecha dir="next" label={g.next} disabled={actual >= total - 1} onClick={() => setPagina(Math.min(total - 1, actual + 1))} />
         </nav>
       )}
     </>
