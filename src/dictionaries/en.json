@@ -167,7 +167,7 @@
     "details": "Details",
     "group": {
       "title": "KOA",
-      "text": "I'm a programmer at KOA, a sports and eSports organization. There I work on its public sites, ticket sales, event registration and an internal tool for the staff, from the main page to the connections with other services and record keeping. What I've built for KOA:",
+      "text": "I code at KOA (sports and eSports): websites, tickets, sign-ups and internal tools.",
       "show": "See all {n} projects",
       "hide": "Hide projects"
     }

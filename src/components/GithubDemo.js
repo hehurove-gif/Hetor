@@ -21,7 +21,7 @@ export default async function GithubDemo({ dict, lang }) {
         href={`https://github.com/${site.github}`}
         target="_blank"
         rel="noopener noreferrer"
-        className="link mt-6 inline-block font-semibold"
+        className="link mt-4 inline-flex min-h-11 items-center font-semibold"
       >
         {g.profile}
       </a>
