@@ -12,8 +12,14 @@ export default function Tools({ dict }) {
         const href = site.toolsEnabled ? path : url;
         return (
           <article key={id} className="flex min-w-0 flex-col border-t border-line py-7">
-            <h2 className="break-words text-2xl">{tool.title}</h2>
-            <p className="mt-1 text-sm text-muted">{tool.tag}, {t.openSource.toLowerCase()}</p>
+            <div className="flex items-center gap-4">
+              {/* Favicon de cada herramienta: public/icons/tools/<id>.svg. Es decorativo (el título ya la nombra). */}
+              <img src={`/icons/tools/${id}.svg`} alt="" width="48" height="48" className="size-12 shrink-0" />
+              <div className="min-w-0">
+                <h2 className="break-words text-2xl">{tool.title}</h2>
+                <p className="mt-1 text-sm text-muted">{tool.tag}, {t.openSource.toLowerCase()}</p>
+              </div>
+            </div>
             <p className="mt-3">{tool.text}</p>
             {tool.stack.length > 0 && <p className="mt-2 text-sm text-muted">{tool.stack.join(', ')}</p>}
             <div className="mt-auto flex flex-wrap items-center gap-x-5 gap-y-2 pt-4 font-semibold">
