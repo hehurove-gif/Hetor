@@ -24,14 +24,17 @@ export const site = {
   github: 'hehurove-gif', // usuario cuya lista de repos se muestra en la demo en vivo
   githubRevalidateSeconds: 3600, // (solo aplica si algún día vuelves a un servidor; en sitio estático la lista se actualiza en cada despliegue)
 
-  // Caso KOA: ponlo en false para ocultarlo (por ejemplo mientras KOA confirma el permiso).
+  // Proyectos KOA: ponlo en false para ocultarlos todos (por ejemplo mientras KOA confirma el permiso).
   showKOA: true,
   koaUrl: 'https://esports.koa-hub.com/',
   xhockUrl: 'https://koa-hub.com/tickets/', // venta de boletos XHOCK (en refactorización)
+  koaHubUrl: 'https://koa-hub.com/',
+  wellnessUrl: 'https://koa-hub.com/wellness/',
+  pawerRunUrl: '', // pon aquí su URL pública cuando esté lista y aparecerá "Ver sitio"
 
-  // DOPTA (versión web). Cuando la publiques, pon aquí su URL y aparecerá el enlace "Ver sitio".
-  // Para usar su logo: copia el archivo a public/clients/ y escribe la ruta, ej.: '/clients/dopta-logo.png'.
-  doptaUrl: '',
+  // DOPTA / PETCA (versión web, terminada). En Render.
+  doptaUrl: 'https://petca-cecyt-9.onrender.com/',
+  doptaRepoUrl: 'https://github.com/Hetor1709/PETCA-CECYT-9',
   doptaLogo: '/clients/dopta-logo.svg',
 
   // Herramientas públicas y de código abierto (cada una es su propio repo y Worker).
