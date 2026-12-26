@@ -26,10 +26,10 @@
     --muted: #a8b3cc;
     --accent: #9db1ff;
     --on-accent: #0e1526;
-    --f0: #1e3791; --f0-fg: #ffffff;
-    --f1: #0e533e; --f1-fg: #ffffff;
-    --f2: #7a5300; --f2-fg: #ffffff;
-    --f3: #552a78; --f3-fg: #ffffff;
+    --f0: #2344c4; --f0-fg: #ffffff;
+    --f1: #11664d; --f1-fg: #ffffff;
+    --f2: #f2b632; --f2-fg: #121c33;
+    --f3: #6b3494; --f3-fg: #ffffff;
     color-scheme: dark;
   }
 }
@@ -42,10 +42,10 @@
   --muted: #a8b3cc;
   --accent: #9db1ff;
   --on-accent: #0e1526;
-  --f0: #1e3791; --f0-fg: #ffffff;
-  --f1: #0e533e; --f1-fg: #ffffff;
-  --f2: #7a5300; --f2-fg: #ffffff;
-  --f3: #552a78; --f3-fg: #ffffff;
+  --f0: #2344c4; --f0-fg: #ffffff;
+  --f1: #11664d; --f1-fg: #ffffff;
+  --f2: #f2b632; --f2-fg: #121c33;
+  --f3: #6b3494; --f3-fg: #ffffff;
   color-scheme: dark;
 }
 
@@ -102,7 +102,7 @@ details[open] > summary ~ * { animation: subir 200ms var(--ease-out-fuerte); }
   .btn-brand:active, .btn-outline:active { transform: none; }
 }
 
-/* Tarjetas de proyectos y repositorios: cuatro colores, pastel en modo claro y profundos en oscuro. */
+/* Tarjetas de proyectos y repositorios: cuatro colores, pastel en modo claro e intensos en oscuro. */
 .ficha { display: flex; flex-direction: column; min-width: 0; height: 100%; border-radius: 8px; padding: 1.25rem; transition: transform 160ms var(--ease-out-fuerte); }
 .ficha-0 { background: var(--f0); color: var(--f0-fg); }
 .ficha-1 { background: var(--f1); color: var(--f1-fg); }
