@@ -1,10 +1,18 @@
 'use client';
 
-import { useState } from 'react';
+import { useState, useSyncExternalStore } from 'react';
 import { colorFicha } from '@/lib/color';
 import { tipoRepo } from '@/lib/repoTipo';
 
-const POR_PAGINA = 6;
+/* En celular se muestran menos repos por página para acortar el recorrido. */
+const CELULAR = '(max-width: 639px)';
+function suscribir(avisar) {
+  const mq = window.matchMedia(CELULAR);
+  mq.addEventListener('change', avisar);
+  return () => mq.removeEventListener('change', avisar);
+}
+const porPaginaActual = () => (window.matchMedia(CELULAR).matches ? 3 : 6);
+const porPaginaServidor = () => 6;
 
 function fecha(iso, lang) {
   if (!iso) return '';
@@ -30,8 +38,10 @@ function Flecha({ dir, disabled, onClick, label }) {
 export default function RepoList({ repos, dict, lang }) {
   const g = dict.github;
   const [pagina, setPagina] = useState(0);
-  const total = Math.max(1, Math.ceil(repos.length / POR_PAGINA));
-  const visibles = repos.slice(pagina * POR_PAGINA, (pagina + 1) * POR_PAGINA);
+  const porPagina = useSyncExternalStore(suscribir, porPaginaActual, porPaginaServidor);
+  const total = Math.max(1, Math.ceil(repos.length / porPagina));
+  const actual = Math.min(pagina, total - 1); // al girar el celular cambia el total de páginas
+  const visibles = repos.slice(actual * porPagina, (actual + 1) * porPagina);
 
   return (
     <>
@@ -59,11 +69,11 @@ export default function RepoList({ repos, dict, lang }) {
 
       {total > 1 && (
         <nav aria-label={g.pagination} className="mt-6 flex items-center justify-center gap-4">
-          <Flecha dir="prev" label={g.prev} disabled={pagina === 0} onClick={() => setPagina((p) => Math.max(0, p - 1))} />
+          <Flecha dir="prev" label={g.prev} disabled={actual === 0} onClick={() => setPagina(Math.max(0, actual - 1))} />
           <span role="status" aria-live="polite" className="text-sm text-muted">
-            {pagina + 1} / {total}
+            {actual + 1} / {total}
           </span>
-          <Flecha dir="next" label={g.next} disabled={pagina >= total - 1} onClick={() => setPagina((p) => Math.min(total - 1, p + 1))} />
+          <Flecha dir="next" label={g.next} disabled={actual >= total - 1} onClick={() => setPagina(Math.min(total - 1, actual + 1))} />
         </nav>
       )}
     </>

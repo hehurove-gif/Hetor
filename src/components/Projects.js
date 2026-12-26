@@ -88,7 +88,8 @@ export default function Projects({ dict, children }) {
       {site.showKOA ? (
         <KoaGrupo
           titulo={p.group.title}
-          resumen={`${p.group.text} ${koa.map((x) => x.title).join(', ')}.`}
+          resumen={p.group.text}
+          proyectos={koa.map((x) => x.title)}
           ver={p.group.show.replace('{n}', koa.length)}
           ocultar={p.group.hide}
           logo={<Image src="/clients/koa-logo.png" alt="" width={56} height={56} className="h-14 w-14 rounded-md" />}

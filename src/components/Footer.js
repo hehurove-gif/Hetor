@@ -26,10 +26,10 @@ export default function Footer({ dict, lang }) {
           <p className="mt-2 max-w-xs text-muted">{f.blurb}</p>
         </div>
         <nav aria-label={f.nav}>
-          <ul className="space-y-2">
+          <ul>
             {[...SECCIONES.map((id) => [`/${lang}#${id}`, dict.nav[id]]), [`/${lang}/tools`, dict.nav.tools]].map(([href, label]) => (
               <li key={href}>
-                <a href={href} className="hover:text-accent">{label}</a>
+                <a href={href} className="flex min-h-11 items-center hover:text-accent">{label}</a>
               </li>
             ))}
           </ul>

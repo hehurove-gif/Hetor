@@ -16,7 +16,7 @@
     "services": "Services",
     "projects": "Projects",
     "about": "About",
-    "packages": "Packages",
+    "packages": "Quote",
     "faq": "FAQ",
     "tools": "Tools"
   },
@@ -31,7 +31,7 @@
   "hero": {
     "eyebrow": "Hi, I'm Hetor",
     "title": "Websites for your business",
-    "subtitle": "I build fast websites that are easy to understand. They can show your location on a map, your reviews, your social media or take online payments, so customers find everything in one place.",
+    "subtitle": "Fast, clear websites so your customers can find you and message you.",
     "stackLabel": "Tools I use",
     "stack": [
       "HTML5",
@@ -167,7 +167,7 @@
     "details": "Details",
     "group": {
       "title": "KOA",
-      "text": "I'm a programmer at KOA, a sports and eSports organization. There I work on its public sites, ticket sales, event registration and an internal tool for the staff, from the main page to the connections with other services and record keeping. What I've built for KOA:",
+      "text": "I code at KOA (sports and eSports): websites, tickets, sign-ups and internal tools.",
       "show": "See all {n} projects",
       "hide": "Hide projects"
     }
@@ -402,7 +402,7 @@
   },
   "cookies": {
     "label": "Cookie notice",
-    "text": "May I count your visit? I use Google Analytics, which stores cookies to see which parts of the page are used and how many people message me. If you decline, the page works the same.",
+    "text": "I use Google Analytics cookies to count visits. Is that OK?",
     "accept": "Accept",
     "reject": "Decline",
     "change": "Cookie settings"

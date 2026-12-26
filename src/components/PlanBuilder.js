@@ -44,7 +44,7 @@ export default function PlanBuilder({ dict, lang, whatsappNumber }) {
     <div className="grid gap-8">
       <fieldset className="min-w-0">
         <legend className="mb-4 text-lg font-medium">{p.legend}</legend>
-        <div className="grid gap-3 sm:grid-cols-2">
+        <div className="grid gap-2 sm:grid-cols-2 sm:gap-3">
           {OPTIONS.map((id) => {
             const o = p.options[id];
             const marcado = seleccion.includes(id);
@@ -52,7 +52,7 @@ export default function PlanBuilder({ dict, lang, whatsappNumber }) {
             return (
               <label
                 key={id}
-                className={`relative flex min-w-0 cursor-pointer gap-3 rounded-md border p-4 transition-colors ${
+                className={`relative flex min-w-0 cursor-pointer gap-3 rounded-md border p-3 transition-colors sm:p-4 ${
                   marcado ? 'border-accent bg-surface' : 'border-line hover:border-accent'
                 } ${atenuado ? 'text-muted opacity-70' : ''}`}
               >

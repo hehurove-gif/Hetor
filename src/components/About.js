@@ -1,4 +1,5 @@
 import Section from '@/components/Section';
+import Stack from '@/components/Stack';
 
 export default function About({ dict }) {
   const a = dict.about;
@@ -9,6 +10,7 @@ export default function About({ dict }) {
           <p key={p}>{p}</p>
         ))}
       </div>
+      <Stack label={dict.hero.stackLabel} items={dict.hero.stack} />
     </Section>
   );
 }

@@ -19,7 +19,7 @@ export default async function Image({ params }) {
   if (!hasLocale(lang)) notFound();
   const dict = await getDictionary(lang);
 
-  const foto = await readFile(join(process.cwd(), 'public/profile/chingadera.png'));
+  const foto = await readFile(join(process.cwd(), 'public/profile/hetor-dibujo.png'));
   const fotoSrc = `data:image/png;base64,${foto.toString('base64')}`;
 
   return new ImageResponse(

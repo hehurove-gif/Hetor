@@ -16,9 +16,9 @@
     "services": "Servicios",
     "projects": "Proyectos",
     "about": "Sobre mí",
-    "packages": "Paquetes",
+    "packages": "Cotiza",
     "faq": "Preguntas",
-    "tools": "Tools"
+    "tools": "Herramientas"
   },
   "cta": {
     "whatsapp": "Hablemos por WhatsApp",
@@ -31,8 +31,8 @@
   "hero": {
     "eyebrow": "Hola, soy Hetor",
     "title": "Páginas web para tu negocio",
-    "subtitle": "Creo páginas rápidas y fáciles de entender. Puedo mostrar en ellas tu ubicación en el mapa, tus reseñas, tus redes o cobros en línea, para que tus clientes encuentren todo en un solo lugar.",
-    "stackLabel": "Herramientas que uso",
+    "subtitle": "Páginas rápidas y claras para que tus clientes te encuentren y te escriban.",
+    "stackLabel": "Tecnologías que uso",
     "stack": [
       "HTML5",
       "CSS",
@@ -167,7 +167,7 @@
     "details": "Ver detalles",
     "group": {
       "title": "KOA",
-      "text": "Soy programador en KOA, una organización de deportes y eSports. Ahí trabajo en sus sitios públicos, la venta de boletos, las inscripciones a eventos y una herramienta interna para el staff, desde la página principal hasta la conexión con otros servicios y el registro de información. Lo que he hecho para KOA:",
+      "text": "Programo en KOA (deportes y eSports): sitios web, boletos, inscripciones y herramientas internas.",
       "show": "Ver los {n} proyectos",
       "hide": "Ocultar proyectos"
     }
@@ -402,7 +402,7 @@
   },
   "cookies": {
     "label": "Aviso de cookies",
-    "text": "¿Me dejas contar las visitas? Uso Google Analytics, que guarda cookies para saber qué partes de la página se usan y cuántas personas me escriben. Si no aceptas, la página funciona igual.",
+    "text": "Uso cookies de Google Analytics para contar visitas. ¿Aceptas?",
     "accept": "Aceptar",
     "reject": "Rechazar",
     "change": "Cambiar cookies"
