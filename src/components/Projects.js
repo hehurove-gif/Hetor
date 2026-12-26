@@ -4,7 +4,7 @@ import { site } from '@/site.config';
 import { colorFicha } from '@/lib/color';
 import KoaGrupo from '@/components/KoaGrupo';
 
-function Logo({ src, alt, href, initial, oscuro }) {
+function Logo({ src, alt, href, initial, oscuro, claro }) {
   const caja = 'h-14 w-14 shrink-0 rounded-md border border-black/20';
   if (src) {
     const img = <Image
@@ -12,7 +12,7 @@ function Logo({ src, alt, href, initial, oscuro }) {
       alt={alt}
       width={56}
       height={56}
-      className={oscuro ? `${caja} bg-[#14171d] object-contain p-1.5` : `${caja} object-cover`}
+      className={oscuro ? `${caja} bg-[#14171d] object-contain p-1.5` : claro ? `${caja} bg-white object-contain` : `${caja} object-cover`}
     />;
     return href ? (
       <a href={href} target="_blank" rel="noopener noreferrer" aria-label={alt} className="shrink-0">
@@ -29,7 +29,7 @@ function Logo({ src, alt, href, initial, oscuro }) {
   );
 }
 
-function Proyecto({ color, tag, title, text, stack, href, linkLabel, detailsLabel, logo, logoAlt, logoOscuro, codeHref, codeLabel }) {
+function Proyecto({ color, tag, title, text, stack, href, linkLabel, detailsLabel, logo, logoAlt, logoOscuro, logoClaro, codeHref, codeLabel }) {
   const detalle = (
     <>
       <p>{text}</p>
@@ -39,7 +39,7 @@ function Proyecto({ color, tag, title, text, stack, href, linkLabel, detailsLabe
   return (
     <article className={`ficha ${color}`}>
       <div className="flex items-center gap-3">
-        <Logo src={logo} alt={logoAlt} href={href} initial={title.charAt(0)} oscuro={logoOscuro} />
+        <Logo src={logo} alt={logoAlt} href={href} initial={title.charAt(0)} oscuro={logoOscuro} claro={logoClaro} />
         <div className="min-w-0">
           <h3 className="break-words text-xl leading-tight">{title}</h3>
           <p className="mt-1 text-sm">{tag}</p>
@@ -81,7 +81,7 @@ export default function Projects({ dict, children }) {
     { ...p.tracker, logo: '/clients/koa-logo.png' },
   ];
   const dopta = (
-    <Proyecto {...p.dopta} {...comunes} color="ficha-2" href={site.doptaUrl} logo={site.doptaLogo} logoAlt={`Logo ${p.dopta.title}`} codeHref={site.doptaRepoUrl} />
+    <Proyecto {...p.dopta} {...comunes} color="ficha-1" href={site.doptaUrl} logo={site.doptaLogo} logoClaro logoAlt={`Logo ${p.dopta.title}`} codeHref={site.doptaRepoUrl} />
   );
   return (
     <Section id="projects" title={p.title} ancho>

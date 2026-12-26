@@ -11,6 +11,10 @@
   --muted: #4d5a75;
   --accent: #2344c4;
   --on-accent: #ffffff;
+  --f0: #d6defc; --f0-fg: #14245c;
+  --f1: #d0efd2; --f1-fg: #0b4433;
+  --f2: #ffdf8f; --f2-fg: #4a3300;
+  --f3: #f0d6f6; --f3-fg: #44195f;
   color-scheme: light;
 }
 @media (prefers-color-scheme: dark) {
@@ -22,6 +26,10 @@
     --muted: #a8b3cc;
     --accent: #9db1ff;
     --on-accent: #0e1526;
+    --f0: #1b3bae; --f0-fg: #ffffff;
+    --f1: #0c6543; --f1-fg: #ffffff;
+    --f2: #feaf1f; --f2-fg: #121c33;
+    --f3: #6d2c82; --f3-fg: #ffffff;
     color-scheme: dark;
   }
 }
@@ -34,6 +42,10 @@
   --muted: #a8b3cc;
   --accent: #9db1ff;
   --on-accent: #0e1526;
+  --f0: #1b3bae; --f0-fg: #ffffff;
+  --f1: #0c6543; --f1-fg: #ffffff;
+  --f2: #feaf1f; --f2-fg: #121c33;
+  --f3: #6d2c82; --f3-fg: #ffffff;
   color-scheme: dark;
 }
 
@@ -90,11 +102,12 @@ details[open] > summary ~ * { animation: subir 200ms var(--ease-out-fuerte); }
   .btn-brand:active, .btn-outline:active { transform: none; }
 }
 
-/* Tarjetas de proyectos y repositorios: tres colores fijos, iguales en modo claro y oscuro. */
+/* Tarjetas de proyectos y repositorios: cuatro colores, pastel en modo claro e intensos en oscuro. */
 .ficha { display: flex; flex-direction: column; min-width: 0; height: 100%; border-radius: 8px; padding: 1.25rem; transition: transform 160ms var(--ease-out-fuerte); }
-.ficha-0 { background: #2344c4; color: #ffffff; }
-.ficha-1 { background: #11664d; color: #ffffff; }
-.ficha-2 { background: #f2b632; color: #121c33; }
+.ficha-0 { background: var(--f0); color: var(--f0-fg); }
+.ficha-1 { background: var(--f1); color: var(--f1-fg); }
+.ficha-2 { background: var(--f2); color: var(--f2-fg); }
+.ficha-3 { background: var(--f3); color: var(--f3-fg); }
 .ficha a:focus-visible, .ficha summary:focus-visible, a.ficha:focus-visible { outline-color: currentColor; }
 .ficha a:focus-visible, .ficha summary:focus-visible { outline-offset: 2px; }
 a.ficha:focus-visible { outline-color: var(--fg); }
