@@ -97,3 +97,10 @@ details[open] > summary ~ * { animation: subir 200ms var(--ease-out-fuerte); }
 a.ficha:focus-visible { outline-color: var(--fg); }
 @media (hover: hover) and (pointer: fine) { .ficha:hover { transform: translateY(-2px); } }
 @media (prefers-reduced-motion: reduce) { .ficha:hover { transform: none; } }
+
+/* Proyectos de KOA al desplegarse. */
+.koa-panel[hidden] { display: none; }
+.koa-panel > li { animation: subir 250ms var(--ease-out-fuerte) backwards; }
+.koa-panel > li:nth-child(n + 2) { animation-delay: 50ms; }
+.koa-panel > li:nth-child(n + 4) { animation-delay: 100ms; }
+@media (prefers-reduced-motion: reduce) { .koa-panel > li { animation-name: aparecer; } }

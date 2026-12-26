@@ -2,6 +2,7 @@ import Image from 'next/image';
 import Section from '@/components/Section';
 import { site } from '@/site.config';
 import { colorFicha } from '@/lib/color';
+import KoaGrupo from '@/components/KoaGrupo';
 
 function Logo({ src, alt, href, initial, oscuro }) {
   const caja = 'h-14 w-14 shrink-0 rounded-md border border-black/20';
@@ -70,28 +71,38 @@ function Proyecto({ color, tag, title, text, stack, href, linkLabel, detailsLabe
 
 export default function Projects({ dict, children }) {
   const p = dict.projects;
-  const proyectos = [
-    ...(site.showKOA
-      ? [
-        { ...p.hub, href: site.koaHubUrl, logo: '/clients/koa-hub-logo.png', logoOscuro: true },
-        { ...p.koa, href: site.koaUrl, logo: '/clients/koa-logo.png' },
-        { ...p.xhock, href: site.xhockUrl, logo: '/clients/koa-xhock-logo.png', logoOscuro: true },
-        { ...p.wellness, href: site.wellnessUrl, logo: '/clients/koa-wellness-logo.png' },
-        { ...p.pawer, href: site.pawerRunUrl, logo: '/clients/pawer-run-logo.png', logoOscuro: true },
-        { ...p.tracker, logo: '/clients/koa-logo.png' },
-      ]
-      : []),
-    { ...p.dopta, href: site.doptaUrl, logo: site.doptaLogo, logoAlt: `Logo ${p.dopta.title}`, codeHref: site.doptaRepoUrl },
+  const comunes = { linkLabel: p.visit, detailsLabel: p.details, codeLabel: dict.tools.code };
+  const koa = [
+    { ...p.hub, href: site.koaHubUrl, logo: '/clients/koa-hub-logo.png', logoOscuro: true },
+    { ...p.koa, href: site.koaUrl, logo: '/clients/koa-logo.png' },
+    { ...p.xhock, href: site.xhockUrl, logo: '/clients/koa-xhock-logo.png', logoOscuro: true },
+    { ...p.wellness, href: site.wellnessUrl, logo: '/clients/koa-wellness-logo.png' },
+    { ...p.pawer, href: site.pawerRunUrl, logo: '/clients/pawer-run-logo.png', logoOscuro: true },
+    { ...p.tracker, logo: '/clients/koa-logo.png' },
   ];
+  const dopta = (
+    <Proyecto {...p.dopta} {...comunes} color="ficha-2" href={site.doptaUrl} logo={site.doptaLogo} logoAlt={`Logo ${p.dopta.title}`} codeHref={site.doptaRepoUrl} />
+  );
   return (
     <Section id="projects" title={p.title} ancho>
-      <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-        {proyectos.map((x, i) => (
-          <li key={x.title}>
-            <Proyecto {...x} color={colorFicha(i)} linkLabel={p.visit} detailsLabel={p.details} codeLabel={dict.tools.code} />
-          </li>
-        ))}
-      </ul>
+      {site.showKOA ? (
+        <KoaGrupo
+          titulo={p.group.title}
+          resumen={`${p.group.text} ${koa.map((x) => x.title).join(', ')}.`}
+          ver={p.group.show.replace('{n}', koa.length)}
+          ocultar={p.group.hide}
+          logo={<Image src="/clients/koa-logo.png" alt="" width={56} height={56} className="h-14 w-14 rounded-md" />}
+          aLado={dopta}
+        >
+          {koa.map((x, i) => (
+            <li key={x.title}>
+              <Proyecto {...x} {...comunes} color={colorFicha(i)} />
+            </li>
+          ))}
+        </KoaGrupo>
+      ) : (
+        <div className="max-w-md">{dopta}</div>
+      )}
       {children}
     </Section>
   );

@@ -164,7 +164,13 @@
       ],
       "logoAlt": "Logo de KOA eSports"
     },
-    "details": "Ver detalles"
+    "details": "Ver detalles",
+    "group": {
+      "title": "KOA",
+      "text": "Lo que he hecho para KOA:",
+      "show": "Ver los {n} proyectos",
+      "hide": "Ocultar proyectos"
+    }
   },
   "github": {
     "eyebrow": "En vivo",
