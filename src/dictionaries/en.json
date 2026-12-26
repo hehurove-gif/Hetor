@@ -399,5 +399,12 @@
         "Pages CMS"
       ]
     }
+  },
+  "cookies": {
+    "label": "Cookie notice",
+    "text": "May I count your visit? I use Google Analytics, which stores cookies to see which parts of the page are used and how many people message me. If you decline, the page works the same.",
+    "accept": "Accept",
+    "reject": "Decline",
+    "change": "Cookie settings"
   }
 }

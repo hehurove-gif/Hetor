@@ -1,4 +1,5 @@
 import SocialIcon from '@/components/SocialIcon';
+import CookiesButton from '@/components/CookiesButton';
 import { site } from '@/site.config';
 import { whatsappLink } from '@/lib/whatsapp';
 
@@ -53,6 +54,7 @@ export default function Footer({ dict, lang }) {
       </div>
       <p className="mx-auto w-full max-w-6xl px-5 pb-8 text-sm text-muted sm:px-8">
         © {new Date().getFullYear()} {site.name}. {f.rights}
+        {site.gaId && <CookiesButton label={dict.cookies.change} />}
       </p>
     </footer>
   );

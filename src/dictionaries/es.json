@@ -399,5 +399,12 @@
         "Pages CMS"
       ]
     }
+  },
+  "cookies": {
+    "label": "Aviso de cookies",
+    "text": "¿Me dejas contar las visitas? Uso Google Analytics, que guarda cookies para saber qué partes de la página se usan y cuántas personas me escriben. Si no aceptas, la página funciona igual.",
+    "accept": "Aceptar",
+    "reject": "Rechazar",
+    "change": "Cambiar cookies"
   }
 }
