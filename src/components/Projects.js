@@ -1,9 +1,10 @@
 import Image from 'next/image';
 import Section from '@/components/Section';
 import { site } from '@/site.config';
+import { colorFicha } from '@/lib/color';
 
 function Logo({ src, alt, href, initial, oscuro }) {
-  const caja = 'h-14 w-14 shrink-0 rounded-md border border-line';
+  const caja = 'h-14 w-14 shrink-0 rounded-md border border-black/20';
   if (src) {
     const img = <Image
       src={src}
@@ -21,62 +22,76 @@ function Logo({ src, alt, href, initial, oscuro }) {
     );
   }
   return (
-    <span aria-hidden="true" className={`${caja} flex items-center justify-center bg-surface text-xl text-accent`}>
+    <span aria-hidden="true" className={`${caja} flex items-center justify-center bg-white text-xl text-[#121c33]`}>
       {initial}
     </span>
   );
 }
 
-function Proyecto({ tag, title, text, stack, href, linkLabel, logo, logoAlt, logoOscuro, codeHref, codeLabel }) {
+function Proyecto({ color, tag, title, text, stack, href, linkLabel, detailsLabel, logo, logoAlt, logoOscuro, codeHref, codeLabel }) {
+  const detalle = (
+    <>
+      <p>{text}</p>
+      {stack?.length > 0 && <p className="mt-2 text-sm">{stack.join(', ')}</p>}
+    </>
+  );
   return (
-    <article className="aparece flex gap-4 py-7 first:pt-0 sm:gap-6">
-      <Logo src={logo} alt={logoAlt} href={href} initial={title.charAt(0)} oscuro={logoOscuro} />
-      <div className="min-w-0 max-w-[65ch]">
-        <h3 className="break-words text-2xl">{title}</h3>
-        <p className="mt-1 text-sm text-muted">{tag}</p>
-        <p className="mt-3">{text}</p>
-        {stack && stack.length > 0 && <p className="mt-2 text-sm text-muted">{stack.join(', ')}</p>}
-        {(href || codeHref) && (
-          <div className="mt-3 flex flex-wrap gap-x-6 gap-y-1 font-semibold">
-            {[[href, linkLabel], [codeHref, codeLabel]].map(([url, label]) =>
-              url ? (
-                <a key={url} href={url} target="_blank" rel="noopener noreferrer" aria-label={`${label}: ${title}`} className="link">
-                  {label}
-                </a>
-              ) : null
-            )}
-          </div>
-        )}
+    <article className={`ficha ${color}`}>
+      <div className="flex items-center gap-3">
+        <Logo src={logo} alt={logoAlt} href={href} initial={title.charAt(0)} oscuro={logoOscuro} />
+        <div className="min-w-0">
+          <h3 className="break-words text-xl leading-tight">{title}</h3>
+          <p className="mt-1 text-sm">{tag}</p>
+        </div>
       </div>
+      {/* En celular el texto se abre a demanda, para no alargar la página. */}
+      <div className="mt-4 hidden sm:block">{detalle}</div>
+      <details className="mt-3 sm:hidden">
+        <summary className="flex min-h-11 cursor-pointer items-center justify-between font-bold">
+          {detailsLabel}
+          <span className="faq-icon text-2xl transition-transform" aria-hidden="true">+</span>
+        </summary>
+        <div className="pt-1">{detalle}</div>
+      </details>
+      {(href || codeHref) && (
+        <div className="mt-auto flex flex-wrap gap-x-5 pt-2 font-bold sm:pt-4">
+          {[[href, linkLabel], [codeHref, codeLabel]].map(([url, label]) =>
+            url ? (
+              <a key={url} href={url} target="_blank" rel="noopener noreferrer" aria-label={`${label}: ${title}`} className="inline-flex min-h-11 items-center underline underline-offset-4 hover:decoration-2">
+                {label}
+              </a>
+            ) : null
+          )}
+        </div>
+      )}
     </article>
   );
 }
 
 export default function Projects({ dict, children }) {
   const p = dict.projects;
+  const proyectos = [
+    ...(site.showKOA
+      ? [
+        { ...p.hub, href: site.koaHubUrl, logo: '/clients/koa-hub-logo.png', logoOscuro: true },
+        { ...p.koa, href: site.koaUrl, logo: '/clients/koa-logo.png' },
+        { ...p.xhock, href: site.xhockUrl, logo: '/clients/koa-xhock-logo.png', logoOscuro: true },
+        { ...p.wellness, href: site.wellnessUrl, logo: '/clients/koa-wellness-logo.png' },
+        { ...p.pawer, href: site.pawerRunUrl, logo: '/clients/pawer-run-logo.png', logoOscuro: true },
+        { ...p.tracker, logo: '/clients/koa-logo.png' },
+      ]
+      : []),
+    { ...p.dopta, href: site.doptaUrl, logo: site.doptaLogo, logoAlt: `Logo ${p.dopta.title}`, codeHref: site.doptaRepoUrl },
+  ];
   return (
-    <Section id="projects" title={p.title}>
-      <div className="divide-y divide-line">
-        {site.showKOA && (
-          <>
-            <Proyecto {...p.hub} href={site.koaHubUrl} linkLabel={p.visit} logo="/clients/koa-hub-logo.png" logoAlt={p.hub.logoAlt} logoOscuro />
-            <Proyecto {...p.koa} href={site.koaUrl} linkLabel={p.visit} logo="/clients/koa-logo.png" logoAlt={p.koa.logoAlt} />
-            <Proyecto {...p.xhock} href={site.xhockUrl || undefined} linkLabel={p.visit} logo="/clients/koa-xhock-logo.png" logoAlt={p.xhock.logoAlt} logoOscuro />
-            <Proyecto {...p.wellness} href={site.wellnessUrl} linkLabel={p.visit} logo="/clients/koa-wellness-logo.png" logoAlt={p.wellness.logoAlt} />
-            <Proyecto {...p.pawer} href={site.pawerRunUrl || undefined} linkLabel={p.visit} logo="/clients/pawer-run-logo.png" logoAlt={p.pawer.logoAlt} logoOscuro />
-            <Proyecto {...p.tracker} linkLabel={p.visit} logo="/clients/koa-logo.png" logoAlt={p.tracker.logoAlt} />
-          </>
-        )}
-        <Proyecto
-          {...p.dopta}
-          href={site.doptaUrl || undefined}
-          linkLabel={p.visit}
-          logo={site.doptaLogo || undefined}
-          logoAlt={`Logo ${p.dopta.title}`}
-          codeHref={site.doptaRepoUrl}
-          codeLabel={dict.tools.code}
-        />
-      </div>
+    <Section id="projects" title={p.title} ancho>
+      <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        {proyectos.map((x, i) => (
+          <li key={x.title}>
+            <Proyecto {...x} color={colorFicha(i)} linkLabel={p.visit} detailsLabel={p.details} codeLabel={dict.tools.code} />
+          </li>
+        ))}
+      </ul>
       {children}
     </Section>
   );

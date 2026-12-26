@@ -1,6 +1,7 @@
 'use client';
 
 import { useState } from 'react';
+import { colorFicha } from '@/lib/color';
 
 const POR_PAGINA = 6;
 
@@ -33,18 +34,18 @@ export default function RepoList({ repos, dict, lang }) {
 
   return (
     <>
-      <ul className="mt-6 divide-y divide-line">
-        {visibles.map((r) => (
+      <ul className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+        {visibles.map((r, i) => (
           <li key={r.url}>
             <a
               href={r.url}
               target="_blank"
               rel="noopener noreferrer"
-              className="group flex flex-col py-4"
+              className={`group ficha ${colorFicha(i)}`}
             >
-              <span className="font-bold text-accent group-hover:underline">{r.name}</span>
-              <span className="mt-1 text-muted">{r.description || g.noDescription}</span>
-              <span className="mt-2 flex flex-wrap items-center gap-x-4 gap-y-1 text-sm text-muted">
+              <span className="break-words font-bold underline-offset-4 group-hover:underline">{r.name}</span>
+              {r.description && <span className="mt-1 line-clamp-2 text-sm">{r.description}</span>}
+              <span className="mt-auto flex flex-wrap items-center gap-x-4 gap-y-1 pt-2 text-sm">
                 {r.language && <span>{r.language}</span>}
                 {r.stars > 0 && <span aria-label={`${r.stars} stars`}>★ {r.stars}</span>}
                 {r.pushedAt && <span>{g.updated} {fecha(r.pushedAt, lang)}</span>}

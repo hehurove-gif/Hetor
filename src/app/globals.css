@@ -86,3 +86,14 @@ details[open] > summary ~ * { animation: subir 200ms var(--ease-out-fuerte); }
   .hero-in > *, .hero-photo, details[open] > summary ~ * { animation-name: aparecer; }
   .btn-brand:active, .btn-outline:active { transform: none; }
 }
+
+/* Tarjetas de proyectos y repositorios: tres colores fijos, iguales en modo claro y oscuro. */
+.ficha { display: flex; flex-direction: column; min-width: 0; height: 100%; border-radius: 8px; padding: 1.25rem; transition: transform 160ms var(--ease-out-fuerte); }
+.ficha-0 { background: #2344c4; color: #ffffff; }
+.ficha-1 { background: #11664d; color: #ffffff; }
+.ficha-2 { background: #f2b632; color: #121c33; }
+.ficha a:focus-visible, .ficha summary:focus-visible, a.ficha:focus-visible { outline-color: currentColor; }
+.ficha a:focus-visible, .ficha summary:focus-visible { outline-offset: 2px; }
+a.ficha:focus-visible { outline-color: var(--fg); }
+@media (hover: hover) and (pointer: fine) { .ficha:hover { transform: translateY(-2px); } }
+@media (prefers-reduced-motion: reduce) { .ficha:hover { transform: none; } }
