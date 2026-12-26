@@ -44,9 +44,33 @@ Para agregar un idioma: añade el código en `locales` de `site.config.js`, crea
 
 Las tarjetas de KOA (HUB, eSports, XHOCK, Wellness, Pawer Run y Players Tracking) se controlan con `showKOA` en `src/site.config.js`. Ponlo en `false` si todavía no tienes la confirmación de KOA para mostrarlo.
 
-## Demo de GitHub
+## Demo de GitHub: cuándo se actualiza
 
-La lista de repositorios se obtiene durante el build estático y se actualiza al volver a compilar y desplegar. Sin token, GitHub puede limitar las consultas; si hace falta, define `GITHUB_READ_TOKEN` en `.env.local` (solo servidor, nunca en el navegador).
+La lista de repositorios del inicio (nombre, descripción, lenguaje, estrellas y fecha) **no se consulta cuando alguien visita la página**. Se pide a la API de GitHub al compilar y queda escrita en el HTML.
+
+| Qué haces | ¿Se actualiza el sitio? |
+|---|---|
+| Commit o merge a `main` de **Hetor** | Sí, cuando Cloudflare termina de compilar y desplegar |
+| Cambiar la descripción de un repo en GitHub | No. No es un commit y no lanza ninguna compilación |
+| Commit en otro repositorio | No |
+| Esperar | No. No hay actualización programada |
+
+`githubRevalidateSeconds` (en `src/site.config.js`) **no** refresca el sitio publicado: con `output: 'export'` no hay servidor que vuelva a generar la página.
+
+**Para forzar la actualización** (después de editar descripciones), lanza un despliegue:
+
+```bash
+git switch main && git pull
+git commit --allow-empty -m "Actualiza lista de repos"
+git push
+```
+
+**Si desplegaste y sigue igual:**
+
+- Revisa que la descripción esté en el campo **About** del repo (no en su README) y que el repo sea público. Los forks y los archivados no se listan.
+- Si la tarjeta no aparece a la vista, búscala en las otras páginas de la lista (6 por página, ordenadas por último push).
+- Si la compilación guarda caché (`.next/cache`), puede reutilizar una respuesta de GitHub de hace menos de una hora. Vuelve a desplegar pasado ese tiempo o limpia la caché de compilación en Cloudflare.
+- Si en vez de la lista sale un mensaje de error, GitHub rechazó la consulta (suele ser el límite sin token). Define `GITHUB_READ_TOKEN` como se explica abajo.
 
 ## Producción (sitio estático)
 
