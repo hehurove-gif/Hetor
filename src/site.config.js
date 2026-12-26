@@ -24,6 +24,11 @@ export const site = {
   github: 'hehurove-gif', // usuario cuya lista de repos se muestra en la demo en vivo
   githubRevalidateSeconds: 3600, // (solo aplica si algún día vuelves a un servidor; en sitio estático la lista se actualiza en cada despliegue)
 
+  // Tipo de cada repositorio en la lista de GitHub. Son comerciales los que empiezan con "koa"
+  // y los de `reposComerciales`; los de `reposSkill` son skills; todo lo demás es código abierto.
+  reposComerciales: ['pawer-run-koa', 'Quimica-Organica'],
+  reposSkill: ['Anti-AI-Slop', '20-Visual-Effects', 'Webs-on-Cloudflare', 'Profile-Skill'],
+
   // Proyectos KOA: ponlo en false para ocultarlos todos (por ejemplo mientras KOA confirma el permiso).
   showKOA: true,
   koaUrl: 'https://esports.koa-hub.com/',

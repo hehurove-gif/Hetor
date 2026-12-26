@@ -183,7 +183,12 @@
     "profile": "View GitHub profile",
     "pagination": "Repository pagination",
     "prev": "Previous repositories",
-    "next": "More repositories"
+    "next": "More repositories",
+    "types": {
+      "comercial": "Commercial project",
+      "abierto": "Open source",
+      "skill": "Skill"
+    }
   },
   "process": {
     "eyebrow": "Process",

@@ -2,6 +2,7 @@
 
 import { useState } from 'react';
 import { colorFicha } from '@/lib/color';
+import { tipoRepo } from '@/lib/repoTipo';
 
 const POR_PAGINA = 6;
 
@@ -43,6 +44,7 @@ export default function RepoList({ repos, dict, lang }) {
               rel="noopener noreferrer"
               className={`group ficha ${colorFicha(i)}`}
             >
+              <span className="mb-2 self-start rounded border border-current px-2 py-0.5 text-xs font-bold">{g.types[tipoRepo(r.name)]}</span>
               <span className="break-words font-bold underline-offset-4 group-hover:underline">{r.name}</span>
               {r.description && <span className="mt-1 line-clamp-2 text-sm">{r.description}</span>}
               <span className="mt-auto flex flex-wrap items-center gap-x-4 gap-y-1 pt-2 text-sm">
