@@ -92,7 +92,7 @@ export default function PlanBuilder({ dict, lang, whatsappNumber }) {
                 href={href}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="btn-brand inline-flex items-center justify-center px-5 py-2.5 text-sm font-semibold"
+                className="btn-brand btn-wa inline-flex items-center justify-center px-5 py-2.5 text-sm font-semibold"
               >
                 {p.send}
               </a>
