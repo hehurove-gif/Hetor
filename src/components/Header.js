@@ -31,7 +31,9 @@ export default function Header({ lang, locales, dict, brand, whatsapp }) {
   return (
     <header className="sticky top-0 z-40 border-b border-line bg-bg">
       <div className="mx-auto flex h-16 w-full max-w-6xl items-center justify-between gap-4 px-5 sm:px-8">
-        <Link href={`/${lang}`} aria-label={dict.a11y.home} className="shrink-0 whitespace-nowrap text-2xl font-bold">
+        <Link href={`/${lang}`} aria-label={dict.a11y.home} className="flex shrink-0 items-center gap-2.5 whitespace-nowrap text-2xl font-bold">
+          {/* El mismo archivo que el icono de la pestaña, para que no se desfasen. */}
+          <img src="/icon.svg" alt="" width={32} height={32} />
           {brand}
         </Link>
 
