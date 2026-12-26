@@ -1,5 +1,6 @@
 import Image from 'next/image';
 import Cta from '@/components/Cta';
+import Stack from '@/components/Stack';
 
 export default function Hero({ dict, whatsapp }) {
   const h = dict.hero;
@@ -14,7 +15,7 @@ export default function Hero({ dict, whatsapp }) {
             {dict.cta.projects}
           </a>
         </div>
-        <p className="mt-8 max-w-[60ch] text-sm text-muted">{h.stackLabel} {h.stack.join(', ')}.</p>
+        <Stack label={h.stackLabel} items={h.stack} />
       </div>
       <Image
         src="/profile/chingadera.png"
