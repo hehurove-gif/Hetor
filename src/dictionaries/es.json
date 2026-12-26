@@ -164,7 +164,13 @@
       ],
       "logoAlt": "Logo de KOA eSports"
     },
-    "details": "Ver detalles"
+    "details": "Ver detalles",
+    "group": {
+      "title": "KOA",
+      "text": "Lo que he hecho para KOA:",
+      "show": "Ver los {n} proyectos",
+      "hide": "Ocultar proyectos"
+    }
   },
   "github": {
     "eyebrow": "En vivo",
@@ -177,7 +183,12 @@
     "profile": "Ver perfil en GitHub",
     "pagination": "Paginación de repositorios",
     "prev": "Repositorios anteriores",
-    "next": "Más repositorios"
+    "next": "Más repositorios",
+    "types": {
+      "comercial": "Proyecto comercial",
+      "abierto": "Código abierto",
+      "skill": "Skill"
+    }
   },
   "process": {
     "eyebrow": "Proceso",
