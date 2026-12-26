@@ -44,7 +44,7 @@ export default function ThemeToggle({ dict }) {
       onClick={cambiar}
       aria-label={etiqueta}
       title={etiqueta}
-      className="rounded-md border border-line p-2 text-fg transition-colors hover:border-accent"
+      className="flex h-11 w-11 items-center justify-center rounded-md border border-line text-fg transition-colors hover:border-accent"
     >
       <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true">
         {tema === 'dark' ? (

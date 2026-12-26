@@ -30,7 +30,7 @@ export default function Header({ lang, locales, dict, brand, whatsapp }) {
 
   return (
     <header className="sticky top-0 z-40 border-b border-line bg-bg">
-      <div className="mx-auto flex h-16 w-full max-w-6xl items-center justify-between gap-4 px-5 sm:px-8">
+      <div className="mx-auto flex h-16 w-full max-w-6xl items-center justify-between gap-2 px-5 sm:gap-4 sm:px-8">
         <Link href={`/${lang}`} aria-label={dict.a11y.home} className="flex shrink-0 items-center gap-2.5 whitespace-nowrap text-2xl font-bold">
           {/* El mismo archivo que el icono de la pestaña, para que no se desfasen. */}
           <img src="/icon.svg" alt="" width={32} height={32} />
@@ -48,7 +48,7 @@ export default function Header({ lang, locales, dict, brand, whatsapp }) {
           </Link>
         </nav>
 
-        <div className="flex items-center gap-3">
+        <div className="flex items-center gap-2 sm:gap-3">
           <div role="group" aria-label={dict.a11y.language} className="flex rounded-md border border-line p-0.5 text-sm">
             {locales.map((l) => (
               <Link
@@ -58,7 +58,7 @@ export default function Header({ lang, locales, dict, brand, whatsapp }) {
                 scroll={false}
                 onClick={guardarPosicion}
                 aria-current={l === lang ? 'true' : undefined}
-                className={`rounded px-2.5 py-1 transition-colors ${
+                className={`flex min-h-11 min-w-11 items-center justify-center rounded transition-colors ${
                   l === lang ? 'bg-accent text-on-accent' : 'text-muted hover:text-fg'
                 }`}
               >
@@ -67,7 +67,13 @@ export default function Header({ lang, locales, dict, brand, whatsapp }) {
             ))}
           </div>
 
-          <ThemeToggle dict={dict} />
+          <div className="hidden sm:block">
+            <ThemeToggle dict={dict} />
+          </div>
+
+          <div className="shrink-0 sm:hidden">
+            <Cta href={whatsapp} icon iconOnly label={dict.cta.whatsappShort} hint={dict.cta.missing} />
+          </div>
 
           <div className="hidden shrink-0 sm:block">
             <Cta href={whatsapp} icon label={dict.cta.whatsappShort} hint={dict.cta.missing} />
@@ -75,7 +81,7 @@ export default function Header({ lang, locales, dict, brand, whatsapp }) {
 
           <button
             type="button"
-            className="rounded-md border border-line p-2 lg:hidden"
+            className="flex h-11 w-11 shrink-0 items-center justify-center rounded-md border border-line lg:hidden"
             aria-expanded={abierto}
             aria-controls="menu-movil"
             aria-label={dict.a11y.menu}
@@ -103,8 +109,9 @@ export default function Header({ lang, locales, dict, brand, whatsapp }) {
                 {dict.nav.tools}
               </Link>
             </li>
-            <li className="py-2.5 sm:hidden">
-              <Cta href={whatsapp} icon label={dict.cta.whatsappShort} hint={dict.cta.missing} />
+            <li className="flex items-center justify-between py-1.5 sm:hidden">
+              <span>{dict.a11y.theme}</span>
+              <ThemeToggle dict={dict} />
             </li>
           </ul>
         </nav>
