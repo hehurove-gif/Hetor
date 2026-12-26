@@ -1,6 +1,4 @@
-import '@fontsource-variable/inter';
-import '@fontsource-variable/jetbrains-mono';
-import '@fontsource-variable/bricolage-grotesque';
+import '@fontsource-variable/atkinson-hyperlegible-next';
 import '../globals.css';
 import { notFound } from 'next/navigation';
 import { site } from '@/site.config';
@@ -55,7 +53,7 @@ export default async function RootLayout({ children, params }) {
         <script dangerouslySetInnerHTML={{ __html: `try{localStorage.setItem('lang','${lang}')}catch(e){}` }} />
         <a
           href="#main"
-          className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-md focus:bg-cyan focus:px-4 focus:py-2 focus:text-on-accent"
+          className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-md focus:bg-accent focus:px-4 focus:py-2 focus:text-on-accent"
         >
           {dict.a11y.skip}
         </a>

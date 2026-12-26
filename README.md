@@ -33,7 +33,7 @@ Abre http://localhost:3000. Te redirige a /es o /en según el idioma de tu naveg
 |---|---|
 | Nombre, idiomas, usuario de GitHub, interruptor del caso KOA | `src/site.config.js` |
 | Todos los textos (español e inglés) | `src/dictionaries/es.json` y `en.json` |
-| Colores y estilo retro editor (tonos de archivo, cuadrícula móvil; oscuro/claro) | `src/app/globals.css` (variables, `.grid-bg`, `.sticker`, `.win-bar`, `.btn-brand`); iconos en `FileIcon.js` y `WindowBar.js` |
+| Colores, tipografía y estilo | `src/app/globals.css` (variables de color para claro y oscuro, botones, enlaces y animaciones) |
 | Foto de perfil y logos de clientes | `public/profile/` y `public/clients/` (los archivos de `public/` se sirven tal cual) |
 | Orden de las secciones | `src/app/[lang]/page.js` |
 | Detección de idioma | `public/index.html` |

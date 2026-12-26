@@ -8,13 +8,12 @@ export default async function GithubDemo({ dict, lang }) {
   const { ok, repos } = await obtenerRepos();
 
   return (
-    <div className="mt-16" aria-labelledby="github-title">
-      <p className="file-tag tone-pink tone-fill">{g.eyebrow}</p>
-      <h3 id="github-title" className="mt-4 text-3xl">{g.title}</h3>
+    <div className="mt-14 border-t border-line pt-10" aria-labelledby="github-title">
+      <h3 id="github-title" className="text-2xl">{g.title}</h3>
       <p className="mt-2 max-w-2xl text-muted">{g.text}</p>
 
-      {!ok && <p role="status" className="mt-6 rounded-xl border border-line bg-surface p-4 text-muted">{g.error}</p>}
-      {ok && repos.length === 0 && <p className="mt-6 rounded-xl border border-line bg-surface p-4 text-muted">{g.empty}</p>}
+      {!ok && <p role="status" className="mt-6 rounded-md border border-line bg-surface p-4 text-muted">{g.error}</p>}
+      {ok && repos.length === 0 && <p className="mt-6 rounded-md border border-line bg-surface p-4 text-muted">{g.empty}</p>}
 
       {repos.length > 0 && <RepoList repos={repos} dict={dict} lang={lang} />}
 
@@ -22,9 +21,9 @@ export default async function GithubDemo({ dict, lang }) {
         href={`https://github.com/${site.github}`}
         target="_blank"
         rel="noopener noreferrer"
-        className="mt-6 inline-flex items-center gap-1 text-sm font-medium text-cyan hover:underline"
+        className="link mt-6 inline-block font-semibold"
       >
-        {g.profile} <span aria-hidden="true">↗</span>
+        {g.profile}
       </a>
     </div>
   );

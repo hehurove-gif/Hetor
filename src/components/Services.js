@@ -1,23 +1,17 @@
-import Section, { nombreArchivo } from '@/components/Section';
-import WindowBar from '@/components/WindowBar';
-
-const TONOS = ['yellow', 'orange', 'green', 'blue'];
+import Section from '@/components/Section';
 
 export default function Services({ dict }) {
   const s = dict.services;
   return (
-    <Section id="services" eyebrow={s.eyebrow} title={s.title}>
-      <ul className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-        {s.items.map((it, i) => (
-          <li key={it.n} className={`sticker sticker-hover tone-${TONOS[i % TONOS.length]} tone-fill flex flex-col`}>
-            <WindowBar file={`${it.n}-${nombreArchivo(it.title, '.html')}`} />
-            <div className="p-6">
-              <h3 className="text-2xl leading-tight">{it.title}</h3>
-              <p className="mt-3">{it.text}</p>
-            </div>
-          </li>
+    <Section id="services" title={s.title}>
+      <dl className="divide-y divide-line">
+        {s.items.map((it) => (
+          <div key={it.n} className="aparece grid gap-2 py-5 first:pt-0 sm:grid-cols-[1fr_1.6fr] sm:gap-6">
+            <dt className="text-xl font-bold">{it.title}</dt>
+            <dd className="text-muted">{it.text}</dd>
+          </div>
         ))}
-      </ul>
+      </dl>
     </Section>
   );
 }

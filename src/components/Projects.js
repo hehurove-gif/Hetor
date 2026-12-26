@@ -1,10 +1,9 @@
 import Image from 'next/image';
 import Section from '@/components/Section';
 import { site } from '@/site.config';
-import WindowBar from '@/components/WindowBar';
 
 function Logo({ src, alt, href, initial, oscuro }) {
-  const caja = 'h-14 w-14 shrink-0 border-2 border-edge';
+  const caja = 'h-14 w-14 shrink-0 rounded-md border border-line';
   if (src) {
     const img = <Image
       src={src}
@@ -22,46 +21,32 @@ function Logo({ src, alt, href, initial, oscuro }) {
     );
   }
   return (
-    <span aria-hidden="true" className={`${caja} flex items-center justify-center bg-bg-soft font-mono text-xl text-violet`}>
+    <span aria-hidden="true" className={`${caja} flex items-center justify-center bg-surface text-xl text-accent`}>
       {initial}
     </span>
   );
 }
 
-/* Color por entidad: cada proyecto tiene su acento dominante (como cada personaje), siempre con dorado y tinta. */
-function Tarjeta({ tag, title, text, stack, href, linkLabel, logo, logoAlt, logoOscuro, codeHref, codeLabel, tone = 'blue', file }) {
+function Proyecto({ tag, title, text, stack, href, linkLabel, logo, logoAlt, logoOscuro, codeHref, codeLabel }) {
   return (
-    <article className={`sticker sticker-hover tone-${tone} flex min-w-0 flex-col bg-surface`}>
-      <WindowBar file={file} className="tone-fill" />
-      <div className="flex flex-1 flex-col p-6">
-      <div className="flex items-center gap-4">
-        <Logo src={logo} alt={logoAlt} href={href} initial={title.charAt(0)} oscuro={logoOscuro} />
-        <div className="min-w-0">
-          <p className="font-mono text-xs font-medium text-violet">{tag}</p>
-          <h3 className="mt-1 break-words text-3xl">{title}</h3>
-        </div>
-      </div>
-      <p className="mt-4 text-muted">{text}</p>
-      {stack && stack.length > 0 && (
-        <ul className="mt-5 flex flex-wrap gap-2">
-          {stack.map((t) => (
-            <li key={t} className="border-2 border-line px-2 py-0.5 font-mono text-xs text-muted">
-              {t}
-            </li>
-          ))}
-        </ul>
-      )}
-      {(href || codeHref) && (
-        <div className="mt-auto flex flex-wrap gap-x-5 pt-6 text-sm font-semibold text-cyan">
-          {[[href, linkLabel], [codeHref, codeLabel]].map(([url, label]) =>
-            url ? (
-              <a key={url} href={url} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 hover:underline">
-                {label} <span aria-hidden="true">↗</span>
-              </a>
-            ) : null
-          )}
-        </div>
-      )}
+    <article className="aparece flex gap-4 py-7 first:pt-0 sm:gap-6">
+      <Logo src={logo} alt={logoAlt} href={href} initial={title.charAt(0)} oscuro={logoOscuro} />
+      <div className="min-w-0 max-w-[65ch]">
+        <h3 className="break-words text-2xl">{title}</h3>
+        <p className="mt-1 text-sm text-muted">{tag}</p>
+        <p className="mt-3">{text}</p>
+        {stack && stack.length > 0 && <p className="mt-2 text-sm text-muted">{stack.join(', ')}</p>}
+        {(href || codeHref) && (
+          <div className="mt-3 flex flex-wrap gap-x-6 gap-y-1 font-semibold">
+            {[[href, linkLabel], [codeHref, codeLabel]].map(([url, label]) =>
+              url ? (
+                <a key={url} href={url} target="_blank" rel="noopener noreferrer" aria-label={`${label}: ${title}`} className="link">
+                  {label}
+                </a>
+              ) : null
+            )}
+          </div>
+        )}
       </div>
     </article>
   );
@@ -70,19 +55,19 @@ function Tarjeta({ tag, title, text, stack, href, linkLabel, logo, logoAlt, logo
 export default function Projects({ dict, children }) {
   const p = dict.projects;
   return (
-    <Section id="projects" eyebrow={p.eyebrow} title={p.title}>
-      <div className="grid gap-5 md:grid-cols-2">
+    <Section id="projects" title={p.title}>
+      <div className="divide-y divide-line">
         {site.showKOA && (
           <>
-            <Tarjeta {...p.hub} href={site.koaHubUrl} linkLabel={p.visit} logo="/clients/koa-hub-logo.png" logoAlt={p.hub.logoAlt} logoOscuro tone="pink" file="koa-hub.html" />
-            <Tarjeta {...p.koa} href={site.koaUrl} linkLabel={p.visit} logo="/clients/koa-logo.png" logoAlt={p.koa.logoAlt} tone="orange" file="koa-esports.html" />
-            <Tarjeta {...p.xhock} href={site.xhockUrl || undefined} linkLabel={p.visit} logo="/clients/koa-xhock-logo.png" logoAlt={p.xhock.logoAlt} logoOscuro tone="blue" file="xhock.html" />
-            <Tarjeta {...p.wellness} href={site.wellnessUrl} linkLabel={p.visit} logo="/clients/koa-wellness-logo.png" logoAlt={p.wellness.logoAlt} tone="green" file="wellness.html" />
-            <Tarjeta {...p.pawer} href={site.pawerRunUrl || undefined} linkLabel={p.visit} logo="/clients/pawer-run-logo.png" logoAlt={p.pawer.logoAlt} logoOscuro tone="yellow" file="pawer-run.html" />
-            <Tarjeta {...p.tracker} linkLabel={p.visit} logo="/clients/koa-logo.png" logoAlt={p.tracker.logoAlt} tone="blue" file="tracker.html" />
+            <Proyecto {...p.hub} href={site.koaHubUrl} linkLabel={p.visit} logo="/clients/koa-hub-logo.png" logoAlt={p.hub.logoAlt} logoOscuro />
+            <Proyecto {...p.koa} href={site.koaUrl} linkLabel={p.visit} logo="/clients/koa-logo.png" logoAlt={p.koa.logoAlt} />
+            <Proyecto {...p.xhock} href={site.xhockUrl || undefined} linkLabel={p.visit} logo="/clients/koa-xhock-logo.png" logoAlt={p.xhock.logoAlt} logoOscuro />
+            <Proyecto {...p.wellness} href={site.wellnessUrl} linkLabel={p.visit} logo="/clients/koa-wellness-logo.png" logoAlt={p.wellness.logoAlt} />
+            <Proyecto {...p.pawer} href={site.pawerRunUrl || undefined} linkLabel={p.visit} logo="/clients/pawer-run-logo.png" logoAlt={p.pawer.logoAlt} logoOscuro />
+            <Proyecto {...p.tracker} linkLabel={p.visit} logo="/clients/koa-logo.png" logoAlt={p.tracker.logoAlt} />
           </>
         )}
-        <Tarjeta
+        <Proyecto
           {...p.dopta}
           href={site.doptaUrl || undefined}
           linkLabel={p.visit}
@@ -90,8 +75,6 @@ export default function Projects({ dict, children }) {
           logoAlt={`Logo ${p.dopta.title}`}
           codeHref={site.doptaRepoUrl}
           codeLabel={dict.tools.code}
-          tone="green"
-          file="dopta.html"
         />
       </div>
       {children}

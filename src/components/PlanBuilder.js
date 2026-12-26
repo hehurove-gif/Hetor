@@ -41,7 +41,7 @@ export default function PlanBuilder({ dict, lang, whatsappNumber }) {
   }
 
   return (
-    <div className="grid gap-8 lg:grid-cols-[1.2fr_1fr]">
+    <div className="grid gap-8">
       <fieldset className="min-w-0">
         <legend className="mb-4 text-lg font-medium">{p.legend}</legend>
         <div className="grid gap-3 sm:grid-cols-2">
@@ -52,11 +52,9 @@ export default function PlanBuilder({ dict, lang, whatsappNumber }) {
             return (
               <label
                 key={id}
-                className={`relative flex min-w-0 gap-3 p-4 transition-colors ${
-                  atenuado
-                    ? 'cursor-pointer border-2 border-transparent bg-black/10 text-muted hover:border-cyan/60 dark:bg-black/50'
-                    : `cursor-pointer border-2 transition-transform hover:-translate-y-0.5 ${marcado ? 'border-edge tone-yellow tone-fill shadow-[4px_4px_0_var(--edge)]' : 'border-line bg-surface hover:border-edge'}`
-                }`}
+                className={`relative flex min-w-0 cursor-pointer gap-3 rounded-md border p-4 transition-colors ${
+                  marcado ? 'border-accent bg-surface' : 'border-line hover:border-accent'
+                } ${atenuado ? 'text-muted opacity-70' : ''}`}
               >
                 <input
                   type="checkbox"
@@ -66,15 +64,15 @@ export default function PlanBuilder({ dict, lang, whatsappNumber }) {
                 />
                 <span
                   aria-hidden="true"
-                  className={`mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center border-2 text-xs peer-focus-visible:outline peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-cyan ${
-                    marcado ? 'border-on-tone bg-on-tone text-[#ffbf2e]' : 'border-line'
+                  className={`mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center border-2 text-xs peer-focus-visible:outline peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-accent ${
+                    marcado ? 'border-accent bg-accent text-on-accent' : 'border-line'
                   }`}
                 >
                   {marcado ? '✓' : ''}
                 </span>
                 <span className="min-w-0">
                   <span className="block font-medium">{o.title}</span>
-                  <span className={`mt-1 block break-words text-sm ${marcado ? '' : 'text-muted'}`}>{o.text}</span>
+                  <span className={'mt-1 block break-words text-sm text-muted'}>{o.text}</span>
                 </span>
               </label>
             );
@@ -82,8 +80,8 @@ export default function PlanBuilder({ dict, lang, whatsappNumber }) {
         </div>
       </fieldset>
 
-      <div className="sticker tone-orange min-w-0 bg-surface p-5">
-        <p className="font-mono text-xs text-cyan">{p.previewLabel}</p>
+      <div className="min-w-0 rounded-md border border-line bg-surface p-5">
+        <p className="text-sm font-bold">{p.previewLabel}</p>
         <p aria-live="polite" className={`mt-3 break-words text-sm leading-relaxed ${seleccion.length ? '' : 'text-muted'}`}>
           {seleccion.length ? mensaje : p.pickOne}
         </p>
@@ -103,7 +101,7 @@ export default function PlanBuilder({ dict, lang, whatsappNumber }) {
                 type="button"
                 disabled
                 title={seleccion.length ? dict.cta.missing : p.pickOne}
-                className="inline-flex cursor-not-allowed items-center justify-center rounded-full border border-dashed border-line px-5 py-2.5 text-sm font-medium text-muted"
+                className="inline-flex cursor-not-allowed items-center justify-center rounded-md border border-dashed border-line px-5 py-2.5 text-sm font-medium text-muted"
               >
                 {p.send}
               </button>
@@ -116,7 +114,7 @@ export default function PlanBuilder({ dict, lang, whatsappNumber }) {
           >
             {p.copy}
           </button>
-          <span role="status" className="font-mono text-xs text-muted">{copiado ? p.copied : ''}</span>
+          <span role="status" className="text-sm text-muted">{copiado ? p.copied : ''}</span>
         </div>
       </div>
     </div>

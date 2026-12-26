@@ -25,7 +25,7 @@ export default function Cta({ href, label, hint, variant = 'primary', glow = fal
         className={`${base} cursor-not-allowed border border-dashed border-line text-muted`}
       >
         {label}
-        <span aria-hidden="true" className="font-mono text-xs text-violet">⚠ dev</span>
+        <span aria-hidden="true" className="font-mono text-xs text-accent">⚠ dev</span>
       </span>
     );
   }

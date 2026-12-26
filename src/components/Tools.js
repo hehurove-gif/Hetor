@@ -6,39 +6,31 @@ import { site } from '@/site.config';
 export default function Tools({ dict }) {
   const t = dict.tools;
   return (
-    <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+    <div className="grid gap-x-12 md:grid-cols-2">
       {site.tools.map(({ id, path, url, repo, live = true }) => {
         const tool = t[id];
         const href = site.toolsEnabled ? path : url;
         return (
-          <article key={id} className="sticker sticker-hover flex min-w-0 flex-col bg-surface p-6">
-            <p className="font-mono text-xs text-cyan">
-              {tool.tag} · {t.openSource}
-            </p>
-            <h2 className="mt-1 break-words text-3xl">{tool.title}</h2>
-            <p className="mt-4 text-muted">{tool.text}</p>
-            <ul className="mt-5 flex flex-wrap gap-2">
-              {tool.stack.map((s) => (
-                <li key={s} className="rounded-md border border-line px-2 py-0.5 font-mono text-xs text-muted">
-                  {s}
-                </li>
-              ))}
-            </ul>
-            <div className="mt-auto flex flex-wrap items-center gap-x-5 gap-y-2 pt-6 text-sm font-medium">
+          <article key={id} className="flex min-w-0 flex-col border-t border-line py-7">
+            <h2 className="break-words text-2xl">{tool.title}</h2>
+            <p className="mt-1 text-sm text-muted">{tool.tag}, {t.openSource.toLowerCase()}</p>
+            <p className="mt-3">{tool.text}</p>
+            {tool.stack.length > 0 && <p className="mt-2 text-sm text-muted">{tool.stack.join(', ')}</p>}
+            <div className="mt-auto flex flex-wrap items-center gap-x-5 gap-y-2 pt-4 font-semibold">
               {live ? (
-                <a href={href} className="inline-flex items-center gap-1 text-cyan hover:underline">
-                  {t.open} <span aria-hidden="true">→</span>
+                <a href={href} className="link">
+                  {t.open}
                 </a>
               ) : (
-                <span className="inline-flex items-center rounded-full border border-line px-3 py-0.5 font-mono text-xs text-muted">{t.soon}</span>
+                <span className="inline-flex items-center text-sm text-muted">{t.soon}</span>
               )}
               <a
                 href={`https://github.com/${site.github}/${repo}`}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-1 text-muted hover:text-fg"
+                className="link"
               >
-                {t.code} <span aria-hidden="true">↗</span>
+                {t.code}
               </a>
             </div>
           </article>

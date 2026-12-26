@@ -17,7 +17,7 @@ function Flecha({ dir, disabled, onClick, label }) {
       onClick={onClick}
       disabled={disabled}
       aria-label={label}
-      className="btn-outline inline-flex h-10 w-10 items-center justify-center font-mono text-lg text-cyan disabled:cursor-not-allowed disabled:opacity-30"
+      className="btn-outline inline-flex h-10 w-10 items-center justify-center text-lg disabled:cursor-not-allowed disabled:opacity-30"
     >
       <span aria-hidden="true">{dir === 'prev' ? '←' : '→'}</span>
     </button>
@@ -33,20 +33,20 @@ export default function RepoList({ repos, dict, lang }) {
 
   return (
     <>
-      <ul className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      <ul className="mt-6 divide-y divide-line">
         {visibles.map((r) => (
           <li key={r.url}>
             <a
               href={r.url}
               target="_blank"
               rel="noopener noreferrer"
-              className="sticker sticker-hover flex h-full flex-col bg-surface p-5"
+              className="group flex flex-col py-4"
             >
-              <span className="font-mono text-sm font-medium text-cyan">{r.name}</span>
-              <span className="mt-2 flex-1 text-sm text-muted">{r.description || g.noDescription}</span>
-              <span className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-1 font-mono text-xs text-muted">
+              <span className="font-bold text-accent group-hover:underline">{r.name}</span>
+              <span className="mt-1 text-muted">{r.description || g.noDescription}</span>
+              <span className="mt-2 flex flex-wrap items-center gap-x-4 gap-y-1 text-sm text-muted">
                 {r.language && <span>{r.language}</span>}
-                <span aria-label={`${r.stars} stars`}>★ {r.stars}</span>
+                {r.stars > 0 && <span aria-label={`${r.stars} stars`}>★ {r.stars}</span>}
                 {r.pushedAt && <span>{g.updated} {fecha(r.pushedAt, lang)}</span>}
               </span>
             </a>
@@ -57,7 +57,7 @@ export default function RepoList({ repos, dict, lang }) {
       {total > 1 && (
         <nav aria-label={g.pagination} className="mt-6 flex items-center justify-center gap-4">
           <Flecha dir="prev" label={g.prev} disabled={pagina === 0} onClick={() => setPagina((p) => Math.max(0, p - 1))} />
-          <span role="status" aria-live="polite" className="font-mono text-sm text-muted">
+          <span role="status" aria-live="polite" className="text-sm text-muted">
             {pagina + 1} / {total}
           </span>
           <Flecha dir="next" label={g.next} disabled={pagina >= total - 1} onClick={() => setPagina((p) => Math.min(total - 1, p + 1))} />

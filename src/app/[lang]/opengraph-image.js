@@ -32,20 +32,20 @@ export default async function Image({ params }) {
           alignItems: 'center',
           justifyContent: 'space-between',
           padding: '72px 88px',
-          background: '#19191b', backgroundImage: 'linear-gradient(rgba(255,255,255,0.06) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.06) 1px, transparent 1px)', backgroundSize: '56px 56px',
-          color: '#f5f3ee',
+          background: '#2344c4',
+          color: '#ffffff',
           fontFamily: 'sans-serif',
         }}
       >
         <div style={{ display: 'flex', flexDirection: 'column', maxWidth: 680 }}>
-          <div style={{ display: 'flex', fontSize: 34, color: '#ff6a1a', fontFamily: 'monospace' }}>
-            {'{' + site.name + '}'}
+          <div style={{ display: 'flex', fontSize: 34, color: '#ffffff' }}>
+            {site.name}
           </div>
           <div style={{ display: 'flex', marginTop: 28, fontSize: 76, fontWeight: 700, lineHeight: 1.08 }}>
             {dict.og.tagline}
           </div>
-          <div style={{ display: 'flex', marginTop: 28, fontSize: 30, color: '#aeaeb7' }}>
-            Next.js · React · Tailwind CSS
+          <div style={{ display: 'flex', marginTop: 28, fontSize: 30, color: '#dbe2ff' }}>
+            Next.js, React, Tailwind CSS
           </div>
         </div>
         <img
@@ -53,7 +53,7 @@ export default async function Image({ params }) {
           width={280}
           height={280}
           alt=""
-          style={{ border: '6px solid #f5f3ee', boxShadow: '14px 14px 0 #ffbf2e', background: '#fff' }}
+          style={{ borderRadius: 16, background: '#fff' }}
         />
       </div>
     ),
