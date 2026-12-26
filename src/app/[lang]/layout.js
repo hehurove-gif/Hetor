@@ -2,6 +2,7 @@ import '@fontsource-variable/atkinson-hyperlegible-next';
 import '../globals.css';
 import { notFound } from 'next/navigation';
 import { site } from '@/site.config';
+import Analytics from '@/components/Analytics';
 import { getDictionary, hasLocale } from './dictionaries';
 
 export const dynamicParams = false;
@@ -58,6 +59,7 @@ export default async function RootLayout({ children, params }) {
           {dict.a11y.skip}
         </a>
         {children}
+        {site.gaId && <Analytics id={site.gaId} host={new URL(site.url).hostname} textos={dict.cookies} />}
       </body>
     </html>
   );

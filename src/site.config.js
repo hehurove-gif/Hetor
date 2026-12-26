@@ -21,6 +21,9 @@ export const site = {
   linkedin: 'https://www.linkedin.com/in/romero-velazquez-h-6939a73b1/', // URL completa
   email: '',     // ej.: hola@hetor.dev
 
+  // Google Analytics 4. Solo carga en el sitio publicado y si la persona acepta. Vacío = desactivado.
+  gaId: 'G-WCFWL2RS8S',
+
   github: 'hehurove-gif', // usuario cuya lista de repos se muestra en la demo en vivo
   githubRevalidateSeconds: 3600, // (solo aplica si algún día vuelves a un servidor; en sitio estático la lista se actualiza en cada despliegue)
 
