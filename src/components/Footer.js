@@ -1,3 +1,4 @@
+import SocialIcon from '@/components/SocialIcon';
 import { site } from '@/site.config';
 import { whatsappLink } from '@/lib/whatsapp';
 
@@ -7,11 +8,11 @@ export default function Footer({ dict, lang }) {
   const f = dict.footer;
   const wa = whatsappLink(site.whatsapp, dict.whatsappMessage);
   const redes = [
-    wa && { label: 'WhatsApp', href: wa },
-    site.instagram && { label: 'Instagram', href: site.instagram },
-    site.x && { label: 'X', href: site.x },
-    site.linkedin && { label: 'LinkedIn', href: site.linkedin },
-    site.github && { label: 'GitHub', href: `https://github.com/${site.github}` },
+    wa && { label: 'WhatsApp', icon: 'whatsapp', href: wa },
+    site.instagram && { label: 'Instagram', icon: 'instagram', href: site.instagram },
+    site.x && { label: 'X', icon: 'x', href: site.x },
+    site.linkedin && { label: 'LinkedIn', icon: 'linkedin', href: site.linkedin },
+    site.github && { label: 'GitHub', icon: 'github', href: `https://github.com/${site.github}` },
     site.email && { label: site.email, href: `mailto:${site.email}` },
   ].filter(Boolean);
 
@@ -35,7 +36,10 @@ export default function Footer({ dict, lang }) {
         <ul className="min-w-0 space-y-2">
           {redes.map((r) => (
             <li key={r.label}>
-              <a href={r.href} target="_blank" rel="noopener noreferrer" className="link break-all">{r.label}</a>
+              <a href={r.href} target="_blank" rel="noopener noreferrer" className="group inline-flex min-w-0 items-center gap-2.5">
+                {r.icon && <SocialIcon name={r.icon} />}
+                <span className="link break-all group-hover:decoration-2">{r.label}</span>
+              </a>
             </li>
           ))}
         </ul>

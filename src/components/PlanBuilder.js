@@ -92,8 +92,9 @@ export default function PlanBuilder({ dict, lang, whatsappNumber }) {
                 href={href}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="btn-brand btn-wa inline-flex items-center justify-center px-5 py-2.5 text-sm font-semibold"
+                className="btn-brand btn-wa inline-flex items-center justify-center gap-2 px-5 py-2.5 text-sm font-semibold"
               >
+                <img src="/icons/whatsapp.svg" alt="" width={18} height={18} className="h-[18px] w-[18px]" />
                 {p.send}
               </a>
             ) : (

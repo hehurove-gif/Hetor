@@ -10,7 +10,7 @@ export default function Hero({ dict, whatsapp }) {
         <h1 className="break-words text-5xl leading-[1.05] sm:text-7xl">{h.title}</h1>
         <p className="mt-6 max-w-[60ch] text-xl text-muted">{h.subtitle}</p>
         <div className="mt-8 flex flex-wrap items-center gap-3">
-          <Cta href={whatsapp} label={dict.cta.whatsapp} hint={dict.cta.missing} />
+          <Cta href={whatsapp} icon label={dict.cta.whatsapp} hint={dict.cta.missing} />
           <a href="#projects" className="btn-outline inline-flex items-center justify-center whitespace-nowrap px-5 py-2.5 font-semibold">
             {dict.cta.projects}
           </a>
