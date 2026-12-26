@@ -68,7 +68,7 @@ export default function Header({ lang, locales, dict, brand, whatsapp }) {
           <ThemeToggle dict={dict} />
 
           <div className="hidden shrink-0 sm:block">
-            <Cta href={whatsapp} label={dict.cta.whatsappShort} hint={dict.cta.missing} />
+            <Cta href={whatsapp} icon label={dict.cta.whatsappShort} hint={dict.cta.missing} />
           </div>
 
           <button
@@ -102,7 +102,7 @@ export default function Header({ lang, locales, dict, brand, whatsapp }) {
               </Link>
             </li>
             <li className="py-2.5 sm:hidden">
-              <Cta href={whatsapp} label={dict.cta.whatsappShort} hint={dict.cta.missing} />
+              <Cta href={whatsapp} icon label={dict.cta.whatsappShort} hint={dict.cta.missing} />
             </li>
           </ul>
         </nav>
