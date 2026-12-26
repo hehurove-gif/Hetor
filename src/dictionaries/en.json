@@ -76,7 +76,7 @@
     "title": "What I've built",
     "visit": "Visit site",
     "koa": {
-      "tag": "Website · Jamstack",
+      "tag": "Website, Jamstack",
       "title": "KOA eSports",
       "text": "Website for an eSports organization. An example of a static site connected to an API: tournaments update themselves from Start.gg through a serverless function, with caching and error handling.",
       "stack": [
@@ -89,7 +89,7 @@
       "logoAlt": "KOA eSports logo"
     },
     "dopta": {
-      "tag": "Website · Database · Finished",
+      "tag": "Website, Database, Finished",
       "title": "DOPTA",
       "text": "Dog adoption platform for shelters in Mexico City, with a catalog, adoption requests and dashboards for shelters and the administrator. Team project.",
       "stack": [
@@ -102,7 +102,7 @@
       ]
     },
     "xhock": {
-      "tag": "Website · Database · Refactoring",
+      "tag": "Website, Database, Refactoring",
       "title": "XHOCK",
       "text": "Ticket sales and player registration platform for an international ice hockey tournament in Cancún, with teams from Canada, the United States and Mexico. I'm in charge of its refactoring: fixing bugs, cleaning up the code and improving how it works under the hood.",
       "stack": [
@@ -116,7 +116,7 @@
       "logoAlt": "KOA XHOCK logo"
     },
     "hub": {
-      "tag": "Website · Landing",
+      "tag": "Website, Landing",
       "title": "KOA HUB",
       "text": "KOA's main page, bringing KOA eSports, XHOCK and Wellness together under one domain.",
       "stack": [
@@ -128,7 +128,7 @@
       "logoAlt": "KOA logo"
     },
     "wellness": {
-      "tag": "Website · Wellness · In progress",
+      "tag": "Website, Wellness, In progress",
       "title": "KOA Wellness",
       "text": "Website for wellness experiences. The admin panel, accounts and Stripe tickets are being prepared.",
       "stack": [
@@ -140,7 +140,7 @@
       "logoAlt": "KOA Wellness logo"
     },
     "pawer": {
-      "tag": "Registration · In progress",
+      "tag": "Registration, In progress",
       "title": "Pawer Run 2027",
       "text": "Registration site for KOA's charity 5K race in Chapultepec; part of each ticket supports Milagros Caninos.",
       "stack": [
@@ -304,7 +304,7 @@
     "title": "Public, open-source tools",
     "open": "Open tool",
     "qr": {
-      "tag": "Utility · Free",
+      "tag": "Utility, Free",
       "title": "QR generator",
       "text": "Create QR codes with your logo, gradients and custom shapes, and download them ready to use.",
       "stack": [
@@ -314,7 +314,7 @@
       ]
     },
     "svg": {
-      "tag": "Utility · Free",
+      "tag": "Utility, Free",
       "title": "Image to SVG",
       "text": "Turn an image into a vector, remove the background and recolor each area. Everything runs in your browser: your image is never uploaded to a server.",
       "stack": [
@@ -324,7 +324,7 @@
       ]
     },
     "bracket": {
-      "tag": "Utility · Free",
+      "tag": "Utility, Free",
       "title": "Bracket generator",
       "text": "Run single or double elimination, round robin or Swiss tournaments without anyone needing an account. Tweak the seeding, simulate how it would play out and report scores.",
       "stack": [
@@ -341,7 +341,7 @@
     "metaDescription": "Free, open-source tools: bracket generator, QR code generator, image to SVG, image to color palette, documents to Markdown, an integral calculator and more.",
     "soon": "Coming soon",
     "palette": {
-      "tag": "Utility · Free",
+      "tag": "Utility, Free",
       "title": "Image to color palette",
       "text": "Upload an image and get its real colors, not blends, with gradients detected properly. Copy the HEX codes or download the palette as .ASE for Photoshop and Illustrator. Your image never leaves your browser.",
       "stack": [
@@ -351,7 +351,7 @@
       ]
     },
     "markdown": {
-      "tag": "Utility · Free",
+      "tag": "Utility, Free",
       "title": "Documents to Markdown",
       "text": "Convert PDF, Word, TXT and images (with OCR) to clean Markdown, with headings, lists and tables, so AIs read it with less noise and fewer tokens. Everything happens in your browser.",
       "stack": [
@@ -361,13 +361,13 @@
       ]
     },
     "brickout": {
-      "tag": "Game · Free",
+      "tag": "Game, Free",
       "title": "Brick Out",
       "text": "A brick-and-ball game I use as a background for my TikTok videos. Open it and play whenever you like.",
       "stack": []
     },
     "integral": {
-      "tag": "Utility · Free",
+      "tag": "Utility, Free",
       "title": "Integral calculator",
       "text": "Solve indefinite, definite and area integrals step by step, with my own symbolic engine (no AI).",
       "stack": [
@@ -377,7 +377,7 @@
       ]
     },
     "plantilla": {
-      "tag": "Template · Test",
+      "tag": "Template, Test",
       "title": "Admin template",
       "text": "A test template for trying out Pages CMS: content is edited from a panel and each change is saved as a commit, with no database.",
       "stack": [

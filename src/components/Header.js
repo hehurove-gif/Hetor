@@ -5,7 +5,6 @@ import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import Cta from '@/components/Cta';
 import ThemeToggle from '@/components/ThemeToggle';
-import FileIcon, { ICONOS } from '@/components/FileIcon';
 
 const SECCIONES = ['services', 'projects', 'about', 'packages', 'faq'];
 
@@ -27,34 +26,28 @@ export default function Header({ lang, locales, dict, brand, whatsapp }) {
   const anchor = (id) => (enInicio ? `#${id}` : `/${lang}#${id}`);
   const toolsHref = `/${lang}/tools`;
   const enTools = resto.startsWith('/tools');
-  const claseTools = `flex items-center gap-2 whitespace-nowrap border-2 px-3 py-1 text-sm font-bold transition-colors ${
-    enTools ? 'border-edge tone-blue tone-fill' : 'border-line text-fg hover:border-edge'
-  }`;
+  const claseTools = `whitespace-nowrap hover:text-accent ${enTools ? 'font-bold text-accent' : ''}`;
 
   return (
-    <header className="sticky top-0 z-40 border-b-2 border-line bg-bg/95 backdrop-blur">
+    <header className="sticky top-0 z-40 border-b border-line bg-bg">
       <div className="mx-auto flex h-16 w-full max-w-6xl items-center justify-between gap-4 px-5 sm:px-8">
-        <Link href={`/${lang}`} aria-label={dict.a11y.home} className="font-display shrink-0 whitespace-nowrap text-2xl">
-          <span className="text-violet">{'{'}</span>
+        <Link href={`/${lang}`} aria-label={dict.a11y.home} className="shrink-0 whitespace-nowrap text-2xl font-bold">
           {brand}
-          <span className="text-violet">{'}'}</span>
         </Link>
 
         <nav aria-label="Principal" className="hidden items-center gap-6 lg:flex">
           {SECCIONES.map((id) => (
-            <a key={id} href={anchor(id)} className="flex items-center gap-2 whitespace-nowrap text-sm font-bold text-fg transition-colors hover:text-violet">
-              <FileIcon {...ICONOS[id]} size={18} />
+            <a key={id} href={anchor(id)} className="whitespace-nowrap hover:text-accent">
               {dict.nav[id]}
             </a>
           ))}
           <Link href={toolsHref} aria-current={enTools ? 'page' : undefined} className={claseTools}>
-            <FileIcon {...ICONOS.tools} size={18} />
             {dict.nav.tools}
           </Link>
         </nav>
 
         <div className="flex items-center gap-3">
-          <div role="group" aria-label={dict.a11y.language} className="flex border-2 border-line p-0.5 font-mono text-xs">
+          <div role="group" aria-label={dict.a11y.language} className="flex rounded-md border border-line p-0.5 text-sm">
             {locales.map((l) => (
               <Link
                 key={l}
@@ -63,8 +56,8 @@ export default function Header({ lang, locales, dict, brand, whatsapp }) {
                 scroll={false}
                 onClick={guardarPosicion}
                 aria-current={l === lang ? 'true' : undefined}
-                className={`px-2.5 py-1 transition-colors ${
-                  l === lang ? 'tone-yellow tone-fill' : 'text-muted hover:text-fg'
+                className={`rounded px-2.5 py-1 transition-colors ${
+                  l === lang ? 'bg-accent text-on-accent' : 'text-muted hover:text-fg'
                 }`}
               >
                 {l.toUpperCase()}
@@ -80,7 +73,7 @@ export default function Header({ lang, locales, dict, brand, whatsapp }) {
 
           <button
             type="button"
-            className="border-2 border-line p-2 lg:hidden"
+            className="rounded-md border border-line p-2 lg:hidden"
             aria-expanded={abierto}
             aria-controls="menu-movil"
             aria-label={dict.a11y.menu}
@@ -98,14 +91,13 @@ export default function Header({ lang, locales, dict, brand, whatsapp }) {
           <ul className="mx-auto flex max-w-6xl flex-col px-5 py-3 sm:px-8">
             {SECCIONES.map((id) => (
               <li key={id}>
-                <a href={anchor(id)} onClick={() => setAbierto(false)} className="flex items-center gap-3 py-2.5 font-bold hover:text-violet">
-                  <FileIcon {...ICONOS[id]} size={18} />
+                <a href={anchor(id)} onClick={() => setAbierto(false)} className="block py-2.5 hover:text-accent">
                   {dict.nav[id]}
                 </a>
               </li>
             ))}
             <li>
-              <Link href={toolsHref} onClick={() => setAbierto(false)} aria-current={enTools ? 'page' : undefined} className="block py-2.5 font-medium text-cyan hover:underline">
+              <Link href={toolsHref} onClick={() => setAbierto(false)} aria-current={enTools ? 'page' : undefined} className="block py-2.5 hover:text-accent">
                 {dict.nav.tools}
               </Link>
             </li>

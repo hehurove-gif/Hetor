@@ -8,7 +8,7 @@ export default function Reveal() {
   useEffect(() => {
     if (!('IntersectionObserver' in window)) return;
     const quieto = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    const nodos = [...document.querySelectorAll('main section > header, main section .sticker')].filter(
+    const nodos = [...document.querySelectorAll('main section h2, main .aparece')].filter(
       (el) => el.getBoundingClientRect().top > window.innerHeight
     );
     const io = new IntersectionObserver((entradas) => {

@@ -76,7 +76,7 @@
     "title": "Lo que he construido",
     "visit": "Ver sitio",
     "koa": {
-      "tag": "Sitio web · Jamstack",
+      "tag": "Sitio web, Jamstack",
       "title": "KOA eSports",
       "text": "Sitio de una organización de eSports. Ejemplo de un sitio estático conectado a una API: los torneos se actualizan solos desde Start.gg mediante una función serverless, con caché y manejo de errores.",
       "stack": [
@@ -89,7 +89,7 @@
       "logoAlt": "Logo de KOA eSports"
     },
     "dopta": {
-      "tag": "Sitio web · Base de datos · Terminado",
+      "tag": "Sitio web, Base de datos, Terminado",
       "title": "DOPTA",
       "text": "Plataforma de adopción de perros en refugios de la Ciudad de México, con catálogo, solicitudes de adopción y paneles para refugios y administrador. Proyecto en equipo.",
       "stack": [
@@ -102,7 +102,7 @@
       ]
     },
     "xhock": {
-      "tag": "Sitio web · Base de datos · Refactorizando",
+      "tag": "Sitio web, Base de datos, Refactorizando",
       "title": "XHOCK",
       "text": "Plataforma de venta de boletos y registro de jugadores para un torneo internacional de hockey sobre hielo en Cancún, con equipos de Canadá, Estados Unidos y México. Estoy a cargo de su refactorización: corrijo errores, ordeno el código y mejoro cómo funciona por dentro.",
       "stack": [
@@ -116,7 +116,7 @@
       "logoAlt": "Logo de KOA XHOCK"
     },
     "hub": {
-      "tag": "Sitio web · Landing",
+      "tag": "Sitio web, Landing",
       "title": "KOA HUB",
       "text": "Página principal de KOA, que reúne KOA eSports, XHOCK y Wellness en un solo dominio.",
       "stack": [
@@ -128,7 +128,7 @@
       "logoAlt": "Logo de KOA"
     },
     "wellness": {
-      "tag": "Sitio web · Bienestar · En desarrollo",
+      "tag": "Sitio web, Bienestar, En desarrollo",
       "title": "KOA Wellness",
       "text": "Sitio de experiencias de bienestar. El panel de administración, las cuentas y los boletos con Stripe están en preparación.",
       "stack": [
@@ -140,7 +140,7 @@
       "logoAlt": "Logo de KOA Wellness"
     },
     "pawer": {
-      "tag": "Inscripciones · En desarrollo",
+      "tag": "Inscripciones, En desarrollo",
       "title": "Pawer Run 2027",
       "text": "Sitio de inscripción para la carrera 5K con causa de KOA en Chapultepec; parte del boleto apoya a Milagros Caninos.",
       "stack": [
@@ -304,7 +304,7 @@
     "title": "Herramientas públicas y de código abierto",
     "open": "Abrir herramienta",
     "qr": {
-      "tag": "Utilidad · Gratis",
+      "tag": "Utilidad, Gratis",
       "title": "Generador de QR",
       "text": "Crea códigos QR con tu logo, degradados y formas personalizadas, y descárgalos listos para usar.",
       "stack": [
@@ -314,7 +314,7 @@
       ]
     },
     "svg": {
-      "tag": "Utilidad · Gratis",
+      "tag": "Utilidad, Gratis",
       "title": "Imagen a SVG",
       "text": "Convierte una imagen en vector, quita el fondo y cambia los colores de cada zona. Todo ocurre en tu navegador: tu imagen no se sube a ningún servidor.",
       "stack": [
@@ -324,7 +324,7 @@
       ]
     },
     "bracket": {
-      "tag": "Utilidad · Gratis",
+      "tag": "Utilidad, Gratis",
       "title": "Generador de brackets",
       "text": "Crea torneos de eliminación simple o doble, round robin o suizo sin que nadie tenga que registrarse. Ajusta el seeding, simula cómo quedaría y reporta marcadores.",
       "stack": [
@@ -341,7 +341,7 @@
     "metaDescription": "Herramientas gratuitas y de código abierto: generador de brackets, generador de QR, imagen a SVG, imagen a paleta de colores, documentos a Markdown, calculadora de integrales y más.",
     "soon": "Próximamente",
     "palette": {
-      "tag": "Utilidad · Gratis",
+      "tag": "Utilidad, Gratis",
       "title": "Imagen a paleta de colores",
       "text": "Sube una imagen y obtén sus colores reales, no mezclas, con los degradados bien detectados. Copia los códigos HEX o descarga la paleta en .ASE para Photoshop e Illustrator. Tu imagen no sale de tu navegador.",
       "stack": [
@@ -351,7 +351,7 @@
       ]
     },
     "markdown": {
-      "tag": "Utilidad · Gratis",
+      "tag": "Utilidad, Gratis",
       "title": "Documentos a Markdown",
       "text": "Convierte PDF, Word, TXT e imágenes (con OCR) a Markdown limpio, con títulos, listas y tablas, para que las IAs lo lean con menos ruido y menos tokens. Todo ocurre en tu navegador.",
       "stack": [
@@ -361,13 +361,13 @@
       ]
     },
     "brickout": {
-      "tag": "Juego · Gratis",
+      "tag": "Juego, Gratis",
       "title": "Brick Out",
       "text": "Juego de bloques y pelota que uso como fondo para mis videos de TikTok. Ábrelo y juégalo cuando quieras.",
       "stack": []
     },
     "integral": {
-      "tag": "Utilidad · Gratis",
+      "tag": "Utilidad, Gratis",
       "title": "Calculadora de integrales",
       "text": "Resuelve integrales indefinidas, definidas y de áreas paso a paso, con un motor simbólico propio (sin IA).",
       "stack": [
@@ -377,7 +377,7 @@
       ]
     },
     "plantilla": {
-      "tag": "Plantilla · De prueba",
+      "tag": "Plantilla, De prueba",
       "title": "Plantilla de administración",
       "text": "Es una plantilla de prueba para usar Pages CMS: el contenido se edita desde un panel y cada cambio se guarda como commit, sin base de datos.",
       "stack": [

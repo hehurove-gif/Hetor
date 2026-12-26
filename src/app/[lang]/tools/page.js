@@ -35,8 +35,8 @@ export default async function ToolsPage({ params }) {
     <>
       <Header lang={lang} locales={site.locales} dict={dict} brand={site.name} whatsapp={whatsapp} />
       <main id="main">
-        <Section id="tools" eyebrow={t.eyebrow} title={t.title} as="h1">
-          <p className="-mt-4 mb-10 max-w-2xl text-muted">{t.intro}</p>
+        <Section id="tools" title={t.title} as="h1" ancho>
+          <p className="mb-10 max-w-2xl text-muted">{t.intro}</p>
           <Tools dict={dict} />
           <p className="mt-10 text-sm">
             <Link href={`/${lang}`} className="text-muted hover:text-fg">

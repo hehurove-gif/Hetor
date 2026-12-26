@@ -1,205 +1,75 @@
 @import "tailwindcss";
 
-/* Estilo "retro editor": fondo casi negro (o papel en claro), cuadrícula que se desplaza despacio,
-   bloques de color planos tipo explorador de archivos y ventanas con sombra dura.
-   Sigue al dispositivo y el botón sol/luna lo fuerza con <html data-theme="light|dark">.
-   Nombres heredados: --cyan es el azul de enlaces y --violet el naranja para texto.
-   Los tonos de categoría (--t-*) son iguales en ambos modos y siempre llevan texto --on-tone. */
+/* Identidad: azul cobalto sobre blanco frío (azul marino en modo oscuro). Un solo acento,
+   una sola tipografía y líneas finas para separar. Sigue al dispositivo; el botón sol/luna
+   lo fuerza con <html data-theme="light|dark">. */
 :root {
-  --bg: #19191b;
-  --bg-soft: #202023;
-  --surface: #232327;
-  --line: #36363c;
-  --fg: #f5f3ee;
-  --muted: #aeaeb7;
-  --cyan: #5cbcff;
-  --violet: #ff8a4c;
-  --edge: #f5f3ee;
-  --grid: rgb(255 255 255 / 0.055);
-  --on-accent: #19191b;
-  --t-green: #1fb45c;
-  --t-orange: #ff6a1a;
-  --t-yellow: #ffbf2e;
-  --t-blue: #47b4ff;
-  --t-pink: #ff5c8a;
-  --on-tone: #19191b;
-  --brand: var(--t-orange);
-  color-scheme: dark;
-}
-
-@media (prefers-color-scheme: light) {
-  :root:not([data-theme="dark"]) {
-    --bg: #f4f2ec;
-    --bg-soft: #ebe8df;
-    --surface: #ffffff;
-    --line: #d6d2c6;
-    --fg: #19191b;
-    --muted: #55555e;
-    --cyan: #0b65a8;
-    --violet: #b8410a;
-    --edge: #19191b;
-    --grid: rgb(25 25 27 / 0.07);
-    --on-accent: #ffffff;
-    color-scheme: light;
-  }
-}
-
-/* Elección manual de modo claro (mismos valores que arriba: mantenerlos iguales). */
-:root[data-theme="light"] {
-  --bg: #f4f2ec;
-  --bg-soft: #ebe8df;
+  --bg: #f6f8fc;
   --surface: #ffffff;
-  --line: #d6d2c6;
-  --fg: #19191b;
-  --muted: #55555e;
-  --cyan: #0b65a8;
-  --violet: #b8410a;
-  --edge: #19191b;
-  --grid: rgb(25 25 27 / 0.07);
+  --line: #d3dae8;
+  --fg: #121c33;
+  --muted: #4d5a75;
+  --accent: #2344c4;
   --on-accent: #ffffff;
   color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0e1526;
+    --surface: #162038;
+    --line: #2c3a5c;
+    --fg: #edf1fa;
+    --muted: #a8b3cc;
+    --accent: #9db1ff;
+    --on-accent: #0e1526;
+    color-scheme: dark;
+  }
+}
+/* Elección manual de modo oscuro (mismos valores que arriba: mantenerlos iguales). */
+:root[data-theme="dark"] {
+  --bg: #0e1526;
+  --surface: #162038;
+  --line: #2c3a5c;
+  --fg: #edf1fa;
+  --muted: #a8b3cc;
+  --accent: #9db1ff;
+  --on-accent: #0e1526;
+  color-scheme: dark;
 }
 
 @theme inline {
   --color-bg: var(--bg);
-  --color-bg-soft: var(--bg-soft);
   --color-surface: var(--surface);
   --color-line: var(--line);
   --color-fg: var(--fg);
   --color-muted: var(--muted);
-  --color-cyan: var(--cyan);
-  --color-violet: var(--violet);
-  --color-edge: var(--edge);
+  --color-accent: var(--accent);
   --color-on-accent: var(--on-accent);
-  --color-on-tone: var(--on-tone);
-  --color-brand: var(--brand);
-  --font-sans: "Inter Variable", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
-  --font-display: "Bricolage Grotesque Variable", "Inter Variable", ui-sans-serif, system-ui, sans-serif;
-  --font-mono: "JetBrains Mono Variable", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --font-sans: "Atkinson Hyperlegible Next Variable", system-ui, -apple-system, "Segoe UI", sans-serif;
 }
 
 html { scroll-behavior: smooth; scroll-padding-top: 5rem; overflow-x: clip; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 
-body {
-  background: var(--bg);
-  color: var(--fg);
-  font-family: var(--font-sans);
-  -webkit-font-smoothing: antialiased;
-  overflow-x: clip;
-}
+body { background: var(--bg); color: var(--fg); font-family: var(--font-sans); overflow-x: clip; }
+h1, h2, h3 { font-weight: 700; letter-spacing: -0.02em; text-wrap: balance; }
 
-/* Títulos: grotesca pesada con letras juntas. */
-h1, h2, h3, .font-display {
-  font-family: var(--font-display);
-  font-weight: 800;
-  letter-spacing: -0.03em;
-}
+.link { color: var(--accent); text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1px; }
+.link:hover { text-decoration-thickness: 2px; }
 
-/* Cuadrícula de fondo que avanza en diagonal muy despacio (se detiene con movimiento reducido). */
-.grid-bg {
-  background-color: var(--bg);
-  background-image:
-    linear-gradient(var(--grid) 1px, transparent 1px),
-    linear-gradient(90deg, var(--grid) 1px, transparent 1px);
-  background-size: 56px 56px;
-  animation: grid-drift 40s linear infinite;
-}
-@keyframes grid-drift {
-  to { background-position: 56px 56px; }
-}
-@media (prefers-reduced-motion: reduce) {
-  .grid-bg { animation: none; }
-}
+.btn-brand, .btn-outline { border: 1px solid var(--accent); border-radius: 6px; transition: transform 140ms cubic-bezier(0.23, 1, 0.32, 1), background-color 140ms ease; }
+.btn-brand { background: var(--accent); color: var(--on-accent); }
+.btn-outline { color: var(--accent); }
+.btn-outline:hover:not(:disabled) { background: color-mix(in srgb, var(--accent) 10%, transparent); }
+.btn-brand:active, .btn-outline:active:not(:disabled) { transform: scale(0.97); }
 
-/* Tonos de categoría: una clase pone --c y el texto legible encima. */
-.tone-green { --c: var(--t-green); }
-.tone-orange { --c: var(--t-orange); }
-.tone-yellow { --c: var(--t-yellow); }
-.tone-blue { --c: var(--t-blue); }
-.tone-pink { --c: var(--t-pink); }
-.tone-fill { background: var(--c); color: var(--on-tone); }
-
-/* Ventana: contorno en --edge y sombra dura del tono de la tarjeta (o del texto). */
-.sticker {
-  border: 2px solid var(--edge);
-  box-shadow: 6px 6px 0 color-mix(in srgb, var(--c, var(--fg)) 70%, #000);
-}
-.sticker-hover { transition: transform 0.15s ease, box-shadow 0.15s ease; }
-@media (hover: hover) and (pointer: fine) {
-  .sticker-hover:hover {
-    transform: translate(-3px, -3px);
-    box-shadow: 9px 9px 0 color-mix(in srgb, var(--c, var(--fg)) 70%, #000);
-  }
-}
-@media (prefers-reduced-motion: reduce) {
-  .sticker-hover:hover { transform: none; }
-}
-
-/* Barra de título de la ventana: pestaña con nombre de archivo y un botón de cerrar decorativo. */
-.win-bar {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 0.75rem;
-  border-bottom: 2px solid var(--edge);
-  padding: 0.45rem 0.6rem 0.45rem 0.9rem;
-  font-family: var(--font-mono);
-  font-size: 0.75rem;
-}
-.win-x {
-  display: inline-flex;
-  height: 1.35rem;
-  width: 1.35rem;
-  align-items: center;
-  justify-content: center;
-  border: 1.5px solid currentColor;
-  font-size: 0.8rem;
-  line-height: 1;
-}
-
-/* Botón principal: bloque naranja con sombra dura en el color del texto. */
-.btn-brand {
-  background: var(--brand);
-  color: var(--on-tone);
-  border: 2px solid var(--edge);
-  box-shadow: 4px 4px 0 var(--edge);
-  transition: transform 0.12s ease, box-shadow 0.12s ease;
-}
-.btn-brand:hover { transform: translate(-2px, -2px); box-shadow: 6px 6px 0 var(--edge); }
-.btn-brand:active { transform: translate(3px, 3px); box-shadow: 1px 1px 0 var(--edge); }
-.btn-glow { }
-
-/* Secundario: contorno con la misma sombra dura. */
-.btn-outline {
-  background: var(--bg);
-  color: var(--fg);
-  border: 2px solid var(--edge);
-  box-shadow: 4px 4px 0 var(--edge);
-  transition: transform 0.12s ease, box-shadow 0.12s ease;
-}
-.btn-outline:hover { transform: translate(-2px, -2px); box-shadow: 6px 6px 0 var(--edge); }
-.btn-outline:active { transform: translate(3px, 3px); box-shadow: 1px 1px 0 var(--edge); }
-@media (prefers-reduced-motion: reduce) {
-  .btn-brand:hover, .btn-brand:active, .btn-outline:hover, .btn-outline:active { transform: none; }
-}
-
-/* Etiqueta de sección con nombre de archivo (servicios.js, proyectos/...). */
-.file-tag {
-  display: inline-block;
-  border-radius: 999px;
-  padding: 0.1rem 0.7rem;
-  font-family: var(--font-mono);
-  font-size: 0.85rem;
-}
-
-:focus-visible { outline: 2.5px solid var(--t-yellow); outline-offset: 3px; border-radius: 4px; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 
 details > summary { list-style: none; }
 details > summary::-webkit-details-marker { display: none; }
 details[open] > summary .faq-icon { transform: rotate(45deg); }
 
-::selection { background: color-mix(in srgb, var(--t-yellow) 60%, transparent); color: var(--on-tone); }
+::selection { background: var(--accent); color: var(--on-accent); }
 
 /* Entradas sutiles: portada al cargar, secciones al hacer scroll (Reveal.js) y respuestas del FAQ. */
 :root { --ease-out-fuerte: cubic-bezier(0.23, 1, 0.32, 1); }
@@ -214,4 +84,5 @@ details[open] > summary ~ * { animation: subir 200ms var(--ease-out-fuerte); }
 @media screen { [data-reveal] { opacity: 0; } }
 @media (prefers-reduced-motion: reduce) {
   .hero-in > *, .hero-photo, details[open] > summary ~ * { animation-name: aparecer; }
+  .btn-brand:active, .btn-outline:active { transform: none; }
 }

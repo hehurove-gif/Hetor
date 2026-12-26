@@ -3,15 +3,15 @@ import Section from '@/components/Section';
 export default function Faq({ dict }) {
   const f = dict.faq;
   return (
-    <Section id="faq" eyebrow={f.eyebrow} title={f.title} className="border-t border-line">
-      <div className="sticker tone-blue max-w-3xl divide-y-2 divide-line bg-surface">
+    <Section id="faq" title={f.title}>
+      <div className="divide-y divide-line border-b border-line">
         {f.items.map((it) => (
-          <details key={it.q} className="group px-5 py-4">
-            <summary className="flex cursor-pointer items-center justify-between gap-4 font-medium">
+          <details key={it.q} className="py-4 first:pt-0">
+            <summary className="flex cursor-pointer items-center justify-between gap-4 text-lg font-bold">
               {it.q}
-              <span className="faq-icon font-mono text-xl text-cyan transition-transform" aria-hidden="true">+</span>
+              <span className="faq-icon text-2xl text-accent transition-transform" aria-hidden="true">+</span>
             </summary>
-            <p className="mt-3 text-muted">{it.a}</p>
+            <p className="mt-3 max-w-[65ch] text-muted">{it.a}</p>
           </details>
         ))}
       </div>

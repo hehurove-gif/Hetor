@@ -1,16 +1,16 @@
-import Section from '@/components/Section';
-import Cta from '@/components/Cta';
-
 export default function Contact({ dict, whatsapp }) {
   const c = dict.contact;
   return (
-    <div className="grid-bg border-t-2 border-line">
-      <Section id="contact" eyebrow={c.eyebrow} title={c.title}>
-        <p className="max-w-xl text-lg text-muted">{c.text}</p>
-        <div className="mt-6">
-          <Cta href={whatsapp} label={dict.cta.whatsapp} hint={dict.cta.missing} />
-        </div>
-      </Section>
-    </div>
+    <section id="contact" className="bg-accent text-on-accent">
+      <div className="mx-auto w-full max-w-6xl px-5 py-20 sm:px-8">
+        <h2 className="text-4xl sm:text-5xl">{c.title}</h2>
+        <p className="mt-4 max-w-xl text-lg">{c.text}</p>
+        {whatsapp && (
+          <a href={whatsapp} target="_blank" rel="noopener noreferrer" className="mt-8 inline-flex rounded-md bg-bg px-5 py-2.5 font-semibold text-fg">
+            {dict.cta.whatsapp}
+          </a>
+        )}
+      </div>
+    </section>
   );
 }
