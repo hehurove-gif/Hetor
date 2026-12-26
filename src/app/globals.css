@@ -11,10 +11,10 @@
   --muted: #4d5a75;
   --accent: #2344c4;
   --on-accent: #ffffff;
-  --f0: #dbd6d9; --f0-fg: #14245c;
-  --f1: #d3e3be; --f1-fg: #0b4433;
-  --f2: #ffda93; --f2-fg: #4a3300;
-  --f3: #eeced1; --f3-fg: #44195f;
+  --f0: #d6defc; --f0-fg: #14245c;
+  --f1: #d0efd2; --f1-fg: #0b4433;
+  --f2: #ffdf8f; --f2-fg: #4a3300;
+  --f3: #f0d6f6; --f3-fg: #44195f;
   color-scheme: light;
 }
 @media (prefers-color-scheme: dark) {
