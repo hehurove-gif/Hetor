@@ -12,6 +12,7 @@ import Packages from '@/components/Packages';
 import Faq from '@/components/Faq';
 import Contact from '@/components/Contact';
 import Footer from '@/components/Footer';
+import Reveal from '@/components/Reveal';
 import RestoreScroll from '@/components/RestoreScroll';
 import { getDictionary, hasLocale } from './dictionaries';
 
@@ -40,6 +41,7 @@ export default async function Home({ params }) {
         <Contact dict={dict} whatsapp={whatsapp} />
       </main>
       <Footer dict={dict} lang={lang} />
+      <Reveal />
       <RestoreScroll lang={lang} />
     </>
   );

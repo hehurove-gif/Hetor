@@ -10,7 +10,7 @@ export default function Hero({ dict, whatsapp }) {
     <div className="grid-bg border-b-2 border-line">
       <section className="mx-auto w-full max-w-6xl px-5 pb-24 pt-16 sm:px-8 sm:pt-24">
         <div className="flex flex-col gap-8 md:flex-row md:items-center md:justify-between md:gap-12">
-          <div className="min-w-0 max-w-3xl">
+          <div className="hero-in min-w-0 max-w-3xl">
             <p className="file-tag tone-green tone-fill">{h.eyebrow}</p>
             <h1 className="mt-5 break-words text-5xl leading-[1.02] sm:text-7xl">
               {h.title}
@@ -28,7 +28,7 @@ export default function Hero({ dict, whatsapp }) {
             </div>
           </div>
 
-          <figure className="sticker tone-yellow order-first w-40 shrink-0 bg-surface md:order-none md:w-56">
+          <figure className="hero-photo sticker tone-yellow order-first w-40 shrink-0 bg-surface md:order-none md:w-56">
             <WindowBar file="hetor.png" className="tone-fill" />
             <Image
               src="/profile/chingadera.png"
