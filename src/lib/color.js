@@ -1,2 +1,3 @@
-/* Color de cada tarjeta: se recorre en diagonal para que en tres columnas no se repita por columna. */
-export const colorFicha = (i) => `ficha-${(i + Math.floor(i / 3)) % 3}`;
+/* Color de cada tarjeta: ciclo de cuatro. Así no se tocan dos del mismo color en 1, 2 ni 3 columnas.
+   Empieza en ficha-2 para no chocar con la tarjeta de KOA (ficha-0) ni con DOPTA (ficha-1). */
+export const colorFicha = (i) => `ficha-${(i + 2) % 4}`;
