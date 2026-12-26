@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Hetor | Desarrollo web Jamstack",
-    "description": "Sitios web rápidos conectados a APIs, con información que se actualiza sola. Desarrollo web Jamstack y, cuando hace falta, chatbot de WhatsApp."
+    "title": "Hetor | Páginas web para tu negocio",
+    "description": "Páginas web rápidas y claras para tu negocio, con información al día y, si lo necesitas, respuestas automáticas por WhatsApp."
   },
   "a11y": {
     "skip": "Saltar al contenido",
@@ -30,9 +30,9 @@
   "whatsappMessage": "Hola Hetor, vi tu página y me gustaría platicar sobre un sitio web.",
   "hero": {
     "eyebrow": "Hola, soy Hetor",
-    "title": "Desarrollo web Jamstack",
-    "subtitle": "Creo sitios web rápidos y claros, y los conecto con otros servicios (mapas, reseñas, clima, redes, pagos) para que tu información siempre se vea al día.",
-    "stackLabel": "Trabajo con",
+    "title": "Páginas web para tu negocio",
+    "subtitle": "Creo páginas rápidas y fáciles de entender. Puedo mostrar en ellas tu ubicación en el mapa, tus reseñas, tus redes o cobros en línea, para que tus clientes encuentren todo en un solo lugar.",
+    "stackLabel": "Herramientas que uso",
     "stack": [
       "HTML5",
       "CSS",
@@ -51,23 +51,23 @@
     "items": [
       {
         "n": "01",
-        "title": "Sitios web rápidos",
-        "text": "Páginas ligeras que cargan al instante, se ven bien en el celular y son fáciles de mantener."
+        "title": "Páginas web rápidas",
+        "text": "Cargan pronto, se ven bien en el celular y son sencillas de mantener."
       },
       {
         "n": "02",
-        "title": "Conexión con otros servicios",
-        "text": "Muestro en tu sitio un mapa de Google Maps, tus reseñas, el clima o tus redes sociales, siempre actualizados."
+        "title": "Información que se actualiza sola",
+        "text": "Tu página muestra el mapa, tus reseñas, el clima o tus publicaciones sin que tengas que copiarlos a mano."
       },
       {
         "n": "03",
-        "title": "Bases de datos",
-        "text": "Guardo y organizo lo de tu negocio: clientes, pedidos o reservas, para consultarlo cuando quieras."
+        "title": "Registro de clientes y pedidos",
+        "text": "Un lugar ordenado donde se guardan tus clientes, pedidos o reservaciones, para consultarlos cuando quieras."
       },
       {
         "n": "04",
-        "title": "Chatbot de WhatsApp",
-        "text": "Un asistente que contesta preguntas frecuentes y agenda citas mientras tú atiendes tu negocio."
+        "title": "Respuestas automáticas en WhatsApp",
+        "text": "Un asistente (chatbot) que contesta preguntas frecuentes y agenda citas mientras atiendes tu negocio."
       }
     ]
   },
@@ -76,9 +76,9 @@
     "title": "Lo que he construido",
     "visit": "Ver sitio",
     "koa": {
-      "tag": "Sitio web, Jamstack",
+      "tag": "Sitio web",
       "title": "KOA eSports",
-      "text": "Sitio de una organización de eSports. Ejemplo de un sitio estático conectado a una API: los torneos se actualizan solos desde Start.gg mediante una función serverless, con caché y manejo de errores.",
+      "text": "Página de una organización de eSports (videojuegos competitivos). Los torneos se actualizan solos desde Start.gg, la plataforma donde se organizan, así que nadie tiene que copiarlos a mano.",
       "stack": [
         "HTML",
         "CSS",
@@ -102,9 +102,9 @@
       ]
     },
     "xhock": {
-      "tag": "Sitio web, Base de datos, Refactorizando",
+      "tag": "Sitio web, Base de datos, En mejora",
       "title": "XHOCK",
-      "text": "Venta de boletos y registro de jugadores para un torneo internacional de hockey sobre hielo en Cancún, con equipos de Canadá, Estados Unidos y México. Estoy a cargo de refactorizar su código.",
+      "text": "Venta de boletos y registro de jugadores para un torneo internacional de hockey sobre hielo en Cancún, con equipos de Canadá, Estados Unidos y México. Estoy a cargo de reordenar y mejorar su programación.",
       "stack": [
         "HTML",
         "CSS",
@@ -167,7 +167,7 @@
     "details": "Ver detalles",
     "group": {
       "title": "KOA",
-      "text": "Soy programador en KOA, una organización de deportes y eSports. Ahí trabajo en sus sitios públicos, la venta de boletos, las inscripciones a eventos y una herramienta interna para el staff, desde la página principal hasta la conexión con APIs y bases de datos. Lo que he hecho para KOA:",
+      "text": "Soy programador en KOA, una organización de deportes y eSports. Ahí trabajo en sus sitios públicos, la venta de boletos, las inscripciones a eventos y una herramienta interna para el staff, desde la página principal hasta la conexión con otros servicios y el registro de información. Lo que he hecho para KOA:",
       "show": "Ver los {n} proyectos",
       "hide": "Ocultar proyectos"
     }
@@ -216,9 +216,9 @@
     "eyebrow": "Sobre mí",
     "title": "Hola, soy Hetor",
     "paragraphs": [
-      "Soy desarrollador web y sigo estudiando programación. Me gusta acompañar un proyecto de principio a fin.",
-      "Busco sitios rápidos, claros y fáciles de mantener, y explico lo técnico con palabras simples.",
-      "Los proyectos de arriba son ejemplos de lo que puedo hacer. Esta página también la hice yo, con Next.js y Tailwind CSS."
+      "Hago páginas web y sigo estudiando programación. Me gusta acompañar un proyecto de principio a fin.",
+      "Busco que las páginas sean rápidas, claras y fáciles de mantener, y explico todo con palabras simples.",
+      "Los proyectos de arriba son ejemplos de lo que puedo hacer. Esta página también la hice yo."
     ],
     "avatarAlt": "Foto de perfil de Hetor"
   },
@@ -229,24 +229,24 @@
     "legend": "¿Qué incluiría tu proyecto?",
     "options": {
       "static": {
-        "title": "Sitio estático",
-        "text": "Tu negocio en línea: quién eres, qué ofreces y cómo contactarte.",
-        "label": "sitio estático"
+        "title": "Página para presentar mi negocio",
+        "text": "Quién eres, qué ofreces y cómo contactarte.",
+        "label": "página para presentar mi negocio"
       },
       "api": {
-        "title": "Uso de APIs",
-        "text": "Mapas, reseñas, clima o redes sociales mostrados al día.",
-        "label": "uso de APIs"
+        "title": "Información que se actualiza sola",
+        "text": "Mapa, reseñas, clima o redes sociales siempre al día.",
+        "label": "información que se actualiza sola"
       },
       "chatbot": {
-        "title": "Chatbot",
-        "text": "Responde preguntas y agenda citas por WhatsApp.",
-        "label": "chatbot de WhatsApp"
+        "title": "Respuestas automáticas en WhatsApp",
+        "text": "Contesta preguntas y agenda citas (chatbot).",
+        "label": "respuestas automáticas en WhatsApp"
       },
       "database": {
-        "title": "Uso de base de datos",
-        "text": "Guarda clientes, pedidos o reservas y los consulta cuando quieras.",
-        "label": "uso de base de datos"
+        "title": "Registro de clientes y pedidos",
+        "text": "Guarda clientes, pedidos o reservaciones para consultarlos cuando quieras.",
+        "label": "registro de clientes y pedidos"
       },
       "unsure": {
         "title": "No sé qué necesito",
@@ -269,23 +269,23 @@
     "items": [
       {
         "q": "¿Cómo sé qué necesito?",
-        "a": "Empieza por lo que quieres lograr. ¿Presentar tu negocio y que te contacten? Un sitio estático. ¿Mostrar un mapa, reseñas o redes que ya existen en otros lugares? Uso de APIs. ¿Registrar clientes, pedidos o reservas? Base de datos. ¿Que alguien responda por ti en WhatsApp? Chatbot. Si aun así dudas, marca «No sé qué necesito» y cuéntame cómo funciona tu negocio."
+        "a": "Piensa en lo que quieres lograr. ¿Que conozcan tu negocio y te escriban? Una página de presentación. ¿Mostrar tu mapa, reseñas o redes? Información que se actualiza sola. ¿Anotar clientes, pedidos o reservaciones? Un registro. ¿Contestar WhatsApp sin estar pendiente? Respuestas automáticas. Si tienes dudas, marca «No sé qué necesito» y cuéntame cómo trabajas."
       },
       {
-        "q": "¿Qué es Jamstack?",
-        "a": "Es una forma moderna de hacer sitios: las páginas se preparan de antemano, así cargan muy rápido, son más seguras y cuestan poco de mantener. Cuando necesitan información nueva, la piden a otros servicios."
+        "q": "¿Por qué tu forma de hacer páginas es rápida?",
+        "a": "La página se deja armada de antemano, como un folleto ya impreso: quien entra la ve enseguida, sin esperar a que se prepare. Además es más segura y cuesta poco mantenerla. Entre programadores se llama Jamstack."
       },
       {
-        "q": "¿Qué es una API y para qué sirve?",
-        "a": "Es un puente entre tu sitio y otro servicio. Con una API puedo mostrar un mapa de Google Maps, tus reseñas, el clima o tus últimas publicaciones, y se actualizan solos sin que tú hagas nada."
+        "q": "¿Cómo se actualiza sola la información?",
+        "a": "Tu página le pide los datos al servicio donde ya están, por ejemplo Google Maps o tus redes sociales. Si cambian allá, cambian en tu página. A esa conexión se le llama API."
       },
       {
-        "q": "¿Para qué sirve una base de datos?",
-        "a": "Para guardar información propia de tu negocio, como clientes, pedidos o reservas, y consultarla o editarla cuando quieras. Si tu sitio solo muestra información, no hace falta; si necesitas registrar datos, es lo ideal."
+        "q": "¿Para qué sirve un registro de clientes y pedidos?",
+        "a": "Es como una libreta que no se pierde: guarda la información de tu negocio para buscarla o corregirla cuando quieras. También se le llama base de datos. Si tu página solo muestra información, no la necesitas."
       },
       {
         "q": "¿Qué hace un chatbot de WhatsApp?",
-        "a": "Contesta por ti las preguntas más comunes (horarios, precios, ubicación) y puede agendar citas a cualquier hora. Tú sigues hablando con tus clientes cuando quieras."
+        "a": "Contesta por ti lo más común (horarios, precios, ubicación) y puede agendar citas a cualquier hora. Tú sigues hablando con tus clientes cuando quieras."
       }
     ]
   },
@@ -295,21 +295,21 @@
     "text": "Cuéntame qué necesitas y te respondo por WhatsApp."
   },
   "footer": {
-    "made": "Hecho con Next.js y Tailwind CSS.",
+    "made": "",
     "rights": "Todos los derechos reservados.",
     "email": "Correo",
-    "tagline": "Sitios web rápidos y claros, con justo lo que tu negocio necesita.",
+    "tagline": "Páginas web rápidas y claras, con justo lo que tu negocio necesita.",
     "blurb": "Si tienes una idea, aunque sea a medias, escríbeme y la aterrizamos juntos.",
     "nav": "Secciones",
     "contact": "Contacto",
-    "social": "Redes",
+    "social": "Sígueme",
     "whatsapp": "Escríbeme por WhatsApp",
     "developedBy": "Desarrollado por",
     "tools": "Tools"
   },
   "og": {
-    "alt": "Hetor, desarrollo web Jamstack",
-    "tagline": "Desarrollo web Jamstack"
+    "alt": "Hetor, páginas web para tu negocio",
+    "tagline": "Páginas web para tu negocio"
   },
   "tools": {
     "eyebrow": "Tools",

@@ -33,19 +33,26 @@ export default function Footer({ dict, lang }) {
             ))}
           </ul>
         </nav>
-        <ul className="min-w-0 space-y-2">
-          {redes.map((r) => (
-            <li key={r.label}>
-              <a href={r.href} target="_blank" rel="noopener noreferrer" className="group inline-flex min-w-0 items-center gap-2.5">
-                {r.icon && <SocialIcon name={r.icon} />}
-                <span className="link break-all group-hover:decoration-2">{r.label}</span>
-              </a>
-            </li>
-          ))}
-        </ul>
+        <div className="min-w-0">
+          <p className="text-lg font-bold">{f.social}</p>
+          <ul className="mt-3 space-y-2">
+            {redes.map((r) => (
+              <li key={r.label}>
+                <a href={r.href} target="_blank" rel="noopener noreferrer" className="group flex min-h-11 min-w-0 items-center gap-3 text-muted transition-colors hover:text-fg">
+                  {r.icon && (
+                    <span className="ficha-red">
+                      <SocialIcon name={r.icon} />
+                    </span>
+                  )}
+                  <span className="break-all">{r.label}</span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
       </div>
       <p className="mx-auto w-full max-w-6xl px-5 pb-8 text-sm text-muted sm:px-8">
-        © {new Date().getFullYear()} {site.name}. {f.rights} {f.made}
+        © {new Date().getFullYear()} {site.name}. {f.rights}
       </p>
     </footer>
   );

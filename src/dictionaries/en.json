@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Hetor | Jamstack web development",
-    "description": "Fast websites connected to APIs, with information that updates itself. Jamstack web development and, when needed, a WhatsApp chatbot."
+    "title": "Hetor | Websites for your business",
+    "description": "Fast, clear websites for your business, with up-to-date information and, if you need it, automatic replies on WhatsApp."
   },
   "a11y": {
     "skip": "Skip to content",
@@ -30,9 +30,9 @@
   "whatsappMessage": "Hi Hetor, I saw your website and I'd like to talk about building a site.",
   "hero": {
     "eyebrow": "Hi, I'm Hetor",
-    "title": "Jamstack web development",
-    "subtitle": "I build fast, clear websites and connect them to other services (maps, reviews, weather, social media, payments) so your information always looks up to date.",
-    "stackLabel": "I work with",
+    "title": "Websites for your business",
+    "subtitle": "I build fast websites that are easy to understand. They can show your location on a map, your reviews, your social media or take online payments, so customers find everything in one place.",
+    "stackLabel": "Tools I use",
     "stack": [
       "HTML5",
       "CSS",
@@ -52,22 +52,22 @@
       {
         "n": "01",
         "title": "Fast websites",
-        "text": "Lightweight pages that load instantly, look good on a phone and are easy to maintain."
+        "text": "They load quickly, look good on a phone and are simple to maintain."
       },
       {
         "n": "02",
-        "title": "Connected to other services",
-        "text": "I show a Google Maps map, your reviews, the weather or your social media on your site, always up to date."
+        "title": "Information that updates itself",
+        "text": "Your website shows your map, reviews, the weather or your posts without you copying them by hand."
       },
       {
         "n": "03",
-        "title": "Databases",
-        "text": "I store and organize what your business needs: customers, orders or bookings, ready to look up whenever you want."
+        "title": "Customer and order records",
+        "text": "One tidy place that keeps your customers, orders or bookings, so you can check them whenever you want."
       },
       {
         "n": "04",
-        "title": "WhatsApp chatbot",
-        "text": "An assistant that answers common questions and books appointments while you run your business."
+        "title": "Automatic replies on WhatsApp",
+        "text": "An assistant (chatbot) that answers common questions and books appointments while you run your business."
       }
     ]
   },
@@ -76,9 +76,9 @@
     "title": "What I've built",
     "visit": "Visit site",
     "koa": {
-      "tag": "Website, Jamstack",
+      "tag": "Website",
       "title": "KOA eSports",
-      "text": "Website for an eSports organization. An example of a static site connected to an API: tournaments update themselves from Start.gg through a serverless function, with caching and error handling.",
+      "text": "Website for an eSports (competitive video gaming) organization. Tournaments update themselves from Start.gg, the platform where they are run, so nobody has to copy them by hand.",
       "stack": [
         "HTML",
         "CSS",
@@ -102,9 +102,9 @@
       ]
     },
     "xhock": {
-      "tag": "Website, Database, Refactoring",
+      "tag": "Website, Database, Being improved",
       "title": "XHOCK",
-      "text": "Ticket sales and player registration for an international ice hockey tournament in Cancún, with teams from Canada, the United States and Mexico. I'm in charge of refactoring its code.",
+      "text": "Ticket sales and player registration for an international ice hockey tournament in Cancún, with teams from Canada, the United States and Mexico. I'm in charge of reorganizing and improving how it's programmed.",
       "stack": [
         "HTML",
         "CSS",
@@ -167,7 +167,7 @@
     "details": "Details",
     "group": {
       "title": "KOA",
-      "text": "I'm a programmer at KOA, a sports and eSports organization. There I work on its public sites, ticket sales, event registration and an internal tool for the staff, from the main page to the connections with APIs and databases. What I've built for KOA:",
+      "text": "I'm a programmer at KOA, a sports and eSports organization. There I work on its public sites, ticket sales, event registration and an internal tool for the staff, from the main page to the connections with other services and record keeping. What I've built for KOA:",
       "show": "See all {n} projects",
       "hide": "Hide projects"
     }
@@ -216,9 +216,9 @@
     "eyebrow": "About",
     "title": "Hi, I'm Hetor",
     "paragraphs": [
-      "I'm a web developer and I'm still studying programming. I like seeing a project through from start to finish.",
-      "I aim for sites that are fast, clear and easy to maintain, and I explain technical things in simple words.",
-      "The projects above are examples of what I can do. I also built this page, with Next.js and Tailwind CSS."
+      "I make websites and I'm still studying programming. I like seeing a project through from start to finish.",
+      "I aim for websites that are fast, clear and easy to maintain, and I explain everything in simple words.",
+      "The projects above are examples of what I can do. I also built this website."
     ],
     "avatarAlt": "Profile picture of Hetor"
   },
@@ -229,24 +229,24 @@
     "legend": "What would your project include?",
     "options": {
       "static": {
-        "title": "Static site",
-        "text": "Your business online: who you are, what you offer and how to reach you.",
-        "label": "static site"
+        "title": "A page to present my business",
+        "text": "Who you are, what you offer and how to reach you.",
+        "label": "a page to present my business"
       },
       "api": {
-        "title": "API usage",
-        "text": "Maps, reviews, weather or social media shown up to date.",
-        "label": "API usage"
+        "title": "Information that updates itself",
+        "text": "Map, reviews, weather or social media, always up to date.",
+        "label": "information that updates itself"
       },
       "chatbot": {
-        "title": "Chatbot",
-        "text": "Answers questions and books appointments on WhatsApp.",
-        "label": "WhatsApp chatbot"
+        "title": "Automatic replies on WhatsApp",
+        "text": "Answers questions and books appointments (chatbot).",
+        "label": "automatic replies on WhatsApp"
       },
       "database": {
-        "title": "Database usage",
-        "text": "Stores customers, orders or bookings and lets you look them up whenever you want.",
-        "label": "database usage"
+        "title": "Customer and order records",
+        "text": "Keeps customers, orders or bookings so you can check them any time.",
+        "label": "customer and order records"
       },
       "unsure": {
         "title": "I don't know what I need",
@@ -269,23 +269,23 @@
     "items": [
       {
         "q": "How do I know what I need?",
-        "a": "Start with what you want to achieve. Present your business and get contacted? A static site. Show a map, reviews or social media that already live elsewhere? API usage. Keep track of customers, orders or bookings? A database. Have someone answer for you on WhatsApp? A chatbot. If you're still unsure, pick “I don't know what I need” and tell me how your business works."
+        "a": "Think about what you want to achieve. Should people get to know your business and message you? A presentation page. Show your map, reviews or social media? Information that updates itself. Write down customers, orders or bookings? Records. Answer WhatsApp without watching your phone? Automatic replies. If you're unsure, pick “I don't know what I need” and tell me how you work."
       },
       {
-        "q": "What is Jamstack?",
-        "a": "A modern way to build sites: pages are prepared in advance, so they load very fast, are more secure and cost little to maintain. When they need fresh information, they ask other services for it."
+        "q": "Why are your websites fast?",
+        "a": "The page is put together ahead of time, like a flyer that's already printed: visitors see it right away, with no wait while it's prepared. It's also safer and cheap to maintain. Programmers call this Jamstack."
       },
       {
-        "q": "What is an API and what is it for?",
-        "a": "It's a bridge between your site and another service. With an API I can show a Google Maps map, your reviews, the weather or your latest posts, and they update on their own without you doing anything."
+        "q": "How does information update itself?",
+        "a": "Your website asks for it from the service where it already lives, such as Google Maps or your social media. If it changes there, it changes on your site. This connection is called an API."
       },
       {
-        "q": "What is a database for?",
-        "a": "To store information that belongs to your business, like customers, orders or bookings, and look it up or edit it whenever you want. If your site only shows information you don't need one; if you need to record data, it's the right tool."
+        "q": "What are customer and order records for?",
+        "a": "It's like a notebook that never gets lost: it keeps your business information so you can find or fix it whenever you want. It's also called a database. If your site only shows information, you don't need one."
       },
       {
         "q": "What does a WhatsApp chatbot do?",
-        "a": "It answers the most common questions for you (hours, prices, location) and can book appointments at any time. You can still talk to your customers whenever you like."
+        "a": "It answers the usual questions for you (hours, prices, location) and can book appointments at any time. You can still talk to your customers whenever you like."
       }
     ]
   },
@@ -295,21 +295,21 @@
     "text": "Tell me what you need and I'll reply on WhatsApp."
   },
   "footer": {
-    "made": "Built with Next.js and Tailwind CSS.",
+    "made": "",
     "rights": "All rights reserved.",
     "email": "Email",
     "tagline": "Fast, clear websites with just what your business needs.",
     "blurb": "If you have an idea, even a half-formed one, message me and we'll shape it together.",
     "nav": "Sections",
     "contact": "Contact",
-    "social": "Social",
+    "social": "Follow me",
     "whatsapp": "Message me on WhatsApp",
     "developedBy": "Developed by",
     "tools": "Tools"
   },
   "og": {
-    "alt": "Hetor, Jamstack web development",
-    "tagline": "Jamstack web development"
+    "alt": "Hetor, websites for your business",
+    "tagline": "Websites for your business"
   },
   "tools": {
     "eyebrow": "Tools",

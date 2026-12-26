@@ -120,3 +120,7 @@ a.ficha:focus-visible { outline-color: var(--fg); }
 .koa-panel > li:nth-child(n + 2) { animation-delay: 50ms; }
 .koa-panel > li:nth-child(n + 4) { animation-delay: 100ms; }
 @media (prefers-reduced-motion: reduce) { .koa-panel > li { animation-name: aparecer; } }
+
+/* Redes del pie: ficha clara con dos esquinas cortadas. */
+.ficha-red { display: flex; width: 40px; height: 40px; flex-shrink: 0; align-items: center; justify-content: center; background: #e6e9f2; clip-path: polygon(25% 0, 100% 0, 100% 75%, 75% 100%, 0 100%, 0 25%); transition: translate 140ms cubic-bezier(0.23, 1, 0.32, 1); }
+@media (hover: hover) and (prefers-reduced-motion: no-preference) { a:hover > .ficha-red { translate: 2px 0; } }
