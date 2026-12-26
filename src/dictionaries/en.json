@@ -104,7 +104,7 @@
     "xhock": {
       "tag": "Website, Database, Refactoring",
       "title": "XHOCK",
-      "text": "Ticket sales and player registration platform for an international ice hockey tournament in Cancún, with teams from Canada, the United States and Mexico. I'm in charge of its refactoring: fixing bugs, cleaning up the code and improving how it works under the hood.",
+      "text": "Ticket sales and player registration for an international ice hockey tournament in Cancún, with teams from Canada, the United States and Mexico. I'm in charge of refactoring its code.",
       "stack": [
         "HTML",
         "CSS",
@@ -118,7 +118,7 @@
     "hub": {
       "tag": "Website, Landing",
       "title": "KOA HUB",
-      "text": "KOA's main page, bringing KOA eSports, XHOCK and Wellness together under one domain.",
+      "text": "KOA's main page, bringing KOA eSports, XHOCK and Wellness together under one domain. It's the front door to the organization: from there, each visitor reaches the project they care about.",
       "stack": [
         "HTML",
         "CSS",
@@ -130,7 +130,7 @@
     "wellness": {
       "tag": "Website, Wellness, In progress",
       "title": "KOA Wellness",
-      "text": "Website for wellness experiences. The admin panel, accounts and Stripe tickets are being prepared.",
+      "text": "KOA's website for wellness experiences. It's still in development: the admin panel, user accounts and Stripe tickets are being prepared for the upcoming versions.",
       "stack": [
         "HTML",
         "CSS",
@@ -142,7 +142,7 @@
     "pawer": {
       "tag": "Registration, In progress",
       "title": "Pawer Run 2027",
-      "text": "Registration site for KOA's charity 5K race in Chapultepec; part of each ticket supports Milagros Caninos.",
+      "text": "Registration site for Pawer Run 2027, KOA's charity 5K race in Chapultepec. Part of each ticket supports Milagros Caninos, so running is also a way to help.",
       "stack": [
         "React",
         "TypeScript",
@@ -154,7 +154,7 @@
     "tracker": {
       "tag": "Internal tool",
       "title": "KOA Players Tracking",
-      "text": "Private dashboard for KOA eSports staff: pulls tournaments from start.gg, rates each player’s performance and tracks attendance points.",
+      "text": "Private dashboard for KOA eSports staff: pulls tournaments from start.gg, rates each player’s performance and tracks attendance points, to follow the team from one place.",
       "stack": [
         "Cloudflare Workers",
         "D1",
@@ -167,7 +167,7 @@
     "details": "Details",
     "group": {
       "title": "KOA",
-      "text": "What I've built for KOA:",
+      "text": "I'm a programmer at KOA, a sports and eSports organization. There I work on its public sites, ticket sales, event registration and an internal tool for the staff, from the main page to the connections with APIs and databases. What I've built for KOA:",
       "show": "See all {n} projects",
       "hide": "Hide projects"
     }

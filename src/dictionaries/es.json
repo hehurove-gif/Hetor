@@ -104,7 +104,7 @@
     "xhock": {
       "tag": "Sitio web, Base de datos, Refactorizando",
       "title": "XHOCK",
-      "text": "Plataforma de venta de boletos y registro de jugadores para un torneo internacional de hockey sobre hielo en Cancún, con equipos de Canadá, Estados Unidos y México. Estoy a cargo de su refactorización: corrijo errores, ordeno el código y mejoro cómo funciona por dentro.",
+      "text": "Venta de boletos y registro de jugadores para un torneo internacional de hockey sobre hielo en Cancún, con equipos de Canadá, Estados Unidos y México. Estoy a cargo de refactorizar su código.",
       "stack": [
         "HTML",
         "CSS",
@@ -118,7 +118,7 @@
     "hub": {
       "tag": "Sitio web, Landing",
       "title": "KOA HUB",
-      "text": "Página principal de KOA, que reúne KOA eSports, XHOCK y Wellness en un solo dominio.",
+      "text": "Página principal de KOA, que reúne KOA eSports, XHOCK y Wellness en un solo dominio. Es la puerta de entrada a la organización: desde ahí cada visitante llega al proyecto que le interesa.",
       "stack": [
         "HTML",
         "CSS",
@@ -130,7 +130,7 @@
     "wellness": {
       "tag": "Sitio web, Bienestar, En desarrollo",
       "title": "KOA Wellness",
-      "text": "Sitio de experiencias de bienestar. El panel de administración, las cuentas y los boletos con Stripe están en preparación.",
+      "text": "Sitio de experiencias de bienestar de KOA. Sigue en desarrollo: el panel de administración, las cuentas de usuario y los boletos con Stripe se están preparando para las siguientes versiones.",
       "stack": [
         "HTML",
         "CSS",
@@ -142,7 +142,7 @@
     "pawer": {
       "tag": "Inscripciones, En desarrollo",
       "title": "Pawer Run 2027",
-      "text": "Sitio de inscripción para la carrera 5K con causa de KOA en Chapultepec; parte del boleto apoya a Milagros Caninos.",
+      "text": "Sitio de inscripción para Pawer Run 2027, la carrera 5K con causa de KOA en Chapultepec. Parte de cada boleto apoya a Milagros Caninos, así que correr también es una forma de ayudar.",
       "stack": [
         "React",
         "TypeScript",
@@ -154,7 +154,7 @@
     "tracker": {
       "tag": "Herramienta interna",
       "title": "KOA Players Tracking",
-      "text": "Panel privado para el staff de KOA eSports: baja torneos de start.gg, calcula el rendimiento de cada jugador y lleva puntos de asistencia.",
+      "text": "Panel privado para el staff de KOA eSports: baja torneos de start.gg, calcula el rendimiento de cada jugador y lleva puntos de asistencia, para seguir al equipo desde un solo lugar.",
       "stack": [
         "Cloudflare Workers",
         "D1",
@@ -167,7 +167,7 @@
     "details": "Ver detalles",
     "group": {
       "title": "KOA",
-      "text": "Lo que he hecho para KOA:",
+      "text": "Soy programador en KOA, una organización de deportes y eSports. Ahí trabajo en sus sitios públicos, la venta de boletos, las inscripciones a eventos y una herramienta interna para el staff, desde la página principal hasta la conexión con APIs y bases de datos. Lo que he hecho para KOA:",
       "show": "Ver los {n} proyectos",
       "hide": "Ocultar proyectos"
     }
