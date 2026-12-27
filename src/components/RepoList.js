@@ -27,7 +27,7 @@ function Flecha({ dir, disabled, onClick, label }) {
       onClick={onClick}
       disabled={disabled}
       aria-label={label}
-      className="btn-outline inline-flex h-10 w-10 items-center justify-center text-lg disabled:cursor-not-allowed disabled:opacity-30"
+      className="btn-outline inline-flex h-11 w-11 items-center justify-center text-lg disabled:cursor-not-allowed disabled:opacity-30"
     >
       <span aria-hidden="true">{dir === 'prev' ? '←' : '→'}</span>
     </button>

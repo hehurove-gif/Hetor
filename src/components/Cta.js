@@ -4,7 +4,7 @@
      en producción no se muestra nada. */
 export default function Cta({ href, label, hint, variant = 'primary', glow = false, icon = false, iconOnly = false }) {
   const base =
-    `inline-flex items-center justify-center gap-2 whitespace-nowrap text-sm font-semibold ${iconOnly ? 'h-11 w-11' : 'px-5 py-2.5'}`;
+    `inline-flex items-center justify-center gap-2 whitespace-nowrap text-sm font-semibold ${iconOnly ? 'h-11 w-11' : 'min-h-11 px-5 py-2.5'}`;
   const styles =
     variant === 'primary'
       ? `btn-brand btn-wa ${glow ? 'btn-glow' : ''}`
