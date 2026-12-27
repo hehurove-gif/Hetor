@@ -53,7 +53,7 @@
       {
         "n": "01",
         "title": "Tu negocio en internet",
-        "text": "Un sitio que abre pronto, se ve bien en el celular y es fácil de cuidar."
+        "text": "Con diseño responsivo: se acomoda solo al celular, la tablet o la computadora. Además abre pronto."
       },
       {
         "n": "02",
@@ -209,7 +209,7 @@
       },
       {
         "title": "Publico y acompaño",
-        "text": "Lo dejo en línea y te enseño a usarlo."
+        "text": "La subo al hosting (el espacio en internet donde queda guardada) y te enseño a usarla."
       }
     ]
   },
@@ -217,7 +217,7 @@
     "eyebrow": "Sobre mí",
     "title": "Hola, soy Hetor",
     "paragraphs": [
-      "Sigo estudiando programación y ya construyo sitios reales. Me gusta acompañar cada proyecto de principio a fin.",
+      "Sigo estudiando programación y ya construyo sitios reales. Me estoy especializando en full-stack: tanto lo que ves en pantalla como lo que funciona por detrás.",
       "Prefiero hablar sin palabras raras, para que sepas qué estás pagando.",
       "Arriba hay ejemplos de mi trabajo. Este portafolio también lo hice yo."
     ],
@@ -300,7 +300,7 @@
     "rights": "Todos los derechos reservados.",
     "email": "Correo",
     "tagline": "Diseño y programación a la medida de tu negocio.",
-    "blurb": "¿Tienes algo en mente, aunque sea a medias? Lo aterrizamos juntos.",
+    "blurb": "¿Tienes algo en mente, aunque sea a medias? Podemos empezar por un MVP: una primera versión con lo esencial para probar tu idea.",
     "nav": "Secciones",
     "contact": "Contacto",
     "social": "Sígueme",

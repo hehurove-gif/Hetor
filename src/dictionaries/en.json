@@ -53,7 +53,7 @@
       {
         "n": "01",
         "title": "Your business online",
-        "text": "A site that opens quickly, looks good on a phone and is easy to look after."
+        "text": "With responsive design: it adjusts itself to a phone, tablet or computer. It also opens quickly."
       },
       {
         "n": "02",
@@ -209,7 +209,7 @@
       },
       {
         "title": "Launch and support",
-        "text": "I put it online and show you how to use it."
+        "text": "I upload it to hosting (the space on the internet where it's kept) and show you how to use it."
       }
     ]
   },
@@ -217,7 +217,7 @@
     "eyebrow": "About",
     "title": "Hi, I'm Hetor",
     "paragraphs": [
-      "I'm still studying programming and already building real sites. I like seeing each project through from start to finish.",
+      "I'm still studying programming and already building real sites. I'm specializing in full-stack: both what you see on screen and what works behind it.",
       "I'd rather skip the jargon, so you know what you're paying for.",
       "You can see examples of my work above. I also made this portfolio."
     ],
@@ -300,7 +300,7 @@
     "rights": "All rights reserved.",
     "email": "Email",
     "tagline": "Design and code made to fit your business.",
-    "blurb": "Got something in mind, even half-formed? We'll shape it together.",
+    "blurb": "Got something in mind, even half-formed? We can start with an MVP: a first version with the essentials to test your idea.",
     "nav": "Sections",
     "contact": "Contact",
     "social": "Follow me",
