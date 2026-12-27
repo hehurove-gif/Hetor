@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Hetor | Websites for your business",
-    "description": "Fast, clear websites for your business, with up-to-date information and, if you need it, automatic replies on WhatsApp."
+    "description": "Simple sites that make your business look good online and let customers message you."
   },
   "a11y": {
     "skip": "Skip to content",
@@ -32,7 +32,7 @@
     "toolsLink": "Free tools you can use",
     "eyebrow": "Hi, I'm Hetor",
     "title": "Websites for your business",
-    "subtitle": "Fast, clear websites so your customers can find you and message you.",
+    "subtitle": "Help customers find you online and get in touch easily.",
     "stackLabel": "Tools I use",
     "stack": [
       "HTML5",
@@ -52,23 +52,23 @@
     "items": [
       {
         "n": "01",
-        "title": "Fast websites",
-        "text": "They load quickly, look good on a phone and are simple to maintain."
+        "title": "Your business online",
+        "text": "A site that opens quickly, looks good on a phone and is easy to look after."
       },
       {
         "n": "02",
         "title": "Information that updates itself",
-        "text": "Your website shows your map, reviews, the weather or your posts without you copying them by hand."
+        "text": "Map, reviews, weather or posts that change without you copying anything."
       },
       {
         "n": "03",
         "title": "Customer and order records",
-        "text": "One tidy place that keeps your customers, orders or bookings, so you can check them whenever you want."
+        "text": "Everything written down in one tidy place, easy to search."
       },
       {
         "n": "04",
         "title": "Automatic replies on WhatsApp",
-        "text": "An assistant (chatbot) that answers common questions and books appointments while you run your business."
+        "text": "An assistant (chatbot) handles common questions and books appointments while you work."
       }
     ]
   },
@@ -79,7 +79,7 @@
     "koa": {
       "tag": "Website",
       "title": "KOA eSports",
-      "text": "Website for an eSports (competitive video gaming) organization. Tournaments update themselves from Start.gg, the platform where they are run, so nobody has to copy them by hand.",
+      "text": "Website for an eSports (competitive video gaming) organization. Tournaments arrive on their own from Start.gg, the platform where they are played, with no typing needed.",
       "stack": [
         "HTML",
         "CSS",
@@ -176,7 +176,7 @@
   "github": {
     "eyebrow": "Live",
     "title": "My GitHub repositories",
-    "text": "This list comes from the GitHub API and is refreshed every time I publish a new version of the site. It only shows my public repositories.",
+    "text": "Here is my public code, taken straight from GitHub. The list refreshes with each new version of the site.",
     "empty": "There are no public repositories to show yet.",
     "error": "I couldn't load the repositories right now. Please try again later.",
     "noDescription": "No description",
@@ -197,7 +197,7 @@
     "steps": [
       {
         "title": "We talk",
-        "text": "You tell me how your business works and what you want to achieve."
+        "text": "You tell me what you do and what you want to achieve."
       },
       {
         "title": "Proposal",
@@ -209,7 +209,7 @@
       },
       {
         "title": "Launch and support",
-        "text": "I put it online and help with any questions on how to use it."
+        "text": "I put it online and show you how to use it."
       }
     ]
   },
@@ -217,42 +217,42 @@
     "eyebrow": "About",
     "title": "Hi, I'm Hetor",
     "paragraphs": [
-      "I make websites and I'm still studying programming. I like seeing a project through from start to finish.",
-      "I aim for websites that are fast, clear and easy to maintain, and I explain everything in simple words.",
-      "The projects above are examples of what I can do. I also built this website."
+      "I'm still studying programming and already building real sites. I like seeing each project through from start to finish.",
+      "I'd rather skip the jargon, so you know what you're paying for.",
+      "You can see examples of my work above. I also made this portfolio."
     ],
     "avatarAlt": "Profile picture of Hetor"
   },
   "packages": {
     "eyebrow": "Plans",
     "title": "Build your project",
-    "intro": "Check what you think you need and I'll prepare the message to talk it over on WhatsApp.",
-    "legend": "What would your project include?",
+    "intro": "Check what interests you and I'll write the message for you.",
+    "legend": "What would you like to achieve?",
     "options": {
       "static": {
-        "title": "A page to present my business",
-        "text": "Who you are, what you offer and how to reach you.",
-        "label": "a page to present my business"
+        "title": "Get my business known",
+        "text": "Who you are, what you sell and where to find you.",
+        "label": "a page to get my business known"
       },
       "api": {
-        "title": "Information that updates itself",
-        "text": "Map, reviews, weather or social media, always up to date.",
-        "label": "information that updates itself"
+        "title": "Show fresh data",
+        "text": "What changes on Google or social media changes here too.",
+        "label": "data that refreshes on its own"
       },
       "chatbot": {
-        "title": "Automatic replies on WhatsApp",
-        "text": "Answers questions and books appointments (chatbot).",
+        "title": "Reply without watching my phone",
+        "text": "Your WhatsApp answers even when you're busy.",
         "label": "automatic replies on WhatsApp"
       },
       "database": {
-        "title": "Customer and order records",
-        "text": "Keeps customers, orders or bookings so you can check them any time.",
-        "label": "customer and order records"
+        "title": "Keep track",
+        "text": "Note who buys, what they order and when they book.",
+        "label": "a record of customers and orders"
       },
       "unsure": {
-        "title": "I don't know what I need",
-        "text": "I'd rather explain how my business works and have you guide me.",
-        "label": "I don't know what I need"
+        "title": "I'm not sure yet",
+        "text": "I'll explain my case and you guide me.",
+        "label": "I'm not sure what I need yet"
       }
     },
     "previewLabel": "Your message",
@@ -260,7 +260,7 @@
     "send": "Send on WhatsApp",
     "copy": "Copy message",
     "copied": "Message copied",
-    "note": "The cost depends on what you need. Tell me your idea and I'll send you a quote.",
+    "note": "The price depends on what you pick; you'll know it before we start.",
     "pickOne": "Choose at least one option to build your message.",
     "messageUnsure": "Hi Hetor, I saw your page and I'm not sure what I need yet. I'd rather explain how my business works so you can guide me. Can we talk about it?"
   },
@@ -270,7 +270,7 @@
     "items": [
       {
         "q": "How do I know what I need?",
-        "a": "Think about what you want to achieve. Should people get to know your business and message you? A presentation page. Show your map, reviews or social media? Information that updates itself. Write down customers, orders or bookings? Records. Answer WhatsApp without watching your phone? Automatic replies. If you're unsure, pick “I don't know what I need” and tell me how you work."
+        "a": "You don't have to. Tell me what takes up most of your time or what you want people to see, and I'll suggest where to start. In the plans you can check “I'm not sure yet”."
       },
       {
         "q": "Why are your websites fast?",
@@ -278,29 +278,29 @@
       },
       {
         "q": "How does information update itself?",
-        "a": "Your website asks for it from the service where it already lives, such as Google Maps or your social media. If it changes there, it changes on your site. This connection is called an API."
+        "a": "Your site checks the place where that data already lives, such as Google Maps. If it gets fixed there, it gets fixed here. This connection is called an API."
       },
       {
         "q": "What are customer and order records for?",
-        "a": "It's like a notebook that never gets lost: it keeps your business information so you can find or fix it whenever you want. It's also called a database. If your site only shows information, you don't need one."
+        "a": "It's like a notebook that never gets lost: you can search and correct what you wrote. It's also called a database. If your site only informs, you don't need it."
       },
       {
         "q": "What does a WhatsApp chatbot do?",
-        "a": "It answers the usual questions for you (hours, prices, location) and can book appointments at any time. You can still talk to your customers whenever you like."
+        "a": "It replies to the usual things (hours, prices, location) and sets appointments at any hour. You can join the conversation whenever you want."
       }
     ]
   },
   "contact": {
     "eyebrow": "Contact",
     "title": "Shall we talk?",
-    "text": "Tell me what you need and I'll reply on WhatsApp."
+    "text": "Message me on WhatsApp and let's look at your idea."
   },
   "footer": {
     "made": "",
     "rights": "All rights reserved.",
     "email": "Email",
-    "tagline": "Fast, clear websites with just what your business needs.",
-    "blurb": "If you have an idea, even a half-formed one, message me and we'll shape it together.",
+    "tagline": "Design and code made to fit your business.",
+    "blurb": "Got something in mind, even half-formed? We'll shape it together.",
     "nav": "Sections",
     "contact": "Contact",
     "social": "Follow me",
@@ -329,7 +329,7 @@
     "svg": {
       "tag": "Utility, Free",
       "title": "Image to SVG",
-      "text": "Turn an image into a vector, remove the background and recolor each area. Everything runs in your browser: your image is never uploaded to a server.",
+      "text": "Turn an image into a vector, remove the background and recolor each area. Your file is never uploaded to a server.",
       "stack": [
         "React",
         "Vite",
@@ -346,7 +346,7 @@
         "Tailwind"
       ]
     },
-    "intro": "These are tools I built and left open for anyone: free, no account needed, and they run in your browser. The code is public, so you can use them, read them or suggest improvements on GitHub.",
+    "intro": "I built them and left them open to anyone: free, with no account. The code is public, so you can read it or suggest improvements on GitHub.",
     "code": "View code",
     "back": "← Back to home",
     "openSource": "Open source",
@@ -366,7 +366,7 @@
     "markdown": {
       "tag": "Utility, Free",
       "title": "Documents to Markdown",
-      "text": "Convert PDF, Word, TXT and images (with OCR) to clean Markdown, with headings, lists and tables, so AIs read it with less noise and fewer tokens. Everything happens in your browser.",
+      "text": "Turn PDF, Word, TXT and images (with OCR) into clean Markdown, with headings, lists and tables, so AIs read it with less noise and fewer tokens. It's processed on your own device.",
       "stack": [
         "React",
         "Vite",
@@ -392,7 +392,7 @@
     "plantilla": {
       "tag": "Template, Test",
       "title": "Admin template",
-      "text": "A test template for trying out Pages CMS: content is edited from a panel and each change is saved as a commit, with no database.",
+      "text": "An example for trying out Pages CMS: content is edited from a panel and each change is saved as a commit, with no database.",
       "stack": [
         "React",
         "TypeScript",
