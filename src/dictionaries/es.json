@@ -18,7 +18,7 @@
     "about": "Sobre mí",
     "packages": "Cotiza",
     "faq": "Preguntas",
-    "tools": "Herramientas"
+    "tools": "Herramientas gratuitas"
   },
   "cta": {
     "whatsapp": "Hablemos por WhatsApp",
@@ -29,7 +29,7 @@
   },
   "whatsappMessage": "Hola Hetor, vi tu página y me gustaría platicar sobre un sitio web.",
   "hero": {
-    "toolsLink": "Herramientas gratis para usar",
+    "toolsLink": "Herramientas gratuitas",
     "eyebrow": "Hola, soy Hetor",
     "title": "Páginas web para tu negocio",
     "subtitle": "Que tus clientes te encuentren en internet y te escriban fácilmente.",
@@ -306,7 +306,7 @@
     "social": "Sígueme",
     "whatsapp": "Escríbeme por WhatsApp",
     "developedBy": "Desarrollado por",
-    "tools": "Tools"
+    "tools": "Herramientas gratuitas"
   },
   "og": {
     "alt": "Hetor, páginas web para tu negocio",
@@ -314,7 +314,7 @@
   },
   "tools": {
     "eyebrow": "Tools",
-    "title": "Herramientas públicas y de código abierto",
+    "title": "Herramientas gratuitas y de código abierto",
     "open": "Abrir herramienta",
     "qr": {
       "tag": "Utilidad, Gratis",
@@ -350,7 +350,7 @@
     "code": "Ver código",
     "back": "← Volver al inicio",
     "openSource": "Código abierto",
-    "metaTitle": "Tools | Herramientas públicas de Hetor",
+    "metaTitle": "Herramientas gratuitas de Hetor",
     "metaDescription": "Herramientas gratuitas y de código abierto: generador de brackets, generador de QR, imagen a SVG, imagen a paleta de colores, documentos a Markdown, calculadora de integrales y más.",
     "soon": "Próximamente",
     "palette": {

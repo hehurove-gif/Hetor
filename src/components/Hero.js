@@ -8,7 +8,7 @@ export default function Hero({ dict, lang, whatsapp }) {
   return (
     <section className="mx-auto flex w-full max-w-6xl flex-col gap-8 px-5 py-8 [@media(max-height:620px)]:py-3 sm:px-8 sm:py-24 md:flex-row md:items-center md:justify-between">
       <div className="min-w-0 max-w-3xl">
-        <Link href={`/${lang}/tools`} className="mb-4 [@media(max-height:620px)]:mb-2 inline-flex min-h-11 items-center gap-2 rounded-md border border-accent px-3 text-sm font-bold text-accent transition-colors hover:bg-accent hover:text-on-accent">
+        <Link href={`/${lang}/tools`} className="mb-4 [@media(max-height:620px)]:mb-2 hidden xl:inline-flex min-h-11 items-center gap-2 rounded-md border border-accent px-3 text-sm font-bold text-accent transition-colors hover:bg-accent hover:text-on-accent">
           <NavIcon name="tools" size={16} />
           {h.toolsLink}
           <span aria-hidden="true">→</span>

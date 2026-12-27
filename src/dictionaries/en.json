@@ -18,7 +18,7 @@
     "about": "About",
     "packages": "Quote",
     "faq": "FAQ",
-    "tools": "Tools"
+    "tools": "Free tools"
   },
   "cta": {
     "whatsapp": "Let's talk on WhatsApp",
@@ -29,7 +29,7 @@
   },
   "whatsappMessage": "Hi Hetor, I saw your website and I'd like to talk about building a site.",
   "hero": {
-    "toolsLink": "Free tools you can use",
+    "toolsLink": "Free tools",
     "eyebrow": "Hi, I'm Hetor",
     "title": "Websites for your business",
     "subtitle": "Help customers find you online and get in touch easily.",
@@ -314,7 +314,7 @@
   },
   "tools": {
     "eyebrow": "Tools",
-    "title": "Public, open-source tools",
+    "title": "Free, open-source tools",
     "open": "Open tool",
     "qr": {
       "tag": "Utility, Free",
@@ -350,7 +350,7 @@
     "code": "View code",
     "back": "← Back to home",
     "openSource": "Open source",
-    "metaTitle": "Tools | Hetor’s public tools",
+    "metaTitle": "Free tools by Hetor",
     "metaDescription": "Free, open-source tools: bracket generator, QR code generator, image to SVG, image to color palette, documents to Markdown, an integral calculator and more.",
     "soon": "Coming soon",
     "palette": {
