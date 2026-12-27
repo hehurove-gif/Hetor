@@ -58,12 +58,12 @@
       {
         "n": "02",
         "title": "Información que se actualiza sola",
-        "text": "Mapa, reseñas, clima o publicaciones que cambian sin que copies nada."
+        "text": "Mapa, reseñas, clima o publicaciones cambian sin que copies nada, gracias a una API: un puente entre tu sitio y otros servicios."
       },
       {
         "n": "03",
         "title": "Registro de clientes y pedidos",
-        "text": "Todo anotado en un solo lugar y en orden, fácil de buscar."
+        "text": "Una base de datos (un archivero digital) guarda todo en orden para que lo encuentres rápido."
       },
       {
         "n": "04",
