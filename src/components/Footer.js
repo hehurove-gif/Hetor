@@ -1,3 +1,4 @@
+import NavIcon from '@/components/NavIcon';
 import SocialIcon from '@/components/SocialIcon';
 import CookiesButton from '@/components/CookiesButton';
 import { site } from '@/site.config';
@@ -27,9 +28,12 @@ export default function Footer({ dict, lang }) {
         </div>
         <nav aria-label={f.nav}>
           <ul>
-            {[...SECCIONES.map((id) => [`/${lang}#${id}`, dict.nav[id]]), [`/${lang}/tools`, dict.nav.tools]].map(([href, label]) => (
-              <li key={href}>
-                <a href={href} className="flex min-h-11 items-center hover:text-accent">{label}</a>
+            {[...SECCIONES.map((id) => [id, `/${lang}#${id}`]), ['tools', `/${lang}/tools`]].map(([id, href]) => (
+              <li key={id}>
+                <a href={href} className="flex min-h-11 items-center gap-3 hover:text-accent">
+                  <NavIcon name={id} />
+                  {dict.nav[id]}
+                </a>
               </li>
             ))}
           </ul>

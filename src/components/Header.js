@@ -13,7 +13,7 @@ const SECCIONES = ['services', 'projects', 'about', 'packages', 'faq'];
 function guardarPosicion() {
   try {
     const secciones = [...document.querySelectorAll('main section[id]')];
-    const actual = secciones.filter((x) => x.getBoundingClientRect().top <= 120).pop();
+    const actual = secciones.filter((x) => x.getBoundingClientRect().top <= 150).pop();
     if (actual) sessionStorage.setItem('anchor', JSON.stringify({ id: actual.id, offset: -actual.getBoundingClientRect().top }));
   } catch {}
 }
@@ -48,7 +48,7 @@ export default function Header({ lang, locales, dict, brand, whatsapp }) {
 
   return (
     <header ref={cabecera} className="sticky top-0 z-40 border-b border-line bg-bg">
-      <div className="mx-auto flex h-16 w-full max-w-6xl items-center justify-between gap-2 px-5 max-[359px]:px-3 sm:gap-4 sm:px-8">
+      <div className="mx-auto flex h-16 w-full max-w-6xl xl:max-w-7xl items-center justify-between gap-2 px-5 max-[359px]:px-3 sm:gap-4 sm:px-8">
         <Link href={`/${lang}`} aria-label={dict.a11y.home} className="flex min-h-11 shrink-0 items-center gap-2.5 whitespace-nowrap text-2xl font-bold">
           {/* El mismo archivo que el icono de la pestaña, para que no se desfasen. */}
           <img src="/icon.svg" alt="" width={32} height={32} />
@@ -114,15 +114,17 @@ export default function Header({ lang, locales, dict, brand, whatsapp }) {
         </div>
       </div>
 
+      {/* En celular y tableta el menú va cerrado: Herramientas queda a la vista en su propia fila. */}
+      <div className="mx-auto w-full max-w-6xl px-5 pb-2 max-[359px]:px-3 sm:px-8 xl:hidden">
+        <Link href={toolsHref} onClick={() => setAbierto(false)} aria-current={enTools ? 'page' : undefined} className={`${claseTools} min-h-11 justify-center`}>
+          <NavIcon name="tools" />
+          {dict.nav.tools}
+        </Link>
+      </div>
+
       {abierto && (
-        <nav id="menu-movil" aria-label="Principal" className="max-h-[calc(100dvh-4rem)] overflow-y-auto overscroll-contain border-t border-line bg-bg xl:hidden">
+        <nav id="menu-movil" aria-label="Principal" className="max-h-[calc(100dvh-7.5rem)] overflow-y-auto overscroll-contain border-t border-line bg-bg xl:hidden">
           <ul className="mx-auto flex max-w-6xl flex-col px-5 py-3 sm:px-8">
-            <li className="pb-2">
-              <Link href={toolsHref} onClick={() => setAbierto(false)} aria-current={enTools ? 'page' : undefined} className={`${claseTools} min-h-11`}>
-                <NavIcon name="tools" />
-                {dict.nav.tools}
-              </Link>
-            </li>
             {SECCIONES.map((id) => (
               <li key={id}>
                 <a href={anchor(id)} onClick={() => setAbierto(false)} className="flex min-h-11 items-center gap-3 hover:text-accent">

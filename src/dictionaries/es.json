@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Hetor | Páginas web para tu negocio",
-    "description": "Páginas web rápidas y claras para tu negocio, con información al día y, si lo necesitas, respuestas automáticas por WhatsApp."
+    "description": "Sitios sencillos para que tu negocio se vea bien en internet y tus clientes puedan escribirte."
   },
   "a11y": {
     "skip": "Saltar al contenido",
@@ -18,7 +18,7 @@
     "about": "Sobre mí",
     "packages": "Cotiza",
     "faq": "Preguntas",
-    "tools": "Herramientas"
+    "tools": "Herramientas gratuitas"
   },
   "cta": {
     "whatsapp": "Hablemos por WhatsApp",
@@ -29,10 +29,10 @@
   },
   "whatsappMessage": "Hola Hetor, vi tu página y me gustaría platicar sobre un sitio web.",
   "hero": {
-    "toolsLink": "Herramientas gratis para usar",
+    "toolsLink": "Herramientas gratuitas",
     "eyebrow": "Hola, soy Hetor",
     "title": "Páginas web para tu negocio",
-    "subtitle": "Páginas rápidas y claras para que tus clientes te encuentren y te escriban.",
+    "subtitle": "Que tus clientes te encuentren en internet y te escriban fácilmente.",
     "stackLabel": "Tecnologías que uso",
     "stack": [
       "HTML5",
@@ -52,23 +52,23 @@
     "items": [
       {
         "n": "01",
-        "title": "Páginas web rápidas",
-        "text": "Cargan pronto, se ven bien en el celular y son sencillas de mantener."
+        "title": "Tu negocio en internet",
+        "text": "Con diseño responsivo: se acomoda solo al celular, la tablet o la computadora. Además abre pronto."
       },
       {
         "n": "02",
         "title": "Información que se actualiza sola",
-        "text": "Tu página muestra el mapa, tus reseñas, el clima o tus publicaciones sin que tengas que copiarlos a mano."
+        "text": "Mapa, reseñas, clima o publicaciones cambian sin que copies nada, gracias a una API: un puente entre tu sitio y otros servicios."
       },
       {
         "n": "03",
         "title": "Registro de clientes y pedidos",
-        "text": "Un lugar ordenado donde se guardan tus clientes, pedidos o reservaciones, para consultarlos cuando quieras."
+        "text": "Una base de datos (un archivero digital) guarda todo en orden para que lo encuentres rápido."
       },
       {
         "n": "04",
         "title": "Respuestas automáticas en WhatsApp",
-        "text": "Un asistente (chatbot) que contesta preguntas frecuentes y agenda citas mientras atiendes tu negocio."
+        "text": "Un asistente (chatbot) resuelve dudas comunes y agenda citas mientras tú trabajas."
       }
     ]
   },
@@ -79,7 +79,7 @@
     "koa": {
       "tag": "Sitio web",
       "title": "KOA eSports",
-      "text": "Página de una organización de eSports (videojuegos competitivos). Los torneos se actualizan solos desde Start.gg, la plataforma donde se organizan, así que nadie tiene que copiarlos a mano.",
+      "text": "Página de una organización de eSports (videojuegos competitivos). Los torneos llegan solos desde Start.gg, la plataforma donde se juegan, y aparecen sin capturarlos.",
       "stack": [
         "HTML",
         "CSS",
@@ -176,7 +176,7 @@
   "github": {
     "eyebrow": "En vivo",
     "title": "Mis repositorios en GitHub",
-    "text": "Esta lista se toma de la API de GitHub y se actualiza cada vez que publico una nueva versión del sitio. Solo muestra mis repositorios públicos.",
+    "text": "Aquí ves mi código público, tomado directamente de GitHub. La lista se renueva con cada versión del sitio.",
     "empty": "Todavía no hay repositorios públicos para mostrar.",
     "error": "No pude cargar los repositorios en este momento. Intenta de nuevo más tarde.",
     "noDescription": "Sin descripción",
@@ -197,7 +197,7 @@
     "steps": [
       {
         "title": "Platicamos",
-        "text": "Me cuentas cómo funciona tu negocio y qué quieres lograr."
+        "text": "Me cuentas a qué te dedicas y qué quieres lograr."
       },
       {
         "title": "Propuesta",
@@ -209,7 +209,7 @@
       },
       {
         "title": "Publico y acompaño",
-        "text": "Lo dejo en línea y te ayudo con las dudas de uso."
+        "text": "La subo al hosting (el espacio en internet donde queda guardada) y te enseño a usarla."
       }
     ]
   },
@@ -217,42 +217,42 @@
     "eyebrow": "Sobre mí",
     "title": "Hola, soy Hetor",
     "paragraphs": [
-      "Hago páginas web y sigo estudiando programación. Me gusta acompañar un proyecto de principio a fin.",
-      "Busco que las páginas sean rápidas, claras y fáciles de mantener, y explico todo con palabras simples.",
-      "Los proyectos de arriba son ejemplos de lo que puedo hacer. Esta página también la hice yo."
+      "Sigo estudiando programación y ya construyo sitios reales. Me estoy especializando en full-stack: tanto lo que ves en pantalla como lo que funciona por detrás.",
+      "Prefiero hablar sin palabras raras, para que sepas qué estás pagando.",
+      "Arriba hay ejemplos de mi trabajo. Este portafolio también lo hice yo."
     ],
     "avatarAlt": "Foto de perfil de Hetor"
   },
   "packages": {
     "eyebrow": "Planes",
     "title": "Arma tu proyecto",
-    "intro": "Marca lo que crees necesitar y preparo el mensaje para platicarlo por WhatsApp.",
-    "legend": "¿Qué incluiría tu proyecto?",
+    "intro": "Marca lo que te interese y te armo el mensaje.",
+    "legend": "¿Qué te gustaría lograr?",
     "options": {
       "static": {
-        "title": "Página para presentar mi negocio",
-        "text": "Quién eres, qué ofreces y cómo contactarte.",
-        "label": "página para presentar mi negocio"
+        "title": "Que conozcan mi negocio",
+        "text": "Quién eres, qué vendes y dónde hallarte.",
+        "label": "una página para dar a conocer mi negocio"
       },
       "api": {
-        "title": "Información que se actualiza sola",
-        "text": "Mapa, reseñas, clima o redes sociales siempre al día.",
-        "label": "información que se actualiza sola"
+        "title": "Mostrar datos al día",
+        "text": "Lo que cambia en Google o en redes, cambia también aquí.",
+        "label": "datos que se renuevan solos"
       },
       "chatbot": {
-        "title": "Respuestas automáticas en WhatsApp",
-        "text": "Contesta preguntas y agenda citas (chatbot).",
+        "title": "Contestar sin estar pendiente",
+        "text": "Tu WhatsApp responde aunque estés ocupado.",
         "label": "respuestas automáticas en WhatsApp"
       },
       "database": {
-        "title": "Registro de clientes y pedidos",
-        "text": "Guarda clientes, pedidos o reservaciones para consultarlos cuando quieras.",
-        "label": "registro de clientes y pedidos"
+        "title": "Llevar el control",
+        "text": "Anota quién compra, qué pide y cuándo reserva.",
+        "label": "un registro de clientes y pedidos"
       },
       "unsure": {
-        "title": "No sé qué necesito",
-        "text": "Prefiero explicarte cómo funciona mi negocio y que me orientes.",
-        "label": "no sé qué necesito"
+        "title": "Todavía no lo sé",
+        "text": "Te explico mi caso y me orientas.",
+        "label": "todavía no sé qué necesito"
       }
     },
     "previewLabel": "Tu mensaje",
@@ -260,7 +260,7 @@
     "send": "Enviar por WhatsApp",
     "copy": "Copiar mensaje",
     "copied": "Mensaje copiado",
-    "note": "El costo depende de lo que necesites. Cuéntame tu idea y te cotizo.",
+    "note": "El precio cambia según lo que elijas; te lo digo antes de empezar.",
     "pickOne": "Elige al menos una opción para armar tu mensaje.",
     "messageUnsure": "Hola Hetor, vi tu página y todavía no sé qué necesito. Prefiero explicarte cómo funciona mi negocio para que me orientes. ¿Podemos platicarlo?"
   },
@@ -270,7 +270,7 @@
     "items": [
       {
         "q": "¿Cómo sé qué necesito?",
-        "a": "Piensa en lo que quieres lograr. ¿Que conozcan tu negocio y te escriban? Una página de presentación. ¿Mostrar tu mapa, reseñas o redes? Información que se actualiza sola. ¿Anotar clientes, pedidos o reservaciones? Un registro. ¿Contestar WhatsApp sin estar pendiente? Respuestas automáticas. Si tienes dudas, marca «No sé qué necesito» y cuéntame cómo trabajas."
+        "a": "No tienes que saberlo. Dime qué te quita más tiempo o qué te gustaría que la gente viera, y te sugiero por dónde empezar. En los planes puedes marcar «Todavía no lo sé»."
       },
       {
         "q": "¿Por qué tu forma de hacer páginas es rápida?",
@@ -278,35 +278,35 @@
       },
       {
         "q": "¿Cómo se actualiza sola la información?",
-        "a": "Tu página le pide los datos al servicio donde ya están, por ejemplo Google Maps o tus redes sociales. Si cambian allá, cambian en tu página. A esa conexión se le llama API."
+        "a": "Tu sitio consulta el lugar donde esos datos ya viven, como Google Maps. Si allá se corrigen, aquí también. A esa conexión se le llama API."
       },
       {
         "q": "¿Para qué sirve un registro de clientes y pedidos?",
-        "a": "Es como una libreta que no se pierde: guarda la información de tu negocio para buscarla o corregirla cuando quieras. También se le llama base de datos. Si tu página solo muestra información, no la necesitas."
+        "a": "Es como una libreta que no se pierde: puedes buscar y corregir lo que anotaste. También se le llama base de datos. Si tu sitio solo informa, no hace falta."
       },
       {
         "q": "¿Qué hace un chatbot de WhatsApp?",
-        "a": "Contesta por ti lo más común (horarios, precios, ubicación) y puede agendar citas a cualquier hora. Tú sigues hablando con tus clientes cuando quieras."
+        "a": "Responde lo de siempre (horarios, precios, ubicación) y aparta citas a cualquier hora. Puedes entrar a la conversación en el momento que quieras."
       }
     ]
   },
   "contact": {
     "eyebrow": "Contacto",
     "title": "¿Hablamos?",
-    "text": "Cuéntame qué necesitas y te respondo por WhatsApp."
+    "text": "Escríbeme por WhatsApp y vemos tu idea."
   },
   "footer": {
     "made": "",
     "rights": "Todos los derechos reservados.",
     "email": "Correo",
-    "tagline": "Páginas web rápidas y claras, con justo lo que tu negocio necesita.",
-    "blurb": "Si tienes una idea, aunque sea a medias, escríbeme y la aterrizamos juntos.",
+    "tagline": "Diseño y programación a la medida de tu negocio.",
+    "blurb": "¿Tienes algo en mente, aunque sea a medias? Podemos empezar por un MVP: una primera versión con lo esencial para probar tu idea.",
     "nav": "Secciones",
     "contact": "Contacto",
     "social": "Sígueme",
     "whatsapp": "Escríbeme por WhatsApp",
     "developedBy": "Desarrollado por",
-    "tools": "Tools"
+    "tools": "Herramientas gratuitas"
   },
   "og": {
     "alt": "Hetor, páginas web para tu negocio",
@@ -314,7 +314,7 @@
   },
   "tools": {
     "eyebrow": "Tools",
-    "title": "Herramientas públicas y de código abierto",
+    "title": "Herramientas gratuitas y de código abierto",
     "open": "Abrir herramienta",
     "qr": {
       "tag": "Utilidad, Gratis",
@@ -329,7 +329,7 @@
     "svg": {
       "tag": "Utilidad, Gratis",
       "title": "Imagen a SVG",
-      "text": "Convierte una imagen en vector, quita el fondo y cambia los colores de cada zona. Todo ocurre en tu navegador: tu imagen no se sube a ningún servidor.",
+      "text": "Convierte una imagen en vector, quita el fondo y cambia los colores de cada zona. Tu archivo no se sube a ningún servidor.",
       "stack": [
         "React",
         "Vite",
@@ -346,11 +346,11 @@
         "Tailwind"
       ]
     },
-    "intro": "Son herramientas que hice yo y dejé abiertas para cualquiera: gratis, sin cuenta y funcionan en tu navegador. Su código es público, así que puedes usarlas, revisarlas o proponer mejoras en GitHub.",
+    "intro": "Las hice yo y están abiertas para cualquiera: gratis y sin cuenta. Su código es público, así que puedes revisarlo o proponer mejoras en GitHub.",
     "code": "Ver código",
     "back": "← Volver al inicio",
     "openSource": "Código abierto",
-    "metaTitle": "Tools | Herramientas públicas de Hetor",
+    "metaTitle": "Herramientas gratuitas de Hetor",
     "metaDescription": "Herramientas gratuitas y de código abierto: generador de brackets, generador de QR, imagen a SVG, imagen a paleta de colores, documentos a Markdown, calculadora de integrales y más.",
     "soon": "Próximamente",
     "palette": {
@@ -366,7 +366,7 @@
     "markdown": {
       "tag": "Utilidad, Gratis",
       "title": "Documentos a Markdown",
-      "text": "Convierte PDF, Word, TXT e imágenes (con OCR) a Markdown limpio, con títulos, listas y tablas, para que las IAs lo lean con menos ruido y menos tokens. Todo ocurre en tu navegador.",
+      "text": "Pasa PDF, Word, TXT e imágenes (con OCR) a Markdown limpio, con títulos, listas y tablas, para que las IAs lo lean con menos ruido y menos tokens. Se procesa en tu propio equipo.",
       "stack": [
         "React",
         "Vite",
@@ -392,7 +392,7 @@
     "plantilla": {
       "tag": "Plantilla, De prueba",
       "title": "Plantilla de administración",
-      "text": "Es una plantilla de prueba para usar Pages CMS: el contenido se edita desde un panel y cada cambio se guarda como commit, sin base de datos.",
+      "text": "Ejemplo para probar Pages CMS: el contenido se edita desde un panel y cada cambio se guarda como commit, sin base de datos.",
       "stack": [
         "React",
         "TypeScript",

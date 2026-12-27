@@ -61,6 +61,8 @@
 }
 
 html { scroll-behavior: smooth; scroll-padding-top: 5rem; overflow-x: clip; }
+/* Bajo 1280px la cabecera tiene una segunda fila (Herramientas). */
+@media (max-width: 1279px) { html { scroll-padding-top: 8.5rem; } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 
 body { background: var(--bg); color: var(--fg); font-family: var(--font-sans); overflow-x: clip; }
