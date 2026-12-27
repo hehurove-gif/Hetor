@@ -7,7 +7,7 @@ export default function Faq({ dict }) {
       <div className="divide-y divide-line border-b border-line">
         {f.items.map((it) => (
           <details key={it.q} className="py-4 first:pt-0">
-            <summary className="flex cursor-pointer items-center justify-between gap-4 text-lg font-bold">
+            <summary className="flex min-h-11 cursor-pointer items-center justify-between gap-4 text-lg font-bold">
               {it.q}
               <span className="faq-icon text-2xl text-accent transition-transform" aria-hidden="true">+</span>
             </summary>

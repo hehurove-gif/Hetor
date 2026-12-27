@@ -40,7 +40,7 @@ export default async function RootLayout({ children, params }) {
   const dict = await getDictionary(lang);
 
   return (
-    <html lang={lang} suppressHydrationWarning>
+    <html lang={lang} data-scroll-behavior="smooth" suppressHydrationWarning>
       <head>
         {/* Aplica el tema elegido con el botón sol/luna antes del primer pintado (sin parpadeo). */}
         <script
