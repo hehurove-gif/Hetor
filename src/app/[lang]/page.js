@@ -29,7 +29,7 @@ export default async function Home({ params }) {
     <>
       <Header lang={lang} locales={site.locales} dict={dict} brand={site.name} whatsapp={whatsapp} />
       <main id="main">
-        <Hero dict={dict} whatsapp={whatsapp} />
+        <Hero dict={dict} lang={lang} whatsapp={whatsapp} />
         <Services dict={dict} />
         <Projects dict={dict}>
           <GithubDemo dict={dict} lang={lang} />
