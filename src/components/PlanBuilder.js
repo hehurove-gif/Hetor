@@ -52,8 +52,8 @@ export default function PlanBuilder({ dict, lang, whatsappNumber }) {
             return (
               <label
                 key={id}
-                className={`relative flex min-w-0 cursor-pointer gap-3 rounded-md border p-3 transition-colors sm:p-4 ${
-                  marcado ? 'border-accent bg-surface' : 'border-line hover:border-accent'
+                className={`opcion relative flex min-w-0 cursor-pointer gap-3 rounded-md border p-3 sm:p-4 ${
+                  marcado ? 'opcion-marcada border-accent' : 'border-line hover:border-accent'
                 } ${atenuado ? 'text-muted opacity-70' : ''}`}
               >
                 <input
@@ -64,11 +64,11 @@ export default function PlanBuilder({ dict, lang, whatsappNumber }) {
                 />
                 <span
                   aria-hidden="true"
-                  className={`mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center border-2 text-xs peer-focus-visible:outline peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-accent ${
-                    marcado ? 'border-accent bg-accent text-on-accent' : 'border-line'
-                  }`}
+                  className="casilla mt-0.5 peer-focus-visible:outline peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-accent"
                 >
-                  {marcado ? '✓' : ''}
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3.5" strokeLinecap="round" strokeLinejoin="round">
+                    <path d="M5 12.5l4.5 4.5L19 7.5" pathLength="1" />
+                  </svg>
                 </span>
                 <span className="min-w-0">
                   <span className="block font-medium">{o.title}</span>
