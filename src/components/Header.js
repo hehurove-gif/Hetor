@@ -4,6 +4,7 @@ import { useState } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import Cta from '@/components/Cta';
+import NavIcon from '@/components/NavIcon';
 import ThemeToggle from '@/components/ThemeToggle';
 
 const SECCIONES = ['services', 'projects', 'about', 'packages', 'faq'];
@@ -26,7 +27,10 @@ export default function Header({ lang, locales, dict, brand, whatsapp }) {
   const anchor = (id) => (enInicio ? `#${id}` : `/${lang}#${id}`);
   const toolsHref = `/${lang}/tools`;
   const enTools = resto.startsWith('/tools');
-  const claseTools = `whitespace-nowrap hover:text-accent ${enTools ? 'font-bold text-accent' : ''}`;
+  // Herramientas lleva a otra página, no a una sección: se marca como botón para distinguirlo.
+  const claseTools = `flex items-center gap-1.5 whitespace-nowrap rounded-md border border-accent px-3 font-bold transition-colors ${
+    enTools ? 'bg-accent text-on-accent' : 'text-accent hover:bg-accent hover:text-on-accent'
+  }`;
 
   return (
     <header className="sticky top-0 z-40 border-b border-line bg-bg">
@@ -37,13 +41,15 @@ export default function Header({ lang, locales, dict, brand, whatsapp }) {
           {brand}
         </Link>
 
-        <nav aria-label="Principal" className="hidden items-center gap-6 lg:flex">
+        <nav aria-label="Principal" className="hidden items-center gap-4 xl:flex">
           {SECCIONES.map((id) => (
-            <a key={id} href={anchor(id)} className="whitespace-nowrap hover:text-accent">
+            <a key={id} href={anchor(id)} className="flex items-center gap-1.5 whitespace-nowrap hover:text-accent">
+              <NavIcon name={id} size={16} />
               {dict.nav[id]}
             </a>
           ))}
-          <Link href={toolsHref} aria-current={enTools ? 'page' : undefined} className={claseTools}>
+          <Link href={toolsHref} aria-current={enTools ? 'page' : undefined} className={`${claseTools} py-1.5`}>
+            <NavIcon name="tools" size={16} />
             {dict.nav.tools}
           </Link>
         </nav>
@@ -81,7 +87,7 @@ export default function Header({ lang, locales, dict, brand, whatsapp }) {
 
           <button
             type="button"
-            className="flex h-11 w-11 shrink-0 items-center justify-center rounded-md border border-line lg:hidden"
+            className="flex h-11 w-11 shrink-0 items-center justify-center rounded-md border border-line xl:hidden"
             aria-expanded={abierto}
             aria-controls="menu-movil"
             aria-label={dict.a11y.menu}
@@ -95,20 +101,22 @@ export default function Header({ lang, locales, dict, brand, whatsapp }) {
       </div>
 
       {abierto && (
-        <nav id="menu-movil" aria-label="Principal" className="border-t border-line bg-bg lg:hidden">
+        <nav id="menu-movil" aria-label="Principal" className="border-t border-line bg-bg xl:hidden">
           <ul className="mx-auto flex max-w-6xl flex-col px-5 py-3 sm:px-8">
+            <li className="pb-2">
+              <Link href={toolsHref} onClick={() => setAbierto(false)} aria-current={enTools ? 'page' : undefined} className={`${claseTools} min-h-11`}>
+                <NavIcon name="tools" />
+                {dict.nav.tools}
+              </Link>
+            </li>
             {SECCIONES.map((id) => (
               <li key={id}>
-                <a href={anchor(id)} onClick={() => setAbierto(false)} className="block py-2.5 hover:text-accent">
+                <a href={anchor(id)} onClick={() => setAbierto(false)} className="flex min-h-11 items-center gap-3 hover:text-accent">
+                  <NavIcon name={id} />
                   {dict.nav[id]}
                 </a>
               </li>
             ))}
-            <li>
-              <Link href={toolsHref} onClick={() => setAbierto(false)} aria-current={enTools ? 'page' : undefined} className="block py-2.5 hover:text-accent">
-                {dict.nav.tools}
-              </Link>
-            </li>
             <li className="flex items-center justify-between py-1.5 sm:hidden">
               <span>{dict.a11y.theme}</span>
               <ThemeToggle dict={dict} />
