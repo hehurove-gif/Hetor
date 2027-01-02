@@ -86,3 +86,9 @@ Genera la carpeta `out/`: HTML, CSS y JS listos para subir a cualquier hosting (
 - **Cloudflare Pages:** conecta el repositorio de GitHub; Build command `npm run build`, Build output directory `out`. Cada `git push` publica solo. `public/_headers` declara el tipo de la imagen de vista previa.
 - **Cloudflare Workers (como está publicado):** `wrangler.jsonc` define el nombre, la carpeta `out` y los registros (observability). Con él, Deploy command = `npx wrangler deploy` y Preview command = `npx wrangler versions upload`.
 - **GITHUB_READ_TOKEN (opcional):** en Cloudflare, Settings → Build → Variables and secrets, tipo **Secret**. Token de GitHub de solo lectura (fine-grained, repos públicos, sin permisos extra).
+
+## Licencia
+
+El código se publica bajo la licencia MIT (ver `LICENSE`).
+
+La licencia **no** cubre mi foto (`public/profile/`), los logos de clientes y marcas de KOA (`public/clients/`) ni los logos de redes sociales (`assets/logo/`, `public/social/`). Pertenecen a sus respectivos dueños.
