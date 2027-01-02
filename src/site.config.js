@@ -28,9 +28,12 @@ export const site = {
   githubRevalidateSeconds: 3600, // (solo aplica si algún día vuelves a un servidor; en sitio estático la lista se actualiza en cada despliegue)
 
   // Tipo de cada repositorio en la lista de GitHub. Son comerciales los que empiezan con "koa"
-  // y los de `reposComerciales`; los de `reposSkill` son skills; todo lo demás es código abierto.
+  // y los de `reposComerciales`; los de `reposSkill` son skills; los de `reposHackathon` salieron de un
+  // hackathon y los de `reposCodelab`, de una práctica en una conferencia; todo lo demás es código abierto.
   reposComerciales: ['pawer-run-koa', 'Quimica-Organica'],
   reposSkill: ['Anti-AI-Slop', '20-Visual-Effects', 'Webs-on-Cloudflare', 'Profile-Skill'],
+  reposHackathon: ['Dumroo-Hackaton-Clinica', 'Pey-Points-React'],
+  reposCodelab: ['Google-Maps-GDG-Devin'],
 
   // Proyectos KOA: ponlo en false para ocultarlos todos (por ejemplo mientras KOA confirma el permiso).
   showKOA: true,

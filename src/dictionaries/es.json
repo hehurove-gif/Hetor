@@ -188,7 +188,9 @@
     "types": {
       "comercial": "Proyecto comercial",
       "abierto": "Código abierto",
-      "skill": "Skill"
+      "skill": "Skill",
+      "hackathon": "Hackathon",
+      "codelab": "Codelab"
     }
   },
   "process": {
